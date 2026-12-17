@@ -1,77 +1,70 @@
 ================================================================================
-STAGE 4: CHARACTER LOCK BIBLE & LOCATION CONTINUITY LEDGER
+STAGE 4: CHARACTER LOCK BIBLE & LOCATION CONTINUITY LEDGER (UPDATED)
 ================================================================================
 Story Title: দিনমজুর বাবা বিয়ে দিতে চাইল, মেয়ে লুকিয়ে পড়ে সরকারি চাকরি পেল
 Format: 40-Minute Realistic Bangladeshi Family Drama (240 Clips × 10 Seconds)
 Locked Portrait Folder: d:\Story Of Bristy Voice\bangla-story\caracters\
-Maximum Permanent Portraits: 4 (Strict Google Flow 4-Slot Lock; Max 3 REF_IMAGES per clip)
+Rule: Max 3 REF_IMAGES attached per individual Google Flow clip generation.
 
 --------------------------------------------------------------------------------
-1. PERMANENT LOCKED CHARACTERS (4 STUDIO PORTRAIT PNGs — ALL 18+ ADULTS)
+1. EXTENDED LOCKED CHARACTER PORTRAITS (7 STUDIO PNGs — ALL 20+ ADULTS)
 --------------------------------------------------------------------------------
 
 [CHAR_01] আবুল কাশেম (Abul Kashem)
 - Portrait File: CHAR_01 — ABUL KASHEM.png
-- Age & Role: 54-year-old poor Bangladeshi day-laborer father (কঠোর পরিশ্রমী দিনমজুর বাবা)
-- Facial Lock: Sun-weathered medium-deep warm brown Bangladeshi skin, expressive worried dark eyes, visible smile/worry forehead lines, short salt-and-pepper grey-black hair, neat short-trimmed salt-and-pepper mustache and short stubble.
-- Wardrobe Lock:
-  * Home / Village Scenes (Acts 1–5): Worn faded light-grey or pale blue-checkered full-sleeve cotton collared shirt (sleeves rolled neatly mid-forearm), folded checkered cotton gamcha resting lightly over left shoulder, dark cotton lungi or worn trousers.
-  * Worksite / Brick-Road Labor Scenes: Same worn light-grey shirt damp with faint honest effort, cotton gamcha tied neatly around head/neck or over shoulder.
-  * Climax Finale / School Visit (Clips 216–240): Clean crisp pressed off-white/cream panjabi or clean light-blue collared shirt without stains, calm dignified posture.
+- Age & Role: 54-year-old poor Bangladeshi day-laborer father
+- Wardrobe Lock: Worn faded light-grey collared shirt with folded red-and-white checkered gamcha (Acts 1–5) -> Clean pressed off-white cotton panjabi (Climax Finale Clips 228–240).
 
 [CHAR_02] মরিয়ম (Moryom)
 - Portrait File: CHAR_02 — MORYOM.png
 - Age & Role: 23-year-old adult Bangladeshi graduate daughter & future Primary School Assistant Teacher
-- Facial Lock: 23-year-old grown Bangladeshi woman, warm medium-olive complexion, clear earnest dark brown expressive eyes, natural un-made-up look, long dark hair braided cleanly into one neat braid (বাঁধা বেণি), tiny understated gold nose pin (ছোট্ট নাকফুল).
-- Wardrobe Lock:
-  * Home / Secret Study / Market (Acts 1–4): Modest pastel sage-green and cream printed cotton salwar-kameez with matching light sage cotton orna draped neatly over both shoulders.
-  * Betrayal & Struggle Tuition Phase (Acts 2–3): Simple neat dusty-rose or pale mustard-cream modest cotton salwar-kameez with matching orna and plain wristwatch.
-  * Exam Hall & Viva Board / Appointment / School Joining (Acts 4–5, Clips 158–240): Dignified crisp ivory-cream and maroon-bordered cotton saree (clean traditional Bangladeshi teacher attire) draped modestly, small leather/cloth file folder held neatly in hand.
+- Wardrobe Lock: Pastel sage-green cotton salwar-kameez with single braid & tiny gold nose stud -> Dusty-rose salwar-kameez (Act 3 mid) -> Crisp ivory-cream and maroon-bordered cotton saree (Exam/Viva/Climax/School).
 
 [CHAR_03] রাহাত (Rahat)
 - Portrait File: CHAR_03 — RAHAT.png
-- Age & Role: 27-year-old deceptive smooth-talking urban man (প্রতারক যুবক)
-- Facial Lock: 27-year-old Bangladeshi man, warm medium-tan complexion, neatly styled swept-back dark hair, groomed light beard & sharp mustache, polished confident gaze.
-- Wardrobe Lock:
-  * Town Market / Cafe / Restaurant (Acts 1–3): Modern fitted dark navy-blue blazer over a crisp light collared shirt/polo, silver metal wristwatch, holding sleek smartphone.
-  * Engagement / Wedding Celebration & Market Ruin (Acts 3 & 5): Gold-accented cream panjabi/waistcoat at engagement (Act 3), then plain wrinkled dark grey collared shirt in humbled ruin (Clip 192).
+- Age & Role: 27-year-old deceptive smooth-talking urban man
+- Wardrobe Lock: Fitted dark navy-blue blazer over charcoal-grey polo shirt -> Plain wrinkled dark-grey collared shirt in humbled market ruin.
 
 [CHAR_04] রোকেয়া বেগম (Rokeya Begum)
 - Portrait File: CHAR_04 — ROKEYA BEGUM.png
-- Age & Role: 46-year-old caring rural Bangladeshi mother (স্নেহশীল মা)
-- Facial Lock: 46-year-old warm rural Bangladeshi mother, soft medium-brown weathered skin, gentle empathetic dark eyes, silver-streaked dark hair tied neatly back in a low modest bun, traditional simple expression.
-- Wardrobe Lock:
-  * Household / Kitchen / Night Study Watch (Acts 1–5): Soft modest pale mustard-ochre and maroon-bordered everyday cotton tant saree draped securely over shoulder (occasionally pulled lightly over back of head at night).
-  * Finale Blessing & School Pride (Act 5): Clean fresh sky-blue and cream festive cotton saree.
+- Age & Role: 46-year-old caring rural Bangladeshi mother
+- Wardrobe Lock: Pale mustard-ochre cotton tant saree with thin maroon border over maroon blouse -> Clean sky-blue cotton saree (School Morning / Finale).
+
+[CHAR_05] রূপা (Rupa)
+- Portrait File: CHAR_05 — RUPA.png
+- Age & Role: 23-year-old loyal graduate friend (37+ clips)
+- Facial & Wardrobe Lock: Warm medium-olive complexion, thin dark-rimmed round eyeglasses, half-up dark hair, modest sky-blue cotton salwar-kameez with subtle neckline embroidery and matching sky-blue orna.
+
+[CHAR_06] ঠিকাদার মজিদ (Contractor Majid)
+- Portrait File: CHAR_06 — CONTRACTOR MAJID.png
+- Age & Role: 48-year-old stocky pragmatic village site contractor (11+ clips)
+- Facial & Wardrobe Lock: Weathered medium-brown skin, short dark hair greying at temples, neatly trimmed black-and-grey beard and mustache, horizontally striped navy-and-white collared knit polo shirt.
+
+[CHAR_07] ভাবি / গৃহকর্ত্রী আপু (Bhabhi)
+- Portrait File: CHAR_07 — BHABHI.png
+- Age & Role: 34-year-old educated middle-class homemaker employer (8+ clips)
+- Facial & Wardrobe Lock: Warm medium-olive skin, tidy low dark bun, tiny gold stud earrings, deep-teal handloom cotton saree with light-cream woven border over matching teal blouse.
 
 --------------------------------------------------------------------------------
-2. TEXT-ONLY 18+ SUPPORTING CHARACTERS (NO PORTRAIT FILES — STRICTLY TEXT DESCRIBED)
+2. FIXED TEXT-ONLY SUPPORTING CAST LOCKS (IDENTICAL VISUAL DESCRIPTION EVERY CLIP)
 --------------------------------------------------------------------------------
-- রূপা (২৩): Adult Bangladeshi woman, Moryom's loyal graduate friend; wears neat sky-blue cotton salwar-kameez, round glasses, shoulder bag.
-- ঠিকাদার মজিদ (৪৮): Stocky bearded Bangladeshi site contractor in striped polo shirt and wristwatch; brisk pragmatic demeanor.
-- পাড়ার ভাবী / পাত্রপক্ষের মহিলা (৩৪): Chatty neighbor aunt in bright magenta/teal printed cotton saree and modest bangles.
-- সহকর্মী বাবুল / গ্রামবাসী (৩২–৪৫): Rural Bangladeshi adult laborer in faded check shirt with cotton towel over shoulder.
-- ছাত্রী তিশা (১৮): 18-year-old adult first-year college student sitting politely at wooden study desk in pastel kameez with college textbooks.
-- ধনী কনে ও আত্মীয় (২৫–৫২): Polished urban bride in warm gold-cream silk attire (CLIP_138–141) and wealthy parents (50+).
-- পরীক্ষার হল পরিদর্শক (৪৪): Formal Bangladeshi invigilator in neat full-sleeve white shirt and glasses.
-- বোর্ড চেয়ারম্যান (৫৫) ও ২ সদস্য (৪৬, ৫০): Dignified senior government officials in crisp formal blazer/panjabi seated behind long green/wood-covered viva table.
-- জেলা শিক্ষা অফিসার (৪৮): Calm bespectacled senior official in light-blue formal shirt seated behind neat government office desk with file stamps.
-- প্রাথমিক বিদ্যালয়ের প্রধান শিক্ষিকা (৫০): Warm veteran Bangladeshi headmistress in crisp handloom cotton saree inside clean sunlit school veranda.
-- বন্ধু সোহেল (২৬): Ordinary local Bangladeshi adult friend in simple short-sleeve shirt outside village shop.
+- সহকর্মী বাবুল (Coworker Babul — 6+ clips): 38-year-old lean rural Bangladeshi male coworker with short dark hair, short mustache, faded dusty light-blue full-sleeve shirt, and folded brown cotton towel over one shoulder.
+- কম্পিউটার দোকানি (Shopkeeper Bhai — 6+ clips): 32-year-old friendly Bangladeshi male shopkeeper with short neat hair, trimmed thin mustache, and crisp olive-green short-sleeve collared button-down shirt behind a clean monitor desk.
+- বন্ধু সোহেল (Friend Sohail — 4+ clips): 26-year-old local Bangladeshi male acquaintance with medium-tan skin, short dark hair, clean-shaven face, and plain maroon casual short-sleeve collared shirt.
+- পরীক্ষার হল পরিদর্শক (Exam Invigilator — 4 clips): 44-year-old formal Bangladeshi male exam invigilator with neat side-parted dark hair, black-framed rectangular glasses, crisp white full-sleeve shirt, and navy trousers.
+- প্রাথমিক বিদ্যালয়ের প্রধান শিক্ষিকা (Headmistress — 4 clips): 50-year-old dignified Bangladeshi headmistress with silver-streaked hair in a tidy bun, rimless glasses, and crisp cream-and-forest-green handloom cotton saree.
+- বোর্ড চেয়ারম্যান (Board Chairman — 4 clips): 55-year-old authoritative Bangladeshi senior government official with neatly combed salt-and-pepper hair, silver-rimmed spectacles, and charcoal-grey blazer over crisp white shirt.
+- ছাত্রী তিশা (College Student Tisha — 20 years old, 6 clips): 20-year-old adult Bangladeshi university honors student with dark braided hair, warm olive skin, and simple pale peach-pink cotton salwar-kameez with matching orna. (STRICTLY 20+ ADULT).
+- পাড়ার চাচি (Neighbor Aunt — 3 clips): 34-year-old chatty Bangladeshi rural woman with dark hair in a bun and bright magenta printed cotton saree.
+- মুরুব্বি অতিথি / ঘটক (Elder Guest / Matchmaker — 55 years old): 55-year-old grey-bearded rural elder in crisp white cotton panjabi and traditional white cotton scarf.
 
 --------------------------------------------------------------------------------
 3. RECURRING LOCATION & LIGHTING CONTINUITY LOCK
 --------------------------------------------------------------------------------
-- [LOC_01] Kashem's Rural Home Courtyard & Porch (দাওয়া ও উঠোন):
-  Weathered corrugated tin-roofed village cottage with mud-plastered veranda, bamboo pillar, wooden chowki bench, woven bamboo fence, and banana/mango trees outside. Natural golden-morning or warm afternoon sun.
-- [LOC_02] Moryom's Small Bedroom & Secret Night-Study Desk:
-  Simple concrete/tin wall room with a plain weathered wooden study desk, stack of Bangla government exam guidebooks, ballpoint pens, wooden chair, narrow shuttered window, dim warm amber table bulb (or warm golden oil/rechargeable lamp at night with dark window behind).
-- [LOC_03] Village Construction / Road-Repair Worksite (কাজের মাঠ):
-  Sunlit rural dusty brick-and-earth road construction area with stacked red bricks, woven bamboo baskets, spades, and distant green village trees under bright natural daylight.
-- [LOC_04] Mofussil Town Market & Restaurant (মফস্বলের বাজার ও রেস্তোরাঁ):
-  Busy rural-town paved market street with small clothing/tea shops under afternoon sunlight; quiet tidy indoor corner restaurant table with white ceramic teacups and wooden chairs under warm overhead bulb.
-- [LOC_05] District Exam Hall & Education Office / Viva Room (পরীক্ষার হল, ভাইভা কক্ষ ও শিক্ষা অফিস):
-  Clean government brick schoolroom with long wooden benches, sunlit window bars, white paper OMR/answer sheets; dignified wood-paneled government office room with green baize table, stacked paper files, name-free official stationery, and daylight windows.
-- [LOC_06] Village Government Primary School (সরকারি প্রাথমিক বিদ্যালয়):
-  Brightly whitewashed one-story Bangladeshi government primary school veranda with tidy teal-trimmed pillars, green blackboard inside airy sunlit classroom, wooden desks, and leafy courtyard.
+- [LOC_01] Kashem's Rural Home Courtyard & Porch: Corrugated tin-roofed village cottage, mud-plastered veranda, bamboo post, low wooden chowki bench, woven bamboo fence.
+- [LOC_02] Moryom's Study Room: Simple concrete-and-tin wall study room, plain wooden study desk, metal storage trunk, wooden stool, shuttered window, paper-shaded battery lamp at night. (NO "bedroom" phrasing).
+- [LOC_03] Village Road Construction Worksite: Sunlit dusty brick-and-earth road site with stacked red bricks, woven earth baskets, spades, distant green village trees.
+- [LOC_04] Town Market, Cafe, Shopping Mall & Computer Shop: Paved town storefronts, tidy cafe corner table, glass-walled jewelry showroom corridor, neat wooden computer counter.
+- [LOC_05] District Exam Hall & Education Office / Viva Boardroom: Clean brick schoolroom with long wooden rows (20+ adult candidates only), dignified government room with green baize table and blank closed files.
+- [LOC_06] Village Government Primary School: Whitewashed one-story village primary school veranda with teal-trimmed pillars, green chalkboard inside empty front classroom frame, leafy courtyard.
 ================================================================================

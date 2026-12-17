@@ -1,0 +1,726 @@
+﻿================================================================================
+STAGE 5: VIDEO GENERATION PROMPTS — BATCH 4 (CLIPS 181–240)
+================================================================================
+Story: দিনমজুর বাবা বিয়ে দিতে চাইল, মেয়ে লুকিয়ে পড়ে সরকারি চাকরি পেল
+Model: Google Flow (Omni 1.2 Flash) | 360p | 10s | 16:9
+Strict Locks: Max 3 REF_IMAGES | 2 Bengali Dialogues per Clip | Zero Text | 20+ Cast Only
+
+--------------------------------------------------------------------------------
+CLIP_181 | Act 4 | Sc 20
+REF_IMAGES: CHAR_02 — MORYOM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Clean sunlit corridor inside a formal brick district education office building in mid-morning light. Seated calmly on a wooden waiting bench wearing her crisp ivory-cream and maroon-bordered cotton saree with a dark opaque file folder resting neatly on her lap, the twenty-three-year-old adult woman smiles reassuringly as a twenty-four-year-old adult female candidate in pastel kameez seated next to her speaks quietly. Medium two-shot, quiet corridor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Fellow Candidate (nervous polite Bengali): “তুমি কোন থানা থেকে এসেছ আপু? একটু নার্ভাস লাগছে না?”
+Moryom (calm steady Bengali): “আমি মফস্বলের গ্রাম থেকে, ভয়ের চেয়ে আজ সাহসটাই বেশি কাজ করছে।”
+Name this output: 181
+
+--------------------------------------------------------------------------------
+CLIP_182 | Act 4 | Sc 20
+REF_IMAGES: CHAR_02 — MORYOM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Outside a dignified polished wooden doorway inside the government education office hallway. Opening the tall wooden door smoothly holding a blank wooden clipboard angled away from camera, a forty-five-year-old uniformed office attendant announces politely into the corridor as the twenty-three-year-old woman in ivory-and-maroon cotton saree stands upright, takes one calm breath, and steps composedly toward the doorway. Medium two-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Office Assistant (formal clear Bengali): “রোল নম্বর চারশো বারো, মরিয়ম আক্তার, ভেতরে আসুন।”
+Moryom (poised calm Bengali): “আসছি স্যার, বিসমিল্লাহ।”
+Name this output: 182
+
+--------------------------------------------------------------------------------
+CLIP_183 | Act 4 | Sc 20
+REF_IMAGES: CHAR_02 — MORYOM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dignified sunlit government interview boardroom with a long green-cloth-covered wooden table and blank closed folders free of text. Seated opposite three senior officials (a fifty-five-year-old male chairman with neatly combed salt-and-pepper hair, silver-rimmed glasses, and charcoal-grey blazer; a forty-six-year-old male officer in white shirt; and a fifty-year-old female officer in handloom saree), the twenty-three-year-old woman greets politely and sits gracefully. Medium wide shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Board Chairman (polite welcoming Bengali): “আসসালামু আলাইকুম, বসুন মরিয়ম, আপনার একাডেমিক ফল তো বেশ ভালো দেখছি।”
+Moryom (respectful modest Bengali): “জি স্যার, শুরু থেকেই পড়াশোনাটা মন দিয়ে করার চেষ্টা করেছি।”
+Name this output: 183
+
+--------------------------------------------------------------------------------
+CLIP_184 | Act 4 | Sc 20
+REF_IMAGES: CHAR_02 — MORYOM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Inside the calm wood-paneled interview boardroom in crisp morning window light. Leaning slightly forward across the green table beside blank closed files, the forty-six-year-old bespectacled male board officer in crisp white shirt poses a crisp academic question smoothly, and the twenty-three-year-old woman seated calmly opposite replies promptly and accurately with serene poised confidence. Medium two-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Male Officer (formal crisp Bengali): “প্রাথমিক শিক্ষার মূল লক্ষ্য কী এবং সংবিধানের কত অনুচ্ছেদে তা আছে?”
+Moryom (clear fluent Bengali): “স্যার, অনুচ্ছেদ ১৭-তে বাধ্যতামূলক শিক্ষা আছে, লক্ষ্য নৈতিক ভিত গড়া।”
+Name this output: 184
+
+--------------------------------------------------------------------------------
+CLIP_185 | Act 4 | Sc 20
+REF_IMAGES: CHAR_02 — MORYOM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same dignified sunlit interview room across the green baize table. Looking carefully at the twenty-three-year-old woman in ivory-and-maroon cotton saree, the fifty-year-old female board member in a handloom saree poses a thoughtful scenario question gently, and the twenty-three-year-old woman answers smoothly from heartfelt lived understanding. Close-medium two-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Female Officer (thoughtful formal Bengali): “যদি দেখেন গ্রামের ছেলেমেয়েরা অভাবের কারণে স্কুল ছাড়ছে, শিক্ষিকা হিসেবে কী করবেন?”
+Moryom (sincere heartfelt Bengali): “ম্যাডাম, আমি বাড়ি বাড়ি গিয়ে বোঝাব, অভাবের কষ্ট আমি নিজে দেখেছি।”
+Name this output: 185
+
+--------------------------------------------------------------------------------
+CLIP_186 | Act 4 | Sc 20
+REF_IMAGES: CHAR_02 — MORYOM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same sunlit boardroom table. Exchanging impressed appreciative nods with his two senior colleagues, the fifty-five-year-old male board chairman in a charcoal-grey blazer and silver-rimmed spectacles asks kindly about her family background, and the twenty-three-year-old woman sits tall answering with deep shining pride and gentle respect. Medium group shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Board Chairman (warm impressed Bengali): “খুব সুন্দর কথা, আপনার বাবা কী করেন মরিয়ম?”
+Moryom (proud dignified Bengali): “স্যার, আমার বাবা একজন দিনমজুর, রোদে মাটি কেটে আমাকে এই পর্যন্ত এনেছেন।”
+Name this output: 186
+
+--------------------------------------------------------------------------------
+CLIP_187 | Act 4 | Sc 20
+REF_IMAGES: CHAR_02 — MORYOM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Close-medium angle across the quiet sunlit interview table. The fifty-year-old female board officer asks gently whether she intends to remain committed to rural teaching long term, and the twenty-three-year-old woman responds immediately with clear unwavering sincerity. Quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Female Officer (earnest formal Bengali): “অনেকেই তো ভালো সুযোগ পেলে প্রাইমারি ছেড়ে চলে যায়, আপনি কি গ্রামেই থাকবেন?”
+Moryom (unwavering sincere Bengali): “কখনোই ছাড়ব না ম্যাডাম, গ্রামের মাটি আর বাবার ঘামের কাছেই আমার আসল দায়বদ্ধতা।”
+Name this output: 187
+
+--------------------------------------------------------------------------------
+CLIP_188 | Act 4 | Sc 20
+REF_IMAGES: CHAR_02 — MORYOM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same sunlit government interview boardroom. Smiling warmly with sincere respect as he writes calmly on a blank white paper sheet angled away from camera and sets down his pen, the fifty-five-year-old male board chairman in a charcoal-grey blazer thanks her politely while the twenty-three-year-old woman stands gracefully bowing in deep gratitude. Medium group shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Board Chairman (warm approving Bengali): “ধন্যবাদ মরিয়ম, আপনার মতো সৎ শিক্ষিকাই আমাদের প্রাথমিক শিক্ষার গর্ব হবে।”
+Moryom (deeply grateful Bengali): “অশেষ ধন্যবাদ স্যার, আপনাদের আস্থা সারাজীবন রক্ষা করব।”
+Name this output: 188
+
+--------------------------------------------------------------------------------
+CLIP_189 | Act 4 | Sc 21
+REF_IMAGES: CHAR_02 — MORYOM.png; CHAR_05 — RUPA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunny brick walkway outside the district education office at midday. Hurrying out through the doorway beaming happily in her ivory-and-maroon saree, the twenty-three-year-old woman clasps both hands with her thrilled twenty-three-year-old friend in sky-blue salwar-kameez and round glasses as they celebrate excitedly together. Medium two-shot, quiet outdoor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rupa (thrilled delighted Bengali): “চেয়ারম্যান স্যার প্রশংসা করেছেন? তাহলে তোর চাকরি কেউ আটকাবে না মরিয়ম।”
+Moryom (happy composed Bengali): “গেজেট আর নিয়োগপত্র হাতে না পাওয়া পর্যন্ত বাবাকে বলব না রূপা।”
+Name this output: 189
+
+--------------------------------------------------------------------------------
+CLIP_190 | Act 4 | Sc 21
+REF_IMAGES: CHAR_01 — ABUL KASHEM.png; CHAR_02 — MORYOM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Courtyard of the rural cottage in soft golden late-afternoon light. Walking home cheerfully holding a plain brown paper packet of warm sweet jilapi beside her opaque folder, the twenty-three-year-old woman offers it fondly to her fifty-four-year-old father seated on the veranda, whose eyes soften gently in warm pleasant curiosity. Medium two-shot, quiet afternoon ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Abul Kashem (pleasantly surprised Bengali): “সার্টিফিকেট আনতে গিয়ে মিষ্টি এনেছিস যে? ভালো খবর নাকি?”
+Moryom (smiling mysterious Bengali): “খুব শিগগিরই এমন খবর দেব বাবা, তুমি চমকে যাবে।”
+Name this output: 190
+
+--------------------------------------------------------------------------------
+CLIP_191 | Act 4 | Sc 21
+REF_IMAGES: CHAR_02 — MORYOM.png; CHAR_03 — RAHAT.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Busy sunlit town market street free of readable shop signs at midday. Standing calmly on the sidewalk wearing her sage-green salwar-kameez beside the twenty-six-year-old local friend in a plain maroon short-sleeve collared shirt, the twenty-three-year-old woman watches quietly across the street where displeased merchants gather outside a shuttered shopfront and the twenty-seven-year-old man sits slumped on a bench in a plain wrinkled grey shirt. Medium wide shot, quiet street ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Friend Sohail (informative casual Bengali): “রাহাতের শ্বশুরবাড়ির ব্যবসা ডুবে গেছে, টাকার লোভে বিয়ে করে নিজেই ফেঁসেছে।”
+Moryom (calm balanced Bengali): “কারও বিপদে আনন্দ পাই না ভাই, মানুষ নিজের কর্মফলই পায়।”
+Name this output: 191
+
+--------------------------------------------------------------------------------
+CLIP_192 | Act 4 | Sc 21
+REF_IMAGES: CHAR_03 — RAHAT.png; CHAR_02 — MORYOM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Quiet sunlit pavement edge beside the closed market shopfront. Looking up from his hunched seat in a plain wrinkled dark-grey collared shirt, the twenty-seven-year-old man spots the twenty-three-year-old woman stepping past in serene poise, lowers his gaze in quiet shame, and offers a halting apology as she replies evenly without bitterness. Medium two-shot, quiet street ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rahat (ashamed quiet Bengali): “মরিয়ম, সেদিনের কথা আর টাকার জন্য আমি সত্যিই অনুতপ্ত।”
+Moryom (dignified serene Bengali): “আপনি টাকা নিয়েছিলেন, কিন্তু আমার জিদটা জিতিয়ে দিয়েছেন, ভালো থাকবেন।”
+Name this output: 192
+
+--------------------------------------------------------------------------------
+CLIP_193 | Act 4 | Sc 21
+REF_IMAGES: CHAR_06 — CONTRACTOR MAJID.png; CHAR_01 — ABUL KASHEM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Courtyard of the rural cottage in golden late-afternoon sun. Arriving firmly carrying a tied unmarked sweet box alongside a thirty-year-old arrogant nephew in a flashy watch and sunglasses, the forty-eight-year-old bearded contractor in a navy-and-white striped polo shirt pushes bluntly for immediate wedding confirmation, leaving the fifty-four-year-old father flustered beside the veranda step. Medium three-shot, quiet courtyard ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Contractor Majid (pushy brisk Bengali): “কাশেম ভাই, ভাগ্নেকে সঙ্গে নিয়েই এলাম, দুই দিনের মধ্যেই আকদ হবে।”
+Abul Kashem (flustered anxious Bengali): “হুট করে দুই দিনে কীভাবে সব গোছাব মজিদ ভাই?”
+Name this output: 193
+
+--------------------------------------------------------------------------------
+CLIP_194 | Act 4 | Sc 21
+REF_IMAGES: CHAR_02 — MORYOM.png; CHAR_04 — ROKEYA BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Inside the dimly sunlit study room beside the half-open doorway. Overhearing the contractor outside, the twenty-three-year-old woman in sage-green salwar-kameez clutches her orna tightly with anxious urgency turning to her forty-six-year-old mother in a mustard-ochre saree, who clasps her shoulders whispering steady courage. Close-medium two-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Moryom (anxious urgent Bengali): “আম্মু, গেজেট এখনো বেরোয়নি, এর মধ্যেই মজিদ চাচা বিয়ের দিন ঠিক করছেন।”
+Rokeya Begum (steady calm Bengali): “কোনোমতে দুইটা দিন বাবাকে সামলে রাখ মা, গেজেট নিশ্চয়ই দেবে।”
+Name this output: 194
+
+--------------------------------------------------------------------------------
+CLIP_195 | Act 4 | Sc 21
+REF_IMAGES: CHAR_02 — MORYOM.png; CHAR_06 — CONTRACTOR MAJID.png; CHAR_01 — ABUL KASHEM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Rural cottage veranda in fading afternoon light. Stepping firmly out before the forty-eight-year-old bearded contractor in his navy-and-white striped polo shirt and her troubled fifty-four-year-old father, the twenty-three-year-old woman pleads steadily for two days, prompting the contractor to issue a strict forty-eight-hour noon ultimatum with a sharp nod. Medium three-shot, quiet courtyard ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Moryom (earnest steady Bengali): “চাচা, আমাকে আর মাত্র দুটো দিন সময় দিন, পরশু জবাব দেব।”
+Contractor Majid (strict firm Bengali): “পরশু দুপুর বারোটায় কাজের মাঠেই সবার সামনে পাকা জবাব চাই।”
+Name this output: 195
+
+--------------------------------------------------------------------------------
+CLIP_196 | Act 4 | Sc 21
+REF_IMAGES: CHAR_02 — MORYOM.png; CHAR_05 — RUPA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Inside the town computer shop at midday the following day, monitor turned sharply away from camera showing no readable text. Shaking his head helplessly from behind the counter, the thirty-two-year-old shopkeeper in olive-green short-sleeve shirt delivers discouraging news about the delayed online server while the twenty-three-year-old woman stares dismayed beside her twenty-three-year-old friend in sky-blue salwar-kameez and round glasses. Medium three-shot, quiet shop ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Shopkeeper Bhai (apologetic worried Bengali): “আপা, জেলার সার্ভার হ্যাং হয়ে আছে, আজ গেজেট প্রকাশ পিছিয়ে যেতে পারে।”
+Moryom (anxious panicked Bengali): “আজ না দিলে কাল দুপুরেই তো বাবা মজিদকে কথা দিয়ে দেবেন।”
+Name this output: 196
+
+--------------------------------------------------------------------------------
+CLIP_197 | Act 4 | Sc 21
+REF_IMAGES: CHAR_02 — MORYOM.png; CHAR_05 — RUPA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit brick corridor outside the district education office in mid-afternoon beside a plain dark blank wall board angled away. Stepping out carrying blank closed folders, the forty-five-year-old uniformed office attendant updates them politely about an evening board release as the twenty-three-year-old friend in sky-blue salwar-kameez and round glasses encourages the twenty-three-year-old woman not to lose hope. Medium three-shot, quiet hallway ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Office Assistant (helpful calm Bengali): “তালিকা চেয়ারম্যান স্যারের টেবিলে আছে, সন্ধ্যা বা রাতে গেজেট ছাড়বে।”
+Rupa (encouraging resolute Bengali): “চল মরিয়ম, রাত হলেও আমরা অপেক্ষা করব, হাল ছাড়িস না।”
+Name this output: 197
+
+--------------------------------------------------------------------------------
+CLIP_198 | Act 4 | Sc 21
+REF_IMAGES: CHAR_02 — MORYOM.png; CHAR_04 — ROKEYA BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Warm amber-lit study room in early evening. Leaning her forehead briefly onto her closed forearms across her desk in quiet distress over tomorrow's noon deadline, the twenty-three-year-old woman looks up softly as her forty-six-year-old mother in a mustard-ochre saree embraces her close with steady maternal prayer. Close-medium two-shot, quiet evening ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Moryom (distressed anxious Bengali): “কাল দুপুর বারোটায় বাবার কথা দেওয়ার শেষ সময়, এখনো রেজাল্ট এল না।”
+Rokeya Begum (gentle faithful Bengali): “রাতের মধ্যেই ভালো খবর আসবে মা, সৃষ্টিকর্তার ওপর ভরসা রাখ।”
+Name this output: 198
+
+--------------------------------------------------------------------------------
+CLIP_199 | Act 4 | Sc 21
+REF_IMAGES: CHAR_01 — ABUL KASHEM.png; CHAR_04 — ROKEYA BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Quiet wooden cottage veranda in dim evening light. Sitting heavily on the wooden bench staring worriedly ahead in his grey collared shirt and gamcha, the fifty-four-year-old father confides his dread of tomorrow's midday deadline while his forty-six-year-old wife in a mustard-ochre saree sits gently beside him easing his worry calmly. Medium two-shot, quiet night ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Abul Kashem (worried heavy Bengali): “মজিদের সামনে মেয়ে আবার না বললে আমি মুখ দেখাব কী করে?”
+Rokeya Begum (calm soothing Bengali): “আগাম চিন্তা কোরো না গো, কাল দুপুরেই সব পরিষ্কার হয়ে যাবে।”
+Name this output: 199
+
+--------------------------------------------------------------------------------
+CLIP_200 | Act 4 | Sc 21
+REF_IMAGES: CHAR_02 — MORYOM.png; CHAR_04 — ROKEYA BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Warm lamp-lit study room at night. Rising gracefully from a folded cotton prayer mat holding her dark smartphone angled strictly away from camera with glistening hopeful eyes, the twenty-three-year-old woman watches the phone light up suddenly as her forty-six-year-old mother steps swiftly to the doorway pointing eagerly. Medium two-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Moryom (prayerful emotional Bengali): “আল্লাহ, আর মাত্র কয়েক ঘণ্টা বাকি, আমার বাবার মানটা রক্ষা কোরো।”
+Rokeya Begum (eager urgent Bengali): “মরিয়ম, তোর ফোনে রিং বাজছে দেখ, তাড়াতাড়ি ধর।”
+Name this output: 200
+
+--------------------------------------------------------------------------------
+CLIP_201 | Act 4 | Sc 21
+REF_IMAGES: CHAR_05 — RUPA.png; CHAR_02 — MORYOM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. In the first half, inside a bright study corner at night beside a laptop monitor turned away from camera, the twenty-three-year-old friend in sky-blue salwar-kameez and round glasses speaks excitedly into her phone. In the second half, cut cleanly to the warm lamp-lit study room where the twenty-three-year-old woman in sage-green salwar-kameez presses a hand to her lips wide-eyed in disbelief holding her dark phone. Medium shots, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rupa (overjoyed excited Bengali): “মরিয়ম, প্রাইমারি শিক্ষক নিয়োগের চূড়ান্ত গেজেট দিয়েছে, তোর নাম একদম উপরে।”
+Moryom (speechless thrilled Bengali): “সত্যি বলছিস রূপা? আমার সরকারি চাকরি হয়ে গেছে?”
+Name this output: 201
+
+--------------------------------------------------------------------------------
+CLIP_202 | Act 4 | Sc 21
+REF_IMAGES: CHAR_02 — MORYOM.png; CHAR_04 — ROKEYA BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Inside the warm lamp-lit room late at night. Kneeling briefly in quiet thanksgiving beside the wooden chair wiping happy glistening eyes, the twenty-three-year-old woman rises into the warm embrace of her overjoyed forty-six-year-old mother in a mustard-ochre saree before sharing her heartfelt surprise plan for noon tomorrow. Close-medium two-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rokeya Begum (overjoyed emotional Bengali): “যা, এখনি বাবাকে খবরটা দে মা, মানুষটা কত কেঁদেছে।”
+Moryom (smiling determined Bengali): “না আম্মু, কাল চিঠিটা হাতে নিয়ে বাবার কাজের মাঠে সবার সামনে দেব।”
+Name this output: 202
+
+--------------------------------------------------------------------------------
+CLIP_203 | Act 4 | Sc 21
+REF_IMAGES: CHAR_01 — ABUL KASHEM.png; CHAR_02 — MORYOM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Warm evening cottage doorway leading onto the shaded veranda. Peeking curiously inward upon hearing joyful hushed laughter inside, the fifty-four-year-old father asks gently about tomorrow's noon meeting, and the twenty-three-year-old woman smiles warmly with quiet radiant confidence promising to meet him directly at the worksite. Medium two-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Abul Kashem (curious puzzled Bengali): “এত রাতে মা-মেয়ে কী নিয়ে এত খুশি রে? কাল কী বলব?”
+Moryom (radiant calm Bengali): “কাল দুপুরে কাজের মাঠেই আমি এসে সব প্রশ্নের উত্তর দেব বাবা।”
+Name this output: 203
+
+--------------------------------------------------------------------------------
+CLIP_204 | Act 4 | Sc 21
+REF_IMAGES: CHAR_01 — ABUL KASHEM.png; CHAR_02 — MORYOM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bright crisp morning sunlight outside the rural bamboo gate. Preparing to walk toward his construction worksite in his grey shirt and gamcha, the fifty-four-year-old father reminds gently about the noon deadline while the twenty-three-year-old woman dressed neatly in her clean ivory-and-maroon cotton saree nods cheerfully promising to arrive right on time. Medium two-shot, quiet morning ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Abul Kashem (anxious reminding Bengali): “দুপুর বারোটার আগেই চলে আসিস মা, মজিদের ভাগ্নেও আসছে।”
+Moryom (bright assuring Bengali): “একদম ঠিক বারোটার আগেই হাজির হব বাবা।”
+Name this output: 204
+
+--------------------------------------------------------------------------------
+CLIP_205 | Act 4 | Sc 21
+REF_IMAGES: CHAR_02 — MORYOM.png; CHAR_05 — RUPA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit district education office corridor at mid-morning filled with waiting adult candidates. Glancing anxiously down at her plain wristwatch as the waiting line moves slowly toward the wooden door, the twenty-three-year-old friend in sky-blue salwar-kameez and round glasses whispers urgently while the twenty-three-year-old woman in ivory-and-maroon saree steadies her breath holding her opaque file folder. Medium two-shot, quiet hallway ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rupa (anxious urgent Bengali): “দশটা চল্লিশ বেজে গেল মরিয়ম, এখনো আমাদের সিরিয়াল এল না।”
+Moryom (calm steady Bengali): “শান্ত থাক রূপা, আর কয়েক মিনিটের মধ্যেই কাগজ ভেরিফিকেশন শেষ হবে।”
+Name this output: 205
+
+--------------------------------------------------------------------------------
+CLIP_206 | Act 5 | Sc 22
+REF_IMAGES: CHAR_02 — MORYOM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Clean sunlit district education office room at eleven o'clock. Seated warmly behind his tidy government wooden desk, the forty-eight-year-old bespectacled male officer in a neat light-blue shirt hands over a crisp plain white unprinted official envelope sealed with a classic red circular office mark without readable text into the trembling hands of the twenty-three-year-old woman wearing her clean ivory-and-maroon cotton saree. Medium two-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Education Officer (warm congratulatory Bengali): “অভিনন্দন মরিয়ম, গ্রামের পাশের সরকারি প্রাথমিক বিদ্যালয়েই পোস্টিং হয়েছে।”
+Moryom (grateful emotional Bengali): “ধন্যবাদ স্যার, আজ আমার বাবার সারাজীবনের ঘাম সার্থক হলো।”
+Name this output: 206
+
+--------------------------------------------------------------------------------
+CLIP_207 | Act 5 | Sc 22
+REF_IMAGES: CHAR_02 — MORYOM.png; CHAR_04 — ROKEYA BEGUM.png; CHAR_05 — RUPA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bright sunlit education office corridor outside the room. Pressing the red-stamped plain white official envelope proudly to her chest with its face angled away from camera, the twenty-three-year-old woman shows it joyfully to her forty-six-year-old mother in a mustard-ochre saree and her twenty-three-year-old friend in sky-blue salwar-kameez and round glasses, who checks her watch urging fast departure. Medium three-shot, quiet hallway ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rokeya Begum (overjoyed emotional Bengali): “এই কাগজটাই আমাদের ঘর বদলে দিল মা, চল তাড়াতাড়ি বাবার কাছে।”
+Rupa (urgent excited Bengali): “ঘড়িতে এগারোটা দশ, এখনি রিকশা ধরতে হবে মরিয়ম।”
+Name this output: 207
+
+--------------------------------------------------------------------------------
+CLIP_208 | Act 5 | Sc 22
+REF_IMAGES: CHAR_02 — MORYOM.png; CHAR_04 — ROKEYA BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Cheerful sunlit town clothing and sweets shopfront free of readable signs at mid-morning. Hurrying briskly as she selects a crisp neatly folded off-white cotton panjabi beside a plain unmarked sweet box with her final tutoring savings, the twenty-three-year-old woman smiles happily beside her forty-six-year-old mother in a mustard-ochre saree. Medium two-shot, quiet street ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Moryom (proud joyful Bengali): “প্রথম উপহার হিসেবে বাবার জন্য এই নতুন পাঞ্জাবিটা নেব আম্মু।”
+Rokeya Begum (happy tender Bengali): “তোর বাবা আজ আনন্দ ধরে রাখতে পারবেন না মা, তাড়াতাড়ি চল।”
+Name this output: 208
+
+--------------------------------------------------------------------------------
+CLIP_209 | Act 5 | Sc 22
+REF_IMAGES: CHAR_06 — CONTRACTOR MAJID.png; CHAR_01 — ABUL KASHEM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bright midday sunlight across the rural dusty brick-and-earth road construction site. Tapping his wristwatch impatiently beside his thirty-year-old nephew standing arms folded, the forty-eight-year-old bearded contractor in his navy-and-white striped polo shirt taunts bluntly while the fifty-four-year-old father in his worn light-grey shirt and shoulder gamcha stands firmly defending his daughter's promise. Medium three-shot, quiet outdoor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Contractor Majid (impatient mocking Bengali): “পৌনে বারোটা বাজে কাশেম, তোমার মেয়ে কি ভয়ে পালিয়ে গেল নাকি?”
+Abul Kashem (firm worried Bengali): “এমন বলবেন না ভাই, আমার মেয়ে কথা দিয়েছে সে আসবেই।”
+Name this output: 209
+
+--------------------------------------------------------------------------------
+CLIP_210 | Act 5 | Sc 22
+REF_IMAGES: CHAR_06 — CONTRACTOR MAJID.png; CHAR_01 — ABUL KASHEM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same sunlit construction site as workers pause nearby. Stepping loyally beside the fifty-four-year-old father, the thirty-eight-year-old lean coworker in dusty light-blue shirt and brown towel asks calmly for ten more minutes, while the forty-eight-year-old bearded contractor in his striped polo shirt dismisses them with arrogant finality. Medium three-shot, quiet outdoor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Coworker Babul (supportive calm Bengali): “মজিদ ভাই, আর দশটা মিনিট অপেক্ষা করেন, মেয়েটা রওনা দিয়েছে হয়তো।”
+Contractor Majid (arrogant blunt Bengali): “গরিবের কথার কোনো দাম থাকে না, আজ সবার সামনে প্রমাণ হলো।”
+Name this output: 210
+
+--------------------------------------------------------------------------------
+CLIP_211 | Act 5 | Sc 22
+REF_IMAGES: CHAR_02 — MORYOM.png; CHAR_05 — RUPA.png; CHAR_04 — ROKEYA BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit tree-lined village footpath approaching the construction site near noon. Striding swiftly forward in her ivory-and-maroon saree carrying the plain white red-stamped envelope angled away from camera, the twenty-three-year-old woman walks determinedly alongside her twenty-three-year-old friend in sky-blue salwar-kameez and round glasses and her forty-six-year-old mother carrying the sweet box. Medium tracking three-shot, quiet outdoor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rupa (eager alert Bengali): “মাঠ তো দেখা যাচ্ছে মরিয়ম, ওই দেখ মজিদ চাচা দাঁড়িয়ে আছে।”
+Moryom (calm fearless Bengali): “আজ আমার কোনো ভয় নেই রূপা, বাবার সম্মান হাতে নিয়ে এসেছি।”
+Name this output: 211
+
+--------------------------------------------------------------------------------
+CLIP_212 | Act 5 | Sc 22
+REF_IMAGES: CHAR_01 — ABUL KASHEM.png; CHAR_06 — CONTRACTOR MAJID.png; CHAR_02 — MORYOM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Open sunlit village worksite trail at noon. In the distant sunny trail, the twenty-three-year-old woman in ivory-and-maroon saree walks in with her mother and friend holding the white envelope and sweet box. In the foreground beside brick stacks, the thirty-eight-year-old coworker in faded blue shirt points eagerly as the forty-eight-year-old bearded contractor smiles knowingly beside the anxious fifty-four-year-old father. Medium wide shot, quiet outdoor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Coworker Babul (surprised eager Bengali): “আরে কাশেম ভাই, আপনার মেয়ে আর ভাবী এদিকেই আসছেন দেখছি।”
+Contractor Majid (pleased knowing Bengali): “যাক, এবার বোধহয় বিয়েতে রাজি হয়েই মিষ্টি নিয়ে আসছে।”
+Name this output: 212
+
+--------------------------------------------------------------------------------
+CLIP_213 | Act 5 | Sc 22
+REF_IMAGES: CHAR_01 — ABUL KASHEM.png; CHAR_02 — MORYOM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunny rural brick construction site at noon. Stepping awkwardly forward wiping his dusty hands gently across his checkered gamcha, the fifty-four-year-old father speaks with shy concern toward his twenty-three-year-old daughter arriving cleanly in her ivory-and-maroon cotton saree, who smiles back calmly with deep radiant reverence. Medium two-shot, quiet outdoor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Abul Kashem (concerned hesitant Bengali): “রোদের মধ্যে কাজের মাঠে আসতে গেলি কেন মা? লোকজন কী বলবে।”
+Moryom (calm proud Bengali): “তোমার ঘামের জায়গাতেই সম্মান নিয়ে এসেছি বাবা।”
+Name this output: 213
+
+--------------------------------------------------------------------------------
+CLIP_214 | Act 5 | Sc 22
+REF_IMAGES: CHAR_06 — CONTRACTOR MAJID.png; CHAR_02 — MORYOM.png; CHAR_01 — ABUL KASHEM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Wide midday shot across the sunlit construction site. Adult male coworkers pause work gathering quietly in a respectful semicircle beside the fifty-four-year-old father, while the forty-eight-year-old bearded contractor in navy-and-white striped polo speaks expectantly to the twenty-three-year-old woman in ivory-and-maroon saree, who holds up the red-stamped plain white envelope angled away from camera with calm dignity. Quiet outdoor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Contractor Majid (expectant brisk Bengali): “মাশাল্লাহ, তা মা, ভাগ্নের সাথে বিয়ের ব্যাপারে কী ঠিক করলে বলো?”
+Moryom (calm dignified Bengali): “চাচা, বিয়ের কথা পরে, আগে বাবার হাতের উপহারটা দেখুন।”
+Name this output: 214
+
+--------------------------------------------------------------------------------
+CLIP_215 | Act 5 | Sc 22
+REF_IMAGES: CHAR_02 — MORYOM.png; CHAR_01 — ABUL KASHEM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit brick worksite surrounded by quiet watching coworkers. Kneeling gracefully down for one reverent second on the earth to touch her fifty-four-year-old father's dusty sandals in traditional respect before rising upright, the twenty-three-year-old woman holds the plain white official envelope with a red circular mark angled away from camera as her father stares amazed. Medium two-shot, quiet outdoor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Moryom (tender heartfelt Bengali): “বাবা, আমি লুকিয়ে তোমার জন্য এই সম্মান জিতে এনেছি।”
+Abul Kashem (amazed breathless Bengali): “কী উপহার রে মা? কী লেখা আছে এই সরকারি খামে?”
+Name this output: 215
+
+--------------------------------------------------------------------------------
+CLIP_216 | Act 5 | Sc 22
+REF_IMAGES: CHAR_02 — MORYOM.png; CHAR_01 — ABUL KASHEM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit construction worksite at midday. Placing the blank-looking folded white official paper angled away from camera showing no readable text gently into her fifty-four-year-old father's sun-weathered palms, the twenty-three-year-old woman reads it clearly through joyful glistening eyes as total hushed stillness settles over everyone nearby. Close-medium two-shot, quiet outdoor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Abul Kashem (humble trembling Bengali): “আমার পড়াশোনা কম মা, এই সরকারি কাগজে কী লেখা আছে পড়ে শোনা।”
+Moryom (joyful glowing Bengali): “লেখা আছে, দিনমজুর আবুল কাশেমের মেয়ে মরিয়ম সরকারি প্রাইমারি স্কুলের শিক্ষিকা।”
+Name this output: 216
+
+--------------------------------------------------------------------------------
+CLIP_217 | Act 5 | Sc 22
+REF_IMAGES: CHAR_01 — ABUL KASHEM.png; CHAR_04 — ROKEYA BEGUM.png; CHAR_02 — MORYOM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same sunlit worksite surrounded quietly by amazed coworkers. Freezing silently for one stunned joyful heartbeat gazing at the plain white folded paper in his hand, the fifty-four-year-old father clutches the official paper tightly against his chest with overwhelmed joyful emotion, while his forty-six-year-old wife in a mustard-ochre saree smiles proudly beside their twenty-three-year-old daughter. Medium three-shot, quiet outdoor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Abul Kashem (overwhelmed joyful Bengali): “তুই লুকিয়ে পড়ে সরকারি মাস্টার হয়েছিস মা? আমার মেয়ে আজ শিক্ষিকা?”
+Rokeya Begum (proud radiant Bengali): “হ্যাঁ গো, মেয়ে রাত জেগে আলো ঢেকে পড়ে তোমার ঘামের মান রেখেছে।”
+Name this output: 217
+
+--------------------------------------------------------------------------------
+CLIP_218 | Act 5 | Sc 22
+REF_IMAGES: CHAR_06 — CONTRACTOR MAJID.png; CHAR_01 — ABUL KASHEM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunny worksite beside stacked bricks. Glancing nervously down at the red-stamped white paper held away from camera before dropping his gaze toward the earth in deep stunned shame, the forty-eight-year-old bearded contractor in his striped polo shirt steps back silently as the thirty-eight-year-old coworker in faded blue shirt cheers warmly beside the beaming fifty-four-year-old father. Medium three-shot, quiet outdoor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Contractor Majid (stunned humbled Bengali): “একি কাণ্ড, তোমার মেয়ে সত্যি সত্যি সরকারি প্রাথমিক বিদ্যালয়ের শিক্ষক।”
+Coworker Babul (joyful admiring Bengali): “সাব্বাস মা, আজ কাশেম ভাইয়ের সব অপমান ধুয়ে মুছে গেল।”
+Name this output: 218
+
+--------------------------------------------------------------------------------
+CLIP_219 | Act 5 | Sc 22
+REF_IMAGES: CHAR_04 — ROKEYA BEGUM.png; CHAR_06 — CONTRACTOR MAJID.png; CHAR_01 — ABUL KASHEM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same sunlit worksite. Turning politely with quiet proud poise toward the forty-eight-year-old bearded contractor in navy-and-white striped polo shirt, the forty-six-year-old mother in a mustard-ochre saree speaks plainly beside her deeply moved fifty-four-year-old husband as the contractor nods softly in honest humiliation. Medium three-shot, quiet outdoor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rokeya Begum (proud calm Bengali): “আর কোনোদিন মেয়েকে বোঝা বলবে না তো মজিদ ভাই?”
+Contractor Majid (humbled quiet Bengali): “সত্যি ভাবী, আজ আমার চোখে আঙুল দিয়ে দেখিয়ে দিলে তোমরা।”
+Name this output: 219
+
+--------------------------------------------------------------------------------
+CLIP_220 | Act 5 | Sc 22
+REF_IMAGES: CHAR_01 — ABUL KASHEM.png; CHAR_02 — MORYOM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit construction worksite surrounded by smiling adult workers. Holding the open unmarked sweet box warmly toward the crowd, the twenty-three-year-old woman pauses gently as her fifty-four-year-old father wipes his happy glistening eyes lifting one hand respectfully asking everyone nearby to pause for a heartfelt word. Medium two-shot, quiet outdoor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Abul Kashem (moved earnest Bengali): “সবাই একটু দাঁড়ান, আজ আমার মেয়ের কাছে আমার কিছু বলার আছে।”
+Moryom (warm smiling Bengali): “কী বলবে বাবা? আজ তো কেবল আনন্দের দিন।”
+Name this output: 220
+
+--------------------------------------------------------------------------------
+CLIP_221 | Act 5 | Sc 23
+REF_IMAGES: CHAR_01 — ABUL KASHEM.png; CHAR_02 — MORYOM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Close-medium emotional two-shot in bright midday sunlight at the construction site. Clasping both of his twenty-three-year-old daughter's hands gently before everyone with deeply remorseful glistening eyes, the fifty-four-year-old father begs heartfelt forgiveness sincerely, and the twenty-three-year-old woman in ivory-and-maroon saree embraces her father closely with tender gratitude. Quiet outdoor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Abul Kashem (deeply remorseful emotional Bengali): “আমি মূর্খ বাবা তোর স্বপ্ন বুঝিনি, সেদিন বই সরিয়েছিলাম, আমাকে ক্ষমা করিস মা।”
+Moryom (loving emotional Bengali): “এমন বলো না বাবা, তোমার ঘাম আর দোয়াই আমাকে এখানে এনেছে।”
+Name this output: 221
+
+--------------------------------------------------------------------------------
+CLIP_222 | Act 5 | Sc 23
+REF_IMAGES: CHAR_06 — CONTRACTOR MAJID.png; CHAR_02 — MORYOM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunny brick worksite edge. Bowing his head deeply with hands folded respectfully toward the twenty-three-year-old woman in ivory-and-maroon cotton saree, the forty-eight-year-old bearded contractor in his striped polo shirt asks sincere pardon before turning quietly away with his nephew, while she replies gracefully with gentle dignity. Medium two-shot, quiet outdoor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Contractor Majid (humbled apologetic Bengali): “আমাকে ক্ষমা করে দিও মা, দিনমজুরের মেয়ে বলে সেদিন ছোট করেছিলাম।”
+Moryom (gracious dignified Bengali): “মনে রাখিনি চাচা, শুধু কোনো মেয়ের স্বপ্নকে আর ছোট করবেন না।”
+Name this output: 222
+
+--------------------------------------------------------------------------------
+CLIP_223 | Act 5 | Sc 23
+REF_IMAGES: CHAR_04 — ROKEYA BEGUM.png; CHAR_02 — MORYOM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit worksite beside stacked red bricks. Passing traditional sweets warmly out of the unmarked sweet box into the eager hands of all smiling coworkers, the twenty-three-year-old woman and her forty-six-year-old mother beam happily as the thirty-eight-year-old coworker in faded blue shirt praises warmly with cheerful applause. Medium three-shot, quiet outdoor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Coworker Babul (blessing warm Bengali): “দোয়া করি ভাই, এমন সোনার মেয়ে যেন সবার ঘরে জন্মায়।”
+Rokeya Begum (grateful joyful Bengali): “আপনাদের সবার দোয়াতেই মেয়েটা আজ এত বড় সম্মান পেল।”
+Name this output: 223
+
+--------------------------------------------------------------------------------
+CLIP_224 | Act 5 | Sc 23
+REF_IMAGES: CHAR_01 — ABUL KASHEM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit dusty worksite beside the brick stack. Setting his worn wooden spade gracefully down beside the stacked bricks in proud peaceful farewell, the fifty-four-year-old father drapes his checkered gamcha over his shoulder turning serenely toward his smiling thirty-eight-year-old coworker in faded light-blue shirt and brown towel. Medium two-shot, quiet outdoor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Abul Kashem (proud triumphant Bengali): “ভাইসব, আজই আমার মাটি কাটার শেষ দিন, মেয়ে আমাকে নতুন জীবন দিয়েছে।”
+Coworker Babul (warm admiring Bengali): “কাশেম ভাই, আপনার সারা জীবনের কষ্ট আজ সার্থক হলো।”
+Name this output: 224
+
+--------------------------------------------------------------------------------
+CLIP_225 | Act 5 | Sc 23
+REF_IMAGES: CHAR_01 — ABUL KASHEM.png; CHAR_02 — MORYOM.png; CHAR_05 — RUPA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit village trail leading away from the construction site toward home at midday. Clutching the white official envelope fondly to his chest with its face angled away from camera, the fifty-four-year-old father walks proudly homeward alongside his twenty-three-year-old daughter in ivory-and-maroon saree, her smiling twenty-three-year-old friend in sky-blue salwar-kameez and round glasses, and his wife. Medium tracking shot, quiet outdoor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rupa (joyful proud Bengali): “চলো চাচা, আজ পুরো গ্রাম তাকিয়ে দেখবে মরিয়মের মা-বাবাকে।”
+Abul Kashem (lighthearted happy Bengali): “আজ আমার পা দুটো আর ভারী লাগছে না রে মা।”
+Name this output: 225
+
+--------------------------------------------------------------------------------
+CLIP_226 | Act 5 | Sc 24
+REF_IMAGES: CHAR_01 — ABUL KASHEM.png; CHAR_02 — MORYOM.png; CHAR_04 — ROKEYA BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sun-drenched tree-lined village footpath leading homeward at midday. Walking side by side happily with his twenty-three-year-old daughter and forty-six-year-old wife, the fifty-four-year-old father stops briefly with a proud beaming smile as the thirty-four-year-old village neighbor aunt with dark hair in a neat bun and bright magenta printed saree greets them warmly with genuine admiration. Medium wide shot, quiet village ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Neighbor Aunt (delighted admiring Bengali): “শুনলাম তোর মেয়ে সরকারি স্কুলের শিক্ষিকা হয়েছে? গ্রামের গর্ব বাড়িয়ে দিল।”
+Abul Kashem (radiant proud Bengali): “হ্যাঁ বোন, সবই আল্লাহর রহমত আর মেয়ের জেদ।”
+Name this output: 226
+
+--------------------------------------------------------------------------------
+CLIP_227 | Act 5 | Sc 24
+REF_IMAGES: CHAR_02 — MORYOM.png; CHAR_01 — ABUL KASHEM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunny rural cottage courtyard back home in early afternoon. Presenting the crisp neatly folded off-white cotton panjabi respectfully with both hands into her fifty-four-year-old father's hands, the twenty-three-year-old woman in ivory-and-maroon saree beams brightly as her father holds the clean cloth against his chest deeply touched. Close-medium two-shot, quiet courtyard ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Moryom (loving cheerful Bengali): “বাবা, আর রোদে পোড়া শার্ট নয়, এই নতুন পাঞ্জাবিটা পরো।”
+Abul Kashem (deeply touched Bengali): “মেয়ের প্রথম উপহার পাব কোনোদিন ভাবিনি রে মা।”
+Name this output: 227
+
+--------------------------------------------------------------------------------
+CLIP_228 | Act 5 | Sc 24
+REF_IMAGES: CHAR_07 — BHABHI.png; CHAR_02 — MORYOM.png; CHAR_01 — ABUL KASHEM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Cheerful late-afternoon courtyard at the rural cottage. Wearing his clean pressed off-white cotton panjabi with calm quiet dignity beside his twenty-three-year-old daughter, the fifty-four-year-old father welcomes the thirty-four-year-old homemaker woman in a deep-teal handloom saree with light-cream border and the twenty-year-old adult female university honors student in pale peach-pink salwar-kameez carrying unmarked sweet boxes. Medium wide shot, quiet courtyard ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Bhabhi (warm joyful Bengali): “অভিনন্দন মরিয়ম, তোমার বাবা আজ সত্যিকারের একজন ভাগ্যবান পিতা।”
+College Student Tisha (admiring cheerful Bengali): “আপা, আপনার কাছে শিখেই আজ আমারও পড়াশোনায় সাহস বেড়েছে।”
+Name this output: 228
+
+--------------------------------------------------------------------------------
+CLIP_229 | Act 5 | Sc 24
+REF_IMAGES: CHAR_02 — MORYOM.png; CHAR_05 — RUPA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Wooden veranda lit warmly by a sunset bulb in early evening. Seated happily side by side flipping lovingly through plain closed and blank-edged notebooks held angled away from camera filled during secret midnight hours, the twenty-three-year-old woman in ivory-and-maroon saree and her twenty-three-year-old friend in sky-blue salwar-kameez and round glasses share warm nostalgic laughter. Medium two-shot, quiet evening ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rupa (warm nostalgic Bengali): “মনে আছে মরিয়ম, পুকুরপাড়ে বসে সেদিন শপথ নিয়েছিলি।”
+Moryom (grateful joyful Bengali): “তুই পাশে না থাকলে আজ এই দিন আসত না রূপা।”
+Name this output: 229
+
+--------------------------------------------------------------------------------
+CLIP_230 | Act 5 | Sc 24
+REF_IMAGES: CHAR_01 — ABUL KASHEM.png; CHAR_02 — MORYOM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Quiet warm amber-lit family room at night. Seated calmly near her fifty-four-year-old father in his clean pressed off-white cotton panjabi as he gently touches the plain blank cover of her old recruitment guidebook with peaceful serene eyes, the twenty-three-year-old woman smiles fondly beside his chair. Medium two-shot, quiet night ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Abul Kashem (wise tender Bengali): “ভেবেছিলাম বিয়েই নিরাপত্তা, আজ বুঝলাম শিক্ষাই মেয়ের আসল নিরাপত্তা।”
+Moryom (loving steady Bengali): “তুমি পাশে থাকলে কোনো ভয়ই আমাকে আটকাতে পারবে না বাবা।”
+Name this output: 230
+
+--------------------------------------------------------------------------------
+CLIP_231 | Act 5 | Sc 24
+REF_IMAGES: CHAR_01 — ABUL KASHEM.png; CHAR_02 — MORYOM.png; CHAR_04 — ROKEYA BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Crisp bright golden morning sunlight at the bamboo gate of the rural cottage. Ready for her first school morning in her neat ivory-and-maroon cotton saree carrying a neat dark document bag, the twenty-three-year-old teacher steps out beside her beaming fifty-four-year-old father in a crisp off-white panjabi while her forty-six-year-old mother in a clean sky-blue cotton saree waves fondly from the veranda. Medium three-shot, quiet morning ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Abul Kashem (beaming proud Bengali): “চল মা, মেয়ের চাকরির প্রথম দিন আমি নিজেই এগিয়ে দেব।”
+Rokeya Begum (blessing warm Bengali): “সাবধানে যাও, দোয়া রইল দুজনের ওপর।”
+Name this output: 231
+
+--------------------------------------------------------------------------------
+CLIP_232 | Act 5 | Sc 24
+REF_IMAGES: CHAR_01 — ABUL KASHEM.png; CHAR_02 — MORYOM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunny rural town market lane beside a clean roadside tea shop free of readable signs in morning sunlight. Walking proudly alongside his twenty-three-year-old daughter in ivory-and-maroon saree, the fifty-four-year-old father in crisp off-white panjabi pauses briefly as the fifty-five-year-old grey-bearded village elder in crisp white panjabi and white scarf steps humbly up apologizing gracefully, and the father answers with serene quiet dignity. Medium three-shot, quiet street ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Elder Guest (humbled apologetic Bengali): “কাশেম ভাই, আপনার মেয়ে সরকারি শিক্ষিকা! আমরা মানুষ চিনতে ভুল করেছিলাম।”
+Abul Kashem (dignified serene Bengali): “সময়ের শিক্ষা চাচা, মেয়ে নিজের যোগ্যতাতেই আসন বানিয়েছে।”
+Name this output: 232
+
+--------------------------------------------------------------------------------
+CLIP_233 | Act 5 | Sc 24
+REF_IMAGES: CHAR_01 — ABUL KASHEM.png; CHAR_02 — MORYOM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same sunlit town market lane outside the tea stall free of readable signs. Raising his hand respectfully with a bright proud smile, the forty-year-old tea stall keeper in a plain light shirt greets the fifty-four-year-old father in crisp white panjabi and his twenty-three-year-old teacher daughter warmly, and the twenty-three-year-old woman folds her hands gratefully answering with humble grace. Medium wide shot, quiet street ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tea Stall Keeper (admiring proud Bengali): “আগে কেউ পাত্তা দিত না, আজ কাশেম ভাইয়ের মেয়ে গ্রামের গর্ব।”
+Moryom (humble gracious Bengali): “আপনাদের দোয়া চাই চাচা, যেন সততার সাথে কাজ করতে পারি।”
+Name this output: 233
+
+--------------------------------------------------------------------------------
+CLIP_234 | Act 5 | Sc 25
+REF_IMAGES: CHAR_02 — MORYOM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Clean brightly whitewashed gate of a peaceful one-story village primary school building surrounded by leafy green trees in morning sunshine free of any wall signage. Stepping warmly forward in a crisp cream-and-forest-green handloom cotton saree and rimless glasses holding a small bouquet of fresh marigolds, the fifty-year-old female headmistress greets the twenty-three-year-old woman in ivory-and-maroon saree graciously with a warm welcoming smile. Medium two-shot, quiet morning ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Headmistress (warm welcoming Bengali): “স্বাগতম মরিয়ম ম্যাডাম, সংগ্রামী মেধাবী শিক্ষিকা পেয়ে আমাদের স্কুল ধন্য।”
+Moryom (humble sincere Bengali): “দোয়া করবেন ম্যাডাম, যেন প্রতিটি শিক্ষার্থীর পাশে থাকতে পারি।”
+Name this output: 234
+
+--------------------------------------------------------------------------------
+CLIP_235 | Act 5 | Sc 25
+REF_IMAGES: CHAR_02 — MORYOM.png; CHAR_01 — ABUL KASHEM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bright airy sunlit teacher office room inside the village school. Seated at a neat wooden desk writing neatly on a blank unprinted register page angled away from camera, the twenty-three-year-old teacher turns gratefully as the fifty-year-old headmistress in rimless glasses and cream-and-green saree gestures politely through the open office window toward the fifty-four-year-old father standing gently outdoors in crisp white panjabi with glistening proud eyes. Medium three-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Headmistress (kind respectful Bengali): “আপনার বাবাকে ভেতরে ডাকুন না, উনি বাইরে দাঁড়িয়ে কেন?”
+Moryom (warm proud Bengali): “আব্বা ভেতরে আসো, আমার এই চেয়ারের আসল মালিক তো তুমিই।”
+Name this output: 235
+
+--------------------------------------------------------------------------------
+CLIP_236 | Act 5 | Sc 25
+REF_IMAGES: CHAR_01 — ABUL KASHEM.png; CHAR_02 — MORYOM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Inside the clean sunlit school office room. Stepping respectfully indoors in his clean off-white panjabi, the fifty-four-year-old father watches shyly as the fifty-year-old headmistress in rimless glasses and cream-and-green saree rises warmly from her desk offering him a wooden chair beside his smiling twenty-three-year-old daughter. Medium three-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Headmistress (deeply respectful Bengali): “কাশেম সাহেব, মাটি কেটে যে সন্তান গড়েছেন, তাঁরাই সমাজের আসল রত্ন।”
+Abul Kashem (moved emotional Bengali): “আজ আমার ঘামের জীবনটা সার্থক হলো ম্যাডাম।”
+Name this output: 236
+
+--------------------------------------------------------------------------------
+CLIP_237 | Act 5 | Sc 25
+REF_IMAGES: CHAR_02 — MORYOM.png; CHAR_01 — ABUL KASHEM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. In the first half, focused closely on the sunlit front wall of a clean empty classroom, the twenty-three-year-old woman teacher in her crisp ivory-and-maroon saree stands beside a blank green chalkboard holding white chalk smiling brightly forward. In the second half, cut smoothly outside to the shaded veranda window where the fifty-four-year-old father in clean off-white panjabi watches joyfully smiling through proud glistening eyes. Medium shots, quiet morning ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Moryom (inspiring warm Bengali): “আজ থেকে আমরা সবাই মিলে স্বপ্ন দেখতে আর পরিশ্রম করতে শিখব।”
+Abul Kashem (moved joyful Bengali): “একসময় যার বই সরিয়ে দিয়েছিলাম, আজ সে-ই পুরো গ্রামের আলো।”
+Name this output: 237
+
+--------------------------------------------------------------------------------
+CLIP_238 | Act 5 | Sc 25
+REF_IMAGES: CHAR_01 — ABUL KASHEM.png; CHAR_04 — ROKEYA BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Rose-gold twilight across the peaceful wooden cottage veranda. Carefully folding his worn red-and-white checkered gamcha neatly one final time and placing it gently onto a wooden shelf beside a warmly glowing earthen evening lamp, the fifty-four-year-old father in clean off-white panjabi speaks softly forward with sincere paternal warmth beside his forty-six-year-old wife in sky-blue cotton saree smiling serenely. Medium two-shot, quiet evening ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Abul Kashem (sincere heartfelt Bengali): “বাবার প্রতি আমার অনুরোধ, মেয়েকে বিয়ে নয়, আগে স্বাবলম্বী হতে সাহায্য করুন।”
+Rokeya Begum (gentle affirming Bengali): “মেয়ে নিজের পায়ে দাঁড়ালে পুরো পরিবারের মুখ উজ্জ্বল হয়।”
+Name this output: 238
+
+--------------------------------------------------------------------------------
+CLIP_239 | Act 5 | Sc 25
+REF_IMAGES: CHAR_02 — MORYOM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sun-drenched green village footpath bordered by lush bright paddy fields in golden morning light the next day. Walking gracefully forward toward the distant whitewashed school building holding plain blank-covered books neatly in her ivory-and-maroon saree, the twenty-three-year-old adult teacher smiles peacefully speaking softly to herself with unwavering serene pride. Smooth medium tracking shot, quiet morning ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Moryom (serene inspiring Bengali): “হার মানলে গল্প শেষ হয়, আর লড়াই করলে জীবন শুরু হয়।”
+Moryom (radiant peaceful Bengali): “বাবার ঘামের প্রতিটা ফোঁটার সম্মান আমি সারাজীবন রক্ষা করব।”
+Name this output: 239
+
+--------------------------------------------------------------------------------
+CLIP_240 | Act 5 | Sc 25
+REF_IMAGES: CHAR_02 — MORYOM.png; CHAR_01 — ABUL KASHEM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit open gate of the peaceful one-story village primary school surrounded by leafy green trees free of any wall text. Pausing gracefully in front of the school entrance with a glowing confident smile holding her dark opaque document folder, the twenty-three-year-old teacher turns back joyfully as down the sunny village lane her proud fifty-four-year-old father in crisp off-white panjabi waves fondly in gentle slow pull-back framing. Wide cinematic shot, quiet morning ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Abul Kashem (proud heartfelt Bengali): “মেয়েরা বোঝা নয়, সঠিক সুযোগ পেলে মেয়েরাই বাবার সেরা সম্মান আনে।”
+Moryom (radiant joyful Bengali): “আর বাবার মুখের সেই গর্বিত হাসিটাই প্রতিটি সন্তানের সেরা পুরস্কার।”
+Name this output: 240
