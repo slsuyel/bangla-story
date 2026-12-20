@@ -1,4 +1,4 @@
-================================================================================
+﻿================================================================================
 STAGE 5: VIDEO GENERATION PROMPTS — BATCH 2 (CLIPS 061–120)
 ================================================================================
 Story: সুদের খাতায় বিক্রি হলো শেষ ভিটা… ৫ বছর পর দেশে ফিরে যেভাবে পুরো হিসাব উল্টে দিল প্রবাসী ছেলে!
@@ -13,8 +13,8 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Rural courtyard in soft late-afternoon light beside the sleek parked black motorcycle. Pointing calmly toward the motorcycle, the twenty-nine-year-old man in slate-blue shirt speaks evenly while the twenty-four-year-old woman in bright crimson saree steps protectively closer arguing back sharply beside her twenty-five-year-old husband. Medium three-shot, quiet courtyard ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Sakib (firm resolute Bengali): “আমার টাকায় কেনা সাড়ে চার লাখের বাইক আর নতুন জিনিস কালই বিক্রি হবে।”
-Nila (angry sharp Bengali): “বাড়ির একটা জিনিসও ছোঁবেন না, আমরা বিয়ের সময় এসব পেয়েছি।”
+Sakib (firm resolute Bengali): “আমার টাকায় কেনা সাড়ে চার লাখের বাইক কালই বিক্রি হবে।”
+Nila (angry sharp Bengali): “বাড়ির জিনিস ছোঁবেন না, বিয়ের সময় এসব পেয়েছি।”
 Name this output: 061
 
 --------------------------------------------------------------------------------
@@ -25,8 +25,8 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Inside the mother's lamp-lit modest room as evening settles. Leading his fifty-four-year-old mother in her faded olive-beige saree gently indoors and closing the wooden door calmly, the twenty-nine-year-old man listens quietly before assuring her with calm determination. Medium two-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Halima Begum (upset sad Bengali): “ওরা এক ফোঁটাও অনুতপ্ত নয় রে সাকিব, উল্টো তোকে দোষ দিচ্ছে।”
-Sakib (calm determined Bengali): “আমাকে দোষ দিয়ে লাভ নেই আম্মু, কাল সকালেই গ্রাম্য চেয়ারম্যানের কাছে যাব।”
+Halima Begum (upset sad Bengali): “ওরা একটুও অনুতপ্ত নয় সাকিব, উল্টো তোকে দোষ দিচ্ছে।”
+Sakib (calm determined Bengali): “দোষ দিয়ে লাভ নেই আম্মু, কালই গ্রাম্য চেয়ারম্যানের কাছে যাব।”
 Name this output: 062
 
 --------------------------------------------------------------------------------
@@ -38,7 +38,7 @@ VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds,
 Realistic live-action cinematic drama, 16:9. In the first half, inside the tiled wing room at early dusk, the twenty-five-year-old brother in burgundy polo shirt holds his dark smartphone angled away from camera speaking in tense anxiety. In the second half, cut cleanly to the parlor where the forty-six-year-old moneylender in white panjabi and maroon shawl listens confidently holding his phone. Medium shots, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
 Tanvir (panicked urgent Bengali): “চাচা, ভাই ব্যাংকের ১৮ লাখের সিলমোহর-মারা কাগজ নিয়ে এসেছে।”
-Rafiqul Mahajan (calm calculating Bengali): “ওতে কিচ্ছু যায় আসে না, কালই সকালে আমি সালিশ ডাকছি, তুই শুধু না করিস।”
+Rafiqul Mahajan (calm calculating Bengali): “কিছু যায় আসে না, কাল সকালে সালিশ ডাকছি, তুই না করিস।”
 Name this output: 063
 
 --------------------------------------------------------------------------------
@@ -49,8 +49,8 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Inside the mother's lamp-lit modest room in warm amber evening glow. Lifting a small faded cloth bundle and an unprinted blank-covered small notebook facing away from camera out of her old tin sewing box, the fifty-four-year-old mother places them gently before her twenty-nine-year-old son, who examines the closed ledger with puzzled sorrow. Close-medium two-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Halima Begum (quiet emotional Bengali): “দেখ সাকিব, এই পাঁচ বছরে তোর পাঠানো এক টাকার শাড়িও পরিনি আমি।”
-Sakib (puzzled gentle Bengali): “এটা কীসের খাতা আম্মু? প্রতিটা পাতায় এত ছোট ছোট টাকার হিসাব কেন?”
+Halima Begum (quiet emotional Bengali): “দেখ সাকিব, এই পাঁচ বছরে তোর টাকায় শাড়িও পরিনি আমি।”
+Sakib (puzzled gentle Bengali): “এটা কীসের খাতা আম্মু? প্রতি পাতায় এত হিসাব কেন?”
 Name this output: 064
 
 --------------------------------------------------------------------------------
@@ -61,8 +61,8 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Same warm lamp-lit room beside the tin sewing box. Turning blank-looking notebook edges gently aside with glistening deeply moved eyes, the twenty-nine-year-old man speaks with heavy emotion while his fifty-four-year-old mother explains softly with serene selflessness. Close-medium two-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Sakib (moved emotional Bengali): “আমি প্রতি মাসে চল্লিশ হাজার পাঠাতাম, আর তুমি পঞ্চাশ টাকায় কাঁথা সেলাই করেছো?”
-Halima Begum (tender selfless Bengali): “তুই বিদেশে কষ্ট পাবি ভেবে ভিডিও কলে কোনোদিন মুখ খুলিনি বাবা।”
+Sakib (moved emotional Bengali): “প্রতি মাসে চল্লিশ হাজার পাঠাতাম, আর তুমি কাঁথা সেলাই করেছো?”
+Halima Begum (tender selfless Bengali): “তুই কষ্ট পাবি ভেবে ভিডিও কলে মুখ খুলিনি বাবা।”
 Name this output: 065
 
 --------------------------------------------------------------------------------
@@ -73,8 +73,8 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Inside the mother's lamp-lit humble room. Pressing the small notebook gently against his heart and kneeling respectfully beside his seated fifty-four-year-old mother, the twenty-nine-year-old man bows his head in humble remorse as she strokes his hair warmly with loving comfort. Close-medium two-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Sakib (remorseful loving Bengali): “আমার চোখে ধুলো দিয়ে ওরা তোমাকে এমন বঞ্চনা করেছে, আমি ক্ষমা চাই মা।”
-Halima Begum (gentle affectionate Bengali): “তুই ক্ষমা চাইছিস কেন রে পাগল? তুই তো মাথার ঘাম পায়ে ফেলেছিস।”
+Sakib (remorseful loving Bengali): “চোখে ধুলো দিয়ে ওরা তোমাকে বঞ্চনা করেছে, ক্ষমা চাই মা।”
+Halima Begum (gentle affectionate Bengali): “ক্ষমা চাইছিস কেন পাগল? তুই তো ঘাম পায়ে ফেলেছিস।”
 Name this output: 066
 
 --------------------------------------------------------------------------------
@@ -85,8 +85,8 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Warm evening porch doorway of the rural cottage under a dim bulb. Holding a small steel curry bowl at the open gate, a forty-five-year-old warm rural neighbor woman with hair in a low bun and simple teal-and-cream printed cotton saree extends folded paper bills angled away from camera politely, while the twenty-nine-year-old man steps forward gently declining with deep respect. Medium three-shot, quiet evening ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Neighbor Aunt (kind friendly Bengali): “ও বোন হালিমা, সাকিব নাকি ফিরেছে? তোর সেলাইয়ের বাকি ২০০ টাকা এনেছি।”
-Sakib (warm polite Bengali): “খালা, আর কোনোদিন মাকে পরের বাড়িতে কাজ করতে হবে না, আমাকে মাফ করবেন।”
+Neighbor Aunt (kind friendly Bengali): “হালিমা, সাকিব ফিরেছে? তোর সেলাইয়ের বাকি ২০০ টাকা এনেছি।”
+Sakib (warm polite Bengali): “খালা, আর মাকে পরের বাড়ি কাজ করতে হবে না, মাফ করবেন।”
 Name this output: 067
 
 --------------------------------------------------------------------------------
@@ -97,7 +97,7 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Same porch doorway in evening bulb light. Glancing pointedly past the forty-five-year-old neighbor aunt in teal-and-cream saree toward the veranda doorway where the twenty-five-year-old brother in burgundy polo shirt and twenty-four-year-old woman in crimson saree stand watching silently, the aunt speaks bluntly before the brother retorts sharply. Medium wide shot, quiet evening ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Neighbor Aunt (blunt candid Bengali): “তোমার ভাই বউয়ের গয়না আর বাইকের অভাব নেই সাকিব, অথচ মায়ের পেট ভরত না।”
+Neighbor Aunt (blunt candid Bengali): “ভাই-বউয়ের গয়না আর বাইকের অভাব নেই, অথচ মায়ের পেট ভরত না।”
 Tanvir (irritated sharp Bengali): “চাচি, ঘরের কথায় নাক গলাতে আসবেন না, যান তো।”
 Name this output: 068
 
@@ -121,8 +121,8 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Inside the tiled wing sitting area at night beside an open travel suitcase. Pacing nervously back and forth in his burgundy polo shirt, the twenty-five-year-old brother speaks anxiously while the twenty-four-year-old woman in crimson saree folds bright clothes into the bag answering briskly. Medium two-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Tanvir (worried restless Bengali): “পাড়ার সবাই জেনে গেছে নীলা, কাল চেয়ারম্যানের সামনে আমার মুখ দেখানোর উপায় নেই।”
-Nila (calculating blunt Bengali): “মুখ দেখাতে না চাইলে কালই রফিকুলের দলিলে সই করে আমাদের ভাগ বের করো।”
+Tanvir (worried restless Bengali): “সবাই জেনে গেছে নীলা, কাল চেয়ারম্যানের সামনে মুখ দেখাব কীভাবে?”
+Nila (calculating blunt Bengali): “তাহলে কালই রফিকুলের দলিলে সই করে আমাদের ভাগ বের করো।”
 Name this output: 070
 
 --------------------------------------------------------------------------------
@@ -133,8 +133,8 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Warm evening porch doorway beside the parked motorcycle keys hanging on a wooden wall peg. Unhooking the motorcycle keys calmly into his palm, the twenty-nine-year-old man stands steady as the twenty-five-year-old brother steps swiftly out protesting emphatically beside the door. Medium two-shot, quiet evening ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Tanvir (alarmed sharp Bengali): “আমার বাইকের চাবি নিচ্ছো কেন ভাই? ওটা আমার নামে রেজিস্ট্রি।”
-Sakib (firm steady Bengali): “কাগজ তোর নামে হতে পারে, কিন্তু প্রতিটা কিস্তি গেছে আমার বিদেশের অ্যাকাউন্ট থেকে।”
+Tanvir (alarmed sharp Bengali): “আমার বাইকের চাবি নিচ্ছো কেন? ওটা আমার নামে রেজিস্ট্রি।”
+Sakib (firm steady Bengali): “নাম তোর, কিন্তু প্রতিটি কিস্তি গেছে আমার বিদেশের অ্যাকাউন্ট থেকে।”
 Name this output: 071
 
 --------------------------------------------------------------------------------
@@ -145,8 +145,8 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Same lamp-lit courtyard veranda. Stopping mid-step before his eldest brother's steady unflinching gaze, the twenty-five-year-old brother lowers his hand silently as the twenty-nine-year-old man speaks firmly, while the fifty-four-year-old mother steps gently between them urging calm focus. Medium three-shot, quiet evening ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Sakib (stern dignified Bengali): “তোর লজ্জা থাকলে ওই বাইকের চাবি নয়, মায়ের হাতের রূপার বালাটা ফেরত আন।”
-Halima Begum (calm gentle Bengali): “ওদের সাথে কথা বাড়াস না সাকিব, কালকের সালিশের প্রস্তুতি নে।”
+Sakib (stern dignified Bengali): “লজ্জা থাকলে বাইকের চাবি নয়, মায়ের রূপার বালাটা ফেরত আন।”
+Halima Begum (calm gentle Bengali): “ওদের সাথে কথা বাড়াস না সাকিব, সালিশের প্রস্তুতি নে।”
 Name this output: 072
 
 --------------------------------------------------------------------------------
@@ -157,8 +157,8 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Inside the moneylender's warm-lit parlor room at night. Sliding a plain blank unprinted official-looking parchment sheet face down away from camera across his wooden desk, the forty-six-year-old man in white panjabi and maroon shawl speaks slyly while the twenty-five-year-old brother in burgundy polo shirt stares uneasily across the table. Medium two-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Rafiqul Mahajan (confident smooth Bengali): “তোর মা পাঁচ বছর আগে সাদা কাগজে টিপসই দিয়েছিল, এই সেই ১৫ লাখের স্ট্যাম্প।”
-Tanvir (nervous hesitant Bengali): “কিন্তু ওটা তো ৬ লাখের সময়ের ছিল চাচা, চেয়ারম্যান যদি তারিখ ধরে ফেলে?”
+Rafiqul Mahajan (confident smooth Bengali): “তোর মা সাদা কাগজে টিপসই দিয়েছিল, এই সেই ১৫ লাখের স্ট্যাম্প।”
+Tanvir (nervous hesitant Bengali): “ওটা তো ৬ লাখের সময়ের চাচা, চেয়ারম্যান তারিখ ধরলে?”
 Name this output: 073
 
 --------------------------------------------------------------------------------
@@ -169,8 +169,8 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Same parlor desk in warm lamp light. Leaning quietly forward with a sly calculating half-smile, the forty-six-year-old moneylender in white panjabi and maroon shawl holds up two fingers tempting the twenty-five-year-old brother, who nods slowly giving in to temptation. Close-medium two-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Rafiqul Mahajan (tempting sly Bengali): “তুই বলবি ভাই টাকা দেয়নি, ভিটা দখল পেলে তোকে দুই লাখ বখশিশ দেব।”
-Tanvir (weak yielding Bengali): “ঠিক আছে চাচা, দুই লাখ নগদ হলে আমি আপনার পক্ষেই থাকব।”
+Rafiqul Mahajan (tempting sly Bengali): “বলবি ভাই টাকা দেয়নি, ভিটা পেলে তোকে দুই লাখ বখশিশ দেব।”
+Tanvir (weak yielding Bengali): “ঠিক আছে চাচা, দুই লাখ নগদ হলে আপনার পক্ষেই থাকব।”
 Name this output: 074
 
 --------------------------------------------------------------------------------
@@ -205,8 +205,8 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Inside the mother's lamp-lit modest room late at night. Sitting down gently on the wooden cot in deep heartbroken dismay, the fifty-four-year-old mother in her olive-beige saree holds her son's hand tightly while the twenty-nine-year-old man comforts her steadily with sharp resolute focus. Medium two-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Halima Begum (pained sad Bengali): “তানভীর এত নিচে নামবে ভাবিনি বাবা, তোর জন্য আজ আমার বুকটা ফেটে যাচ্ছে।”
-Sakib (steady determined Bengali): “ও জাল স্ট্যাম্প দেখাবে, আর কাল সকালেই রেজিস্ট্রি অফিস থেকে সত্যি বের করব।”
+Halima Begum (pained sad Bengali): “তানভীর এত নিচে নামবে ভাবিনি, তোর জন্য বুকটা ফেটে যাচ্ছে।”
+Sakib (steady determined Bengali): “ও জাল স্ট্যাম্প দেখাবে, কালই রেজিস্ট্রি অফিস থেকে সত্যি বের করব।”
 Name this output: 077
 
 --------------------------------------------------------------------------------
@@ -217,8 +217,8 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Sun-drenched tree-lined village footpath in crisp early morning sunlight. Walking briskly side by side carrying his opaque dark-blue plastic folder, the twenty-nine-year-old man in slate-blue shirt speaks respectfully with the fifty-eight-year-old bespectacled village deed scribe with white hair, round wire-frame glasses, white full-sleeve shirt, and pocket fountain pen. Medium tracking two-shot, quiet morning ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Deed Writer (clear earnest Bengali): “পাঁচ বছর আগে কেবল মূল ভিটার দলিল রেখে ৬ লাখ লেখা হয়েছিল সাকিব।”
-Sakib (focused sharp Bengali): “তাহলে রফিকুলের ১৫ লাখের স্ট্যাম্পটা কোন তারিখে কেনা, সেটাই ধরতে হবে চাচা।”
+Deed Writer (clear earnest Bengali): “পাঁচ বছর আগে মূল ভিটার দলিল রেখে ৬ লাখ লেখা হয়েছিল।”
+Sakib (focused sharp Bengali): “তাহলে রফিকুলের ১৫ লাখের স্ট্যাম্প কেনার তারিখটাই ধরতে হবে চাচা।”
 Name this output: 078
 
 --------------------------------------------------------------------------------
@@ -241,8 +241,8 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Same sunlit registry veranda desk with the large open register facing away from camera. Freezing suddenly with an excited triumphant finger resting on the ledger edge, the fifty-eight-year-old bespectacled deed scribe looks up smiling brightly at the twenty-nine-year-old man, whose face lights up immediately in calm vindication. Close-medium two-shot, quiet outdoor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Deed Writer (amazed excited Bengali): “আরে, এই স্ট্যাম্প নম্বর পাঁচ বছর আগের নয়, দুই বছর পর ২০২৩ সালে কেনা।”
-Sakib (triumphant calm Bengali): “তার মানে রফিকুল ভুয়া তারিখ বসিয়ে আমার মায়ের পুরনো কাগজ জাল করেছে।”
+Deed Writer (amazed excited Bengali): “আরে, এই স্ট্যাম্প নম্বর পাঁচ বছর আগের নয়, ২০২৩ সালে কেনা।”
+Sakib (triumphant calm Bengali): “মানে রফিকুল ভুয়া তারিখ বসিয়ে মায়ের পুরনো কাগজ জাল করেছে।”
 Name this output: 080
 
 --------------------------------------------------------------------------------
@@ -253,8 +253,8 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Same sunlit registry veranda desk. Sliding a blank-faced folded certified white sheet carefully inside the twenty-nine-year-old man's dark-blue plastic folder, the fifty-eight-year-old bespectacled scribe beams encouragingly while the eldest son zips his folder firmly with steady resolve. Close-medium two-shot, quiet outdoor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Deed Writer (proud reassuring Bengali): “এই কাগজটাই কাল চেয়ারম্যানের সালিশে রফিকুলের পুরো খেলা শেষ করে দেবে বাবা।”
-Sakib (resolute calm Bengali): “শুধু কাগজ নয় চাচা, আজ আমি তানভীরকেও নিজের মুখে সত্যি বলাব।”
+Deed Writer (proud reassuring Bengali): “এই কাগজটাই কাল চেয়ারম্যানের সালিশে রফিকুলের খেলা শেষ করে দেবে।”
+Sakib (resolute calm Bengali): “শুধু কাগজ নয় চাচা, তানভীরকেও নিজের মুখে সত্যি বলাব।”
 Name this output: 081
 
 --------------------------------------------------------------------------------
@@ -277,8 +277,8 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Shaded tiled veranda steps at midday. Stepping briskly beside the fifty-two-year-old proud elder in light-blue formal shirt and gold-rimmed glasses holding a small handbag, the twenty-four-year-old woman in bright crimson saree nods firmly as the twenty-five-year-old brother in burgundy polo shirt agrees evasively. Medium three-shot, quiet courtyard ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Nila's Father (blunt arrogant Bengali): “নিলামের ভিটায় আমি আমার মেয়েকে রাখব না, তানভীর, চল তুই আমাদের সাথে।”
-Tanvir (hurried uneasy Bengali): “হ্যাঁ আব্বা, রফিকুলের হাত থেকে দু লাখ পেলেই আমরা শহরে চলে যাব।”
+Nila's Father (blunt arrogant Bengali): “নিলামের ভিটায় মেয়েকে রাখব না, তানভীর, চল আমাদের সাথে।”
+Tanvir (hurried uneasy Bengali): “হ্যাঁ আব্বা, রফিকুলের দু লাখ পেলেই আমরা শহরে চলে যাব।”
 Name this output: 083
 
 --------------------------------------------------------------------------------
@@ -289,8 +289,8 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Courtyard steps in bright noon sun. Blocking the porch step calmly with unwavering poise, the twenty-nine-year-old man in slate-blue shirt delivers a quiet firm warning to his twenty-five-year-old brother, while behind him the fifty-two-year-old elder in light-blue shirt glares stubbornly before turning away. Medium three-shot, quiet courtyard ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Sakib (firm serious Bengali): “একটাই কথা মনে রাখিস, কাল সালিশে না এলে তোর বিরুদ্ধে মামলা হবে।”
-Nila's Father (defiant curt Bengali): “মামলার ভয় দেখাবেন না সাকিব, কাল আমরাও দেখব চেয়ারম্যান কী বিচার করেন।”
+Sakib (firm serious Bengali): “মনে রাখিস, কাল সালিশে না এলে তোর নামে বিচার বসাব।”
+Nila's Father (defiant curt Bengali): “বিচারের ভয় দেখাবেন না সাকিব, কাল চেয়ারম্যানের সামনেই দেখা হবে।”
 Name this output: 084
 
 --------------------------------------------------------------------------------
@@ -301,8 +301,8 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Shaded veranda doorway after visitors leave in bright midday sun. Gripping her twenty-nine-year-old son's arm anxiously, the fifty-four-year-old mother in her faded olive-beige saree looks deeply worried while he pats her hand holding up his dark-blue plastic folder calmly. Medium two-shot, quiet courtyard ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Halima Begum (anxious worried Bengali): “ওরা সবাই একজোট হয়ে গেছে রে বাবা, একা তুই কীভাবে পারবি?”
-Sakib (confident calming Bengali): “সত্যের সাথে থাকলে কেউ একা থাকে না মা, ব্যাংক আর রেজিস্ট্রি কাগজ আমার সাথে।”
+Halima Begum (anxious worried Bengali): “ওরা সবাই একজোট হয়ে গেছে বাবা, একা তুই কীভাবে পারবি?”
+Sakib (confident calming Bengali): “সত্যের সাথে কেউ একা নয় মা, ব্যাংকের কাগজ আমার সাথে।”
 Name this output: 085
 
 --------------------------------------------------------------------------------
@@ -313,8 +313,8 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Sunlit brick veranda office of the Union Parishad chairman in afternoon light. Seated comfortably behind a clean wooden table in his crisp cream cotton panjabi, dark charcoal-grey sleeveless waistcoat, and silver-rimmed glasses, the fifty-six-year-old elder chairman looks up attentively as the twenty-nine-year-old man places his open dark-blue folder politely on the table. Medium two-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Chairman Barek (curious serious Bengali): “রফিকুল তো আমাকেও বলল তুই নাকি পাঁচ বছরে এক টাকাও পাঠাসনি সাকিব।”
-Sakib (respectful firm Bengali): “চেয়ারম্যান চাচা, এই ১৮ লাখের ব্যাংক স্টেটমেন্টই প্রমাণ করবে কে মিথ্যা বলছে।”
+Chairman Barek (curious serious Bengali): “রফিকুল তো বলল তুই নাকি এক টাকাও পাঠাসনি সাকিব।”
+Sakib (respectful firm Bengali): “চেয়ারম্যান চাচা, এই ১৮ লাখের ব্যাংক স্টেটমেন্টই সত্যি প্রমাণ করবে।”
 Name this output: 086
 
 --------------------------------------------------------------------------------
@@ -325,8 +325,8 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Inside the clean Union Parishad office room in warm afternoon light. Adjusting his silver-rimmed spectacles while inspecting blank-faced stamped papers turned away from camera beside the fifty-eight-year-old white-haired deed scribe, the fifty-six-year-old elder chairman frowns deeply in stunned indignation. Medium three-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Chairman Barek (amazed firm Bengali): “১৮ লাখ টাকা ব্যাংকে পাঠিয়েও ভিটা নিলামে! আর স্ট্যাম্পটাও নাকি দুই বছর পরের?”
-Deed Writer (earnest solemn Bengali): “জি চেয়ারম্যান সাহেব, গরিব বিধবা মায়ের সাথে ওরা চরম জালিয়াতি করেছে।”
+Chairman Barek (amazed firm Bengali): “১৮ লাখ ব্যাংকে পাঠিয়েও ভিটা নিলামে! স্ট্যাম্পটাও নাকি দুই বছর পরের?”
+Deed Writer (earnest solemn Bengali): “জি চেয়ারম্যান সাহেব, বিধবা মায়ের সাথে ওরা বড় প্রতারণা করেছে।”
 Name this output: 087
 
 --------------------------------------------------------------------------------
@@ -337,8 +337,8 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Same neat Union Parishad office room in afternoon sun. Signing a blank white notice slip angled away from camera decisively on his desk, the fifty-six-year-old chairman in dark charcoal waistcoat speaks firmly and fairly, while the twenty-nine-year-old man nods calmly thanking him politely. Close-medium two-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Chairman Barek (just firm Bengali): “কাল সকাল দশটায় সবাইকে নিয়ে বসব, সত্যি যেটাই হোক, এক ফোঁটা ছাড় হবে না।”
-Sakib (polite resolute Bengali): “আমার একটাই অনুরোধ চাচা, পুরো গ্রামের সামনে যেন সব কাগজ পড়া হয়।”
+Chairman Barek (just firm Bengali): “কাল সকাল দশটায় সবাইকে নিয়ে বসব, সত্যের এক ফোঁটা ছাড় নেই।”
+Sakib (polite resolute Bengali): “অনুরোধ চাচা, পুরো গ্রামের সামনে সব কাগজ পড়া হোক।”
 Name this output: 088
 
 --------------------------------------------------------------------------------
@@ -349,8 +349,8 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Busy sunlit village market lane beside tea shops free of readable signs in late afternoon. Tapping his wooden walking cane proudly on the paved road, the forty-six-year-old moneylender in white panjabi and maroon shawl sneers openly, and the twenty-nine-year-old man holding his dark-blue plastic folder replies calmly with a knowing steady look. Medium two-shot, quiet street ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Rafiqul Mahajan (arrogant mocking Bengali): “চেয়ারম্যানের কাছে গিয়েছিলি? আমার ১৫ লাখের স্ট্যাম্পের সামনে কোনো কাগজ টিকবে না।”
-Sakib (calm pointed Bengali): “কাল সকাল দশটায় স্ট্যাম্পটা সাথে আনবেন চাচা, কত সালের স্ট্যাম্প সবাই দেখবে।”
+Rafiqul Mahajan (arrogant mocking Bengali): “চেয়ারম্যানের কাছে গিয়েছিলি? আমার ১৫ লাখের স্ট্যাম্পের সামনে কিছু টিকবে না।”
+Sakib (calm pointed Bengali): “সকাল দশটায় স্ট্যাম্পটা সাথে আনবেন চাচা, কত সালের সবাই দেখবে।”
 Name this output: 089
 
 --------------------------------------------------------------------------------
@@ -373,8 +373,8 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Warmly lit town hardware shop counter at late afternoon. Placing a plain brown sealed envelope gently beside a folded blank slip on the desk, the twenty-nine-year-old man confirms the exact balance with his thirty-year-old bearded friend, who nods warmly patting the second sealed envelope beside it. Close-medium two-shot, quiet shop ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Sakib (calm clear Bengali): “আসল ৬ লাখের ২ লাখ পেয়েছো, বাকি ৪ লাখ আমি কালই দিয়ে দেব।”
-Jahir (reassuring firm Bengali): “সুদখোরের চক্রবৃদ্ধি সুদের জাল খাতা কোনো আইন মানে না সাকিব, চার লাখই যথেষ্ট।”
+Sakib (calm clear Bengali): “আসল ৬ লাখের ২ লাখ পেয়েছো, বাকি ৪ লাখ কালই দেব।”
+Jahir (reassuring firm Bengali): “সুদের জাল খাতা আইন মানে না সাকিব, চার লাখই যথেষ্ট।”
 Name this output: 091
 
 --------------------------------------------------------------------------------
@@ -385,8 +385,8 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Rural cottage bamboo gate in warm golden evening twilight. Standing outside the gate gesturing toward a heavy metal padlock in hand, a rough thirty-six-year-old local errand man in a dark shirt delivers a blunt message, while the twenty-nine-year-old eldest son stands squarely inside the gate replying evenly with calm strength. Medium two-shot, quiet dusk ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Rafiqul's Man (blunt stern Bengali): “মহাজন বলেছেন, কাল দশটার আগে টাকা রেডি না থাকলে গেটে তালা পড়ে যাবে।”
-Sakib (steady firm Bengali): “তোর মহাজনকে বলিস, কাল দশটায় চেয়ারম্যানের মাঠে আসতে, তালা কে দেখে নেব।”
+Rafiqul's Man (blunt stern Bengali): “মহাজন বলেছেন, কাল দশটার আগে টাকা না দিলে গেটে তালা পড়বে।”
+Sakib (steady firm Bengali): “মহাজনকে বলিস, দশটায় চেয়ারম্যানের মাঠে আসতে, তালা কে দেখে নেব।”
 Name this output: 092
 
 --------------------------------------------------------------------------------
@@ -397,8 +397,8 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Shaded cottage veranda at early evening under porch bulb glow. Stepping out anxiously in his burgundy polo shirt, the twenty-five-year-old brother questions his eldest brother uneasily, while the twenty-nine-year-old man pauses calmly on the porch step answering with quiet piercing truth. Medium two-shot, quiet evening ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Tanvir (nervous puzzled Bengali): “তুমি এত শান্ত আছো কীভাবে ভাই? কাল ১৫ লাখ কোথা থেকে দেবে?”
-Sakib (calm firm Bengali): “১৫ লাখ কেন দেব তানভীর? চোরাই সুদের টাকা দিতে আমি বিদেশ যাইনি।”
+Tanvir (nervous puzzled Bengali): “তুমি এত শান্ত কীভাবে ভাই? কাল ১৫ লাখ কোথা থেকে দেবে?”
+Sakib (calm firm Bengali): “১৫ লাখ কেন দেব তানভীর? মিথ্যা সুদ দিতে বিদেশ যাইনি।”
 Name this output: 093
 
 --------------------------------------------------------------------------------
@@ -409,8 +409,8 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Inside the mother's lamp-lit humble room at night. Checking the opaque dark-blue plastic folder quietly together atop the small tin box, the fifty-four-year-old mother looks worriedly toward her twenty-nine-year-old son, who wraps a warm comforting arm gently around her shoulders smiling reassuringly. Medium two-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Halima Begum (worried anxious Bengali): “কাল যেন কোনো নতুন বিপদ না বাধায় ওরা, আমার বুক ধুকপুক করছে বাবা।”
-Sakib (warm calming Bengali): “কোনো ভয় নেই আম্মু, আল্লাহর ওপর ভরসা রাখো, আমাদের সব প্রমাণ তৈরি আছে।”
+Halima Begum (worried anxious Bengali): “কাল যেন নতুন বিপদ না বাধায় ওরা, বুক ধুকপুক করছে বাবা।”
+Sakib (warm calming Bengali): “ভয় নেই আম্মু, আল্লাহর ওপর ভরসা রাখো, সব প্রমাণ তৈরি।”
 Name this output: 094
 
 --------------------------------------------------------------------------------
@@ -529,8 +529,8 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Inside the tiled room late at night beside the wardrobe. Resting his head heavily in his palms while seated on a chair, the twenty-five-year-old brother speaks with rising dread, while the twenty-four-year-old woman in crimson saree calmly snaps shut her packed bag beside gold bangles answering sharply. Medium two-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Tanvir (distressed anxious Bengali): “দুই দিকেই ফেঁসে গেছি নীলা, একদিকে ভাইয়ের কাগজ, অন্যদিকে মহাজনের চাপ।”
-Nila (curt brisk Bengali): “সকালে যা খুশি হোক, আমি গয়না আর ব্যাগ নিয়ে বাপের বাড়ি যেতে তৈরি।”
+Tanvir (distressed anxious Bengali): “দুই দিকেই ফেঁসেছি নীলা, একদিকে ভাইয়ের কাগজ, অন্যদিকে মহাজনের চাপ।”
+Nila (curt brisk Bengali): “সকালে যা হোক, আমি গয়না আর ব্যাগ নিয়ে বাপের বাড়ি যাচ্ছি।”
 Name this output: 104
 
 --------------------------------------------------------------------------------
@@ -541,8 +541,8 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Same tiled sitting area late at night. Looking up slowly in genuine stunned shock at his twenty-four-year-old wife's self-centered departure preparation, the twenty-five-year-old brother in burgundy polo shirt speaks bitterly, and she answers curtly brushing past toward the table. Close-medium two-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Tanvir (stunned hurt Bengali): “আমার ভাইয়ের টাকায় গয়না গড়লে, আর আজ বিপদে আমাকে ফেলে চলে যাবে?”
-Nila (unfeeling sharp Bengali): “এত বড় বড় কথা মানায় না, আগে নিজের ঘর বাঁচাও তারপর বলবে।”
+Tanvir (stunned hurt Bengali): “ভাইয়ের টাকায় গয়না গড়লে, আর বিপদে আমাকে ফেলে চলে যাবে?”
+Nila (unfeeling sharp Bengali): “বড় কথা মানায় না, আগে নিজের ঘর বাঁচাও তারপর বলবে।”
 Name this output: 105
 
 --------------------------------------------------------------------------------
@@ -565,8 +565,8 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Same sunny rural road just outside the bamboo gate as a few village neighbors gather watching. Turning smoothly toward the small morning crowd, the forty-six-year-old moneylender in white panjabi and maroon shawl gestures dismissively, but the fifty-year-old lean elder neighbor in striped white shirt and dark lungi answers back evenly. Medium three-shot, quiet street ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Rafiqul Mahajan (sneering sharp Bengali): “শুনো সবাই, ও নাকি প্রবাস থেকে খালি হাতে ফিরে জাল কাগজ বানিয়ে এনেছে।”
-Neighbor Majid (firm fair Bengali): “খালি হাতে আসুক আর ভরা হাতে, আর তিন ঘণ্টা পর মাঠেই সব প্রমাণ হবে।”
+Rafiqul Mahajan (sneering sharp Bengali): “শুনো সবাই, ও খালি হাতে ফিরে জাল কাগজ বানিয়ে এনেছে।”
+Neighbor Majid (firm fair Bengali): “খালি হাতে আসুক বা ভরা হাতে, তিন ঘণ্টা পরই প্রমাণ হবে।”
 Name this output: 107
 
 --------------------------------------------------------------------------------
@@ -577,8 +577,8 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Open bamboo gate of the sunlit cottage courtyard. Stepping forward right beside her eldest son with unexpected calm strength in her faded olive-beige saree, the fifty-four-year-old mother stands tall facing the forty-six-year-old moneylender, who pockets his padlock slowly with a stern parting gaze. Medium two-shot, quiet morning ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Halima Begum (courageous firm Bengali): “তিন দিনের মেয়াদ এখনো বাকি রফিকুল, আইনের বাইরে গিয়ে জোর কোরো না।”
-Rafiqul Mahajan (curt confident Bengali): “ঠিক আছে, সকাল দশটায় মাঠের সবার সামনেই তোর ছেলের মুখোশ খুলব।”
+Halima Begum (courageous firm Bengali): “তিন দিনের মেয়াদ বাকি রফিকুল, আইনের বাইরে গিয়ে জোর কোরো না।”
+Rafiqul Mahajan (curt confident Bengali): “ঠিক আছে, সকাল দশটায় মাঠের সবার সামনে তোর মুখোশ খুলব।”
 Name this output: 108
 
 --------------------------------------------------------------------------------
@@ -602,7 +602,7 @@ VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds,
 Realistic live-action cinematic drama, 16:9. Sunlit paved rural-town showroom frontage free of readable text signs in crisp morning light. Pausing outside beside clean parked motorcycles, the twenty-nine-year-old man in slate-blue shirt questions a thirty-four-year-old local showroom dealer in a plain olive casual shirt, who nods briskly confirming the transaction straight away. Medium two-shot, quiet street ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
 Sakib (polite direct Bengali): “ভাই, গত বছর তানভীরের বাইকের টাকা কোন ব্যাংক থেকে দেওয়া হয়েছিল?”
-Bike Dealer (clear helpful Bengali): “আপনার পাঠানো রেমিট্যান্স অ্যাকাউন্ট থেকেই পুরো সাড়ে চার লাখ টাকা ট্রান্সফার হয়েছিল ভাই।”
+Bike Dealer (clear helpful Bengali): “আপনার রেমিট্যান্স অ্যাকাউন্ট থেকেই সাড়ে চার লাখ ট্রান্সফার হয়েছিল।”
 Name this output: 110
 
 --------------------------------------------------------------------------------
@@ -613,8 +613,8 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Inside the clean town hardware store in bright mid-morning daylight. Sliding a sealed plain brown cash pouch and blank-backed white stamped official letter angled away from camera across the counter, the thirty-year-old bearded friend in mustard-khaki shirt smiles proudly as the twenty-nine-year-old man places them gently alongside his own sealed envelope. Close-medium two-shot, quiet shop ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Jahir (upbeat proud Bengali): “ব্যাংক ম্যানেজার আসলাম সাহেব নিজের সিলসহ ১৮ লাখের স্টেটমেন্ট কনফার্মেশন লেটার দিয়েছেন।”
-Sakib (grateful relieved Bengali): “আলহামদুলিল্লাহ, এই আড়াই লাখের সাথে তোর দেড় লাখ মিলে পুরো চার লাখ তৈরি।”
+Jahir (upbeat proud Bengali): “ম্যানেজার আসলাম সাহেব সিলসহ ১৮ লাখের স্টেটমেন্ট কনফার্মেশন দিয়েছেন।”
+Sakib (grateful relieved Bengali): “আলহামদুলিল্লাহ, এই আড়াই লাখে তোর দেড় লাখ মিলে চার লাখ তৈরি।”
 Name this output: 111
 
 --------------------------------------------------------------------------------
@@ -625,8 +625,8 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Sunlit paved walkway outside the town hardware shop as they lock up briefly to ride back together. Slinging the cloth bag holding all documents and envelopes securely over one shoulder, the thirty-year-old bearded friend encourages warmly while the twenty-nine-year-old man steps briskly ahead with serious calm resolve. Medium two-shot, quiet street ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Jahir (confident enthusiastic Bengali): “আজ চেয়ারম্যানের মাঠে পুরো এলাকা দেখবে একজন সৎ প্রবাসী কীভাবে হিসাব আদায় করে।”
-Sakib (steady solemn Bengali): “তানভীর আমার ভাই ছিল জহির, কিন্তু মায়ের ওপর অন্যায়ের বিচার আমাকে করতেই হবে।”
+Jahir (confident enthusiastic Bengali): “আজ মাঠে সবাই দেখবে সৎ প্রবাসী কীভাবে হিসাব আদায় করে।”
+Sakib (steady solemn Bengali): “তানভীর ভাই ছিল জহির, কিন্তু মায়ের অন্যায়ের বিচার আমাকে করতেই হবে।”
 Name this output: 112
 
 --------------------------------------------------------------------------------
@@ -637,8 +637,8 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Open shaded village roadside tea stall in morning sun. Seated on a wooden bench holding a small teacup surrounded by curious villagers, the forty-six-year-old moneylender in white panjabi and maroon shawl speaks emphatically spreading doubt, while the thirty-eight-year-old tea vendor in faded grey t-shirt and checkered towel pours tea calmly replying fairly. Medium three-shot, quiet street ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Rafiqul Mahajan (sharp boastful Bengali): “সাকিব তো কোনো টাকা দেয়নি, ওর বাবার সই করা ১৫ লাখের স্ট্যাম্প আমার হাতে।”
-Tea Stall Keeper (calm fair Bengali): “একটু অপেক্ষা করেন মহাজন, সাকিব ভাই শহরে গেছেন কাগজ আনতে।”
+Rafiqul Mahajan (sharp boastful Bengali): “সাকিব টাকা দেয়নি, ওর বাবার সই করা ১৫ লাখের স্ট্যাম্প হাতে।”
+Tea Stall Keeper (calm fair Bengali): “অপেক্ষা করেন মহাজন, সাকিব ভাই শহরে গেছেন কাগজ আনতে।”
 Name this output: 113
 
 --------------------------------------------------------------------------------
@@ -685,8 +685,8 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Same sunlit tiled room doorway. Stepping directly in front of her suitcase pleadingly, the twenty-five-year-old brother demands his brother's invested shop money back immediately, while the twenty-four-year-old woman in crimson saree laughs dismissively shaking her head curtly. Close-medium two-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Tanvir (desperate urgent Bengali): “তোমার ভাইয়ের দোকানে দেওয়া আমার তিন লাখ টাকা এখনই ফেরত লাগবে নীলা।”
-Nila (dismissive blunt Bengali): “কোন টাকা? আমার ভাইয়ের দোকান তো কবেই বন্ধ, ওই টাকা আর পাবে না।”
+Tanvir (desperate urgent Bengali): “তোমার ভাইয়ের দোকানে দেওয়া আমার তিন লাখ এখনই ফেরত লাগবে নীলা।”
+Nila (dismissive blunt Bengali): “ভাইয়ের দোকান কবেই বন্ধ, ওই টাকা আর পাবে না।”
 Name this output: 117
 
 --------------------------------------------------------------------------------
@@ -697,8 +697,8 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Shaded veranda steps outside the tiled wing in bright morning light. Sinking heavily down onto the veranda step in stunned remorse, the twenty-five-year-old brother stares up in disbelief as the twenty-four-year-old woman in crimson saree picks up her bag curtly, while the fifty-four-year-old mother watches silently from the far doorway. Medium three-shot, quiet courtyard ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Tanvir (broken emotional Bengali): “মায়ের ভাত কেড়ে, ভাইকে ঠকিয়ে তোমাদের দিলাম, আর আজ তুমি হাত ঝেড়ে নিলে?”
-Nila (curt unfeeling Bengali): “নিজের দোষ অন্যের ঘাড়ে চাপিয়ো না, ভাগ্য ভালো থাকলে পরে দেখা হবে।”
+Tanvir (broken emotional Bengali): “মায়ের ভাত কেড়ে, ভাইকে ঠকিয়ে দিলাম, আর তুমি হাত ঝেড়ে নিলে?”
+Nila (curt unfeeling Bengali): “নিজের দোষ অন্যকে দিয়ো না, ভাগ্য ভালো থাকলে দেখা হবে।”
 Name this output: 118
 
 --------------------------------------------------------------------------------
@@ -710,7 +710,7 @@ VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds,
 Realistic live-action cinematic drama, 16:9. Sunlit courtyard gate as a passenger cycle-rickshaw rolls out past the fence in the distant background. Stepping gently out onto the veranda beside her seated twenty-five-year-old son, the fifty-four-year-old mother in her olive-beige saree speaks softly with sad wisdom while he bows his head deeply ashamed. Medium two-shot, quiet courtyard ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
 Halima Begum (sad wise Bengali): “দেখলি তো তানভীর? সত্যের বিপরীতে দাঁড়ানো মানুষ শেষমেশ একা হয়ে যায়।”
-Tanvir (remorseful heavy Bengali): “আম্মু, আমি তো বড় ভাই আর তোমার চোখে আর দাঁড়ানোর যোগ্য নেই।”
+Tanvir (remorseful heavy Bengali): “আম্মু, আমি তো ভাই আর তোমার সামনে দাঁড়ানোর যোগ্য নেই।”
 Name this output: 119
 
 --------------------------------------------------------------------------------
@@ -721,6 +721,6 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Shaded veranda bench in bright morning sun. Unstrapping his shiny silver wristwatch gently and setting it alongside blank folded paper documents angled away from camera onto the bench before his mother, the twenty-five-year-old brother speaks earnestly while the fifty-four-year-old mother looks back with gentle quiet sorrow. Close-medium two-shot, quiet courtyard ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Tanvir (remorseful resolute Bengali): “রফিকুলের কথায় মিথ্যা বলব না মা, ভাইকে বলো, বাইক বেচে টাকা ফেরত দেব।”
-Halima Begum (quiet heavy Bengali): “এই কথাটা যদি তুই গতকাল বলতিস বাবা, তাহলে আজ এতটা লজ্জা পেতে হতো না।”
+Tanvir (remorseful resolute Bengali): “রফিকুলের কথায় মিথ্যা বলব না মা, বাইক বেচে টাকা ফেরত দেব।”
+Halima Begum (quiet heavy Bengali): “কথাটা গতকাল বলতিস বাবা, আজ এত লজ্জা হতো না।”
 Name this output: 120
