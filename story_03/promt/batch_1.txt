@@ -1,0 +1,726 @@
+﻿================================================================================
+STAGE 5: VIDEO GENERATION PROMPTS — STORY 03 BATCH 1 (CLIPS 001–060)
+================================================================================
+Story: লজ্জায় নাইটগার্ড বাবাকে দারোয়ান বলেছিল মেয়ে—সেই বাবার টর্চলাইটেই বাঁচল শ্বশুরবাড়ির মান!
+Model: Google Flow (Omni 1.2 Flash) | 360p | 10s | 16:9
+Strict Locks: Max 4 Permanent Refs Storywide | Max 3 REF_IMAGES/Clip | Zero Text | 24+ Cast
+
+--------------------------------------------------------------------------------
+CLIP_001 | Act 1 | Sc 01
+REF_IMAGES: CHAR_01 — JABBAR MIA.png; CHAR_04 — BILKIS BEGUM.png; CHAR_02 — TASNIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Mist-tinted night exterior outside a bright commercial market complex gate around ten-thirty PM free of readable signs. Standing upright beside the iron gate in his navy-blue guard uniform shirt, khaki trousers, and navy cap holding a heavy black torchlight, the fifty-eight-year-old guard bows politely as a fifty-four-year-old woman in maroon-and-gold silk saree and gold jewelry passes toward a parked car with a twenty-six-year-old woman in soft pastel-rose salwar kameez and white dupatta. Medium wide three-shot, quiet night street ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Bilkis Begum (haughty sharp Bengali): “এই দারোয়ান, সারারাত জেগে গেটটা ঠিকমতো পাহারা দিয়ো!”
+Jabbar Mia (humble quiet Bengali): “জি ম্যাডাম, চিন্তা করবেন না।”
+Name this output: 001
+
+--------------------------------------------------------------------------------
+CLIP_002 | Act 1 | Sc 01
+REF_IMAGES: CHAR_04 — BILKIS BEGUM.png; CHAR_01 — JABBAR MIA.png; CHAR_02 — TASNIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same mist-lit market gate beside the parked dark sedan at night. Opening her designer handbag with condescending posture in maroon-and-gold silk saree, the fifty-four-year-old woman extends a single folded paper bill angled away from camera into the guard's rough hand, while the pale twenty-six-year-old bride in pastel-rose salwar kameez urges her anxiously toward the open car door. Medium three-shot, quiet night ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Bilkis Begum (condescending blunt Bengali): “নাও, এই ২০০ টাকায় চা খেয়ো।”
+Tasnim (anxious hurried Bengali): “আম্মা, চলুন, রাত অনেক হয়েছে।”
+Name this output: 002
+
+--------------------------------------------------------------------------------
+CLIP_003 | Act 1 | Sc 01
+REF_IMAGES: CHAR_01 — JABBAR MIA.png; CHAR_02 — TASNIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Market complex gate beside the open rear car door at night. Starting to hand the folded paper bill back, the fifty-eight-year-old guard in navy uniform catches the pleading distressed eyes of the twenty-six-year-old bride seated just inside the car window in pastel-rose salwar kameez, lowers his head meekly accepting quietly while she turns aside silently with glistening eyes. Close-medium two-shot, quiet night engine hum ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar Mia (gentle subdued Bengali): “থাক মা, আপনাদের দোয়াই যথেষ্ট।”
+Tasnim (heavy inward Bengali): “নিজের বাবাকে অচেনা বলতে বুক ফাটছে!”
+Name this output: 003
+
+--------------------------------------------------------------------------------
+CLIP_004 | Act 1 | Sc 01
+REF_IMAGES: CHAR_02 — TASNIM.png; CHAR_04 — BILKIS BEGUM.png; CHAR_03 — FAHIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dimly lit interior of a moving sedan driving along quiet night streets. Looking silently backward through the rear window in pastel-rose salwar kameez, the twenty-six-year-old bride listens painfully as the fifty-four-year-old mother-in-law in maroon-and-gold saree makes a dismissive remark beside the thirty-year-old husband wearing black-rimmed rectangular glasses, white shirt, and navy blazer. Medium three-shot, low steady vehicle hum ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Bilkis Begum (snide casual Bengali): “নতুন বউয়ের দূরসম্পর্কের লোক, তবু কত গরিব!”
+Fahim (mild matter-of-fact Bengali): “সৎ মানুষ বলেই নাইটগার্ডের কাজে রেখেছি।”
+Name this output: 004
+
+--------------------------------------------------------------------------------
+CLIP_005 | Act 1 | Sc 01
+REF_IMAGES: CHAR_04 — BILKIS BEGUM.png; CHAR_02 — TASNIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Moving car backseat under passing yellow streetlights at night. Turning her chin smoothly toward the twenty-six-year-old bride in pastel-rose salwar kameez delivering a sharp warning in maroon-and-gold saree, the fifty-four-year-old mother-in-law frowns slightly when the bride answers steadily staring straight ahead. Close-medium two-shot, quiet night car cabin ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Bilkis Begum (stern haughty Bengali): “বড় ঘরে এসেছ, গরিব আত্মীয় দূরেই রাখবে।”
+Tasnim (quiet dignified Bengali): “উনি নিজের কাজ করেন, অসম্মানের নয়।”
+Name this output: 005
+
+--------------------------------------------------------------------------------
+CLIP_006 | Act 1 | Sc 01
+REF_IMAGES: CHAR_01 — JABBAR MIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Small dim market guard booth beside the locked iron gate under a single warm bulb. Seated calmly on a wooden stool in his navy guard uniform with his heavy black torchlight resting beside an open unprinted blank-appearing logbook angled away from camera, the fifty-eight-year-old guard tucks the folded note neatly into his shirt pocket with moist gentle eyes. Close-medium shot, quiet late-night street breeze ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar Mia (tender inward Bengali): “মেয়ের সুখের জন্য অচেনাই রইলাম।”
+Jabbar Mia (soft blessing Bengali): “তুই সুখে থাক মা।”
+Name this output: 006
+
+--------------------------------------------------------------------------------
+CLIP_007 | Act 1 | Sc 01
+REF_IMAGES: CHAR_04 — BILKIS BEGUM.png; CHAR_02 — TASNIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Spacious bright upscale apartment living room at night with marble floors and cushioned sofa set. Settling comfortably onto the sofa in her maroon-and-gold silk saree and gold jewelry laying down her handbag, the fifty-four-year-old mother-in-law issues a brisk rule to the twenty-six-year-old bride standing respectfully in pastel-rose salwar kameez before answering meekly. Medium two-shot, quiet indoor night ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Bilkis Begum (curt commanding Bengali): “কাল পার্টিতে গেটের ওই লোক যেন না আসে!”
+Tasnim (subdued polite Bengali): “উনি এ বাসায় আসেন না আম্মা।”
+Name this output: 007
+
+--------------------------------------------------------------------------------
+CLIP_008 | Act 1 | Sc 01
+REF_IMAGES: CHAR_02 — TASNIM.png; CHAR_03 — FAHIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Warm lamp-lit upscale bedroom late at night. Holding the back of a small vintage wooden photo frame close against her chest in pastel-rose salwar kameez with glistening eyes, the twenty-six-year-old wife sets it quietly down on the dresser as her thirty-year-old husband in white shirt, navy blazer, and black-rimmed glasses enters looking concerned. Medium two-shot, quiet night room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Fahim (gentle concerned Bengali): “মন খারাপ কেন? মায়ের কথা ভুলে যাও।”
+Tasnim (earnest firm Bengali): “পেশায় কেউ ছোট হয় না ফাহিম।”
+Name this output: 008
+
+--------------------------------------------------------------------------------
+CLIP_009 | Act 1 | Sc 02
+REF_IMAGES: CHAR_01 — JABBAR MIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Humble sunlit tin-roofed single bedroom at morning with simple wooden bed and table. Dressed comfortably in a clean white cotton fatua and checkered lungi after night duty, the fifty-eight-year-old father sets his heavy black torchlight calmly on the table and lifts a plain black button mobile phone angled away from camera with tender worry. Close-medium shot, quiet morning birdsong ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar Mia (caring inward Bengali): “মেয়েটার কণ্ঠ না শুনে ঘুম আসবে না।”
+Jabbar Mia (soft quiet Bengali): “একবার ফোন করি।”
+Name this output: 009
+
+--------------------------------------------------------------------------------
+CLIP_010 | Act 1 | Sc 02
+REF_IMAGES: CHAR_02 — TASNIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bright apartment balcony corner overlooking morning greenery, framed cleanly in a single continuous shot. Wearing an off-white cotton saree with a light pink blouse and her long dark hair neatly braided, the twenty-six-year-old daughter glances behind to confirm privacy holding a dark smartphone angled away from camera speaking softly into the line as her father's kind offscreen voice replies gently. Close-medium shot, quiet morning breeze ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tasnim (remorseful soft phone Bengali): “আব্বু, কাল রাতের জন্য ক্ষমা করো!”
+Jabbar Mia (warm gentle phone-voice Bengali): “পাগলী, তোর সংসার ভালো থাকলেই জয়।”
+Name this output: 010
+
+--------------------------------------------------------------------------------
+CLIP_011 | Act 1 | Sc 02
+REF_IMAGES: CHAR_02 — TASNIM.png; CHAR_01 — JABBAR MIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. In the first half, standing on the sunlit apartment balcony in off-white saree with light pink blouse, the twenty-six-year-old daughter wipes glistening eyes gently while speaking into her angled-away phone. In the second half, cut cleanly to the humble room where the fifty-eight-year-old father in white cotton fatua sits beside his unprinted salary envelope replying with loving reassurance. Medium single shots, quiet morning ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tasnim (guilty quiet Bengali): “নিজের বাবাকে লুকিয়ে আমি স্বার্থপর!”
+Jabbar Mia (patient tender Bengali): “ওরা খোঁচা দিত বলেই মেনেছি মা।”
+Name this output: 011
+
+--------------------------------------------------------------------------------
+CLIP_012 | Act 1 | Sc 02
+REF_IMAGES: CHAR_04 — BILKIS BEGUM.png; CHAR_03 — FAHIM.png; CHAR_02 — TASNIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bright upscale marble dining room at eight-fifteen AM. Walking out from the kitchen carrying a breakfast tray with warm flatbread and cups in her off-white cotton saree and light pink blouse, the twenty-six-year-old bride meets a sharp scolding from the fifty-four-year-old mother-in-law in maroon-and-gold saree while the thirty-year-old husband in light-blue collared shirt and black-rimmed glasses defends his wife mildly. Medium three-shot, quiet morning room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Bilkis Begum (impatient sharp Bengali): “দেরি কেন বউমা? ফাহিমের অফিসের সময় হলো!”
+Fahim (calm fair Bengali): “আম্মু, ও সকাল থেকেই রান্নাঘরে খাটছে।”
+Name this output: 012
+
+--------------------------------------------------------------------------------
+CLIP_013 | Act 1 | Sc 02
+REF_IMAGES: CHAR_03 — FAHIM.png; CHAR_04 — BILKIS BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Upscale dining table in bright morning light around eight-thirty AM. Sipping tea neatly in his light-blue collared shirt and black-rimmed glasses, the thirty-year-old businessman discusses business security casually while his fifty-four-year-old mother in maroon-and-gold saree leans forward giving careful cautionary advice. Medium two-shot, quiet indoor morning ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Fahim (businesslike steady Bengali): “লকারে নতুন অর্ডারের ১০ লাখ আর দলিল রেখেছি।”
+Bilkis Begum (cautious sharp Bengali): “কামালকে বলো সন্ধ্যায় লকার দেখতে।”
+Name this output: 013
+
+--------------------------------------------------------------------------------
+CLIP_014 | Act 1 | Sc 02
+REF_IMAGES: CHAR_04 — BILKIS BEGUM.png; CHAR_02 — TASNIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Front living room doorway in clear morning light as the thirty-year-old husband steps out off-frame. Turning immediately with chin raised in her maroon-and-gold saree and gold necklace, the fifty-four-year-old mother-in-law delivers a proud status lecture while the twenty-six-year-old bride in off-white cotton saree replies politely with lowered eyes. Medium two-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Bilkis Begum (proud blunt Bengali): “ইজ্জত না বুঝলে বড়লোক হওয়া যায় না।”
+Tasnim (polite humble Bengali): “সব দায়িত্ব মন দিয়ে করছি আম্মা।”
+Name this output: 014
+
+--------------------------------------------------------------------------------
+CLIP_015 | Act 1 | Sc 02
+REF_IMAGES: CHAR_03 — FAHIM.png; CHAR_01 — JABBAR MIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Clean sunlit commercial market complex corridor free of readable signs at nine AM. Walking smartly inside in light-blue collared shirt and black-rimmed glasses holding a slim dark folder, the thirty-year-old businessman pauses briefly to greet the off-duty fifty-eight-year-old guard in navy uniform shirt preparing to leave, who responds politely with a gentle nod. Medium two-shot, quiet morning corridor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Fahim (polite casual Bengali): “চাচা, রাতে গেটে ঝামেলা ছিল না তো?”
+Jabbar Mia (respectful steady Bengali): “সব শান্ত ছিল, তালাও শক্ত দেখেছি।”
+Name this output: 015
+
+--------------------------------------------------------------------------------
+CLIP_016 | Act 1 | Sc 02
+REF_IMAGES: CHAR_01 — JABBAR MIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunny roadside edge outside the market gate at nine-oh-five AM free of readable signs. Standing uncertainly beside the pavement in his navy guard uniform carrying an unprinted plain paper bag of fresh fruit, the fifty-eight-year-old father hesitates softly looking toward the city street before turning gently back with quiet bittersweet peace. Close-medium shot, light morning traffic ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar Mia (wistful inward Bengali): “মেয়ের বাড়ি যাওয়ার সাহস নেই।”
+Jabbar Mia (gentle content Bengali): “জামাইটা ভালো, এটাই শান্তি।”
+Name this output: 016
+
+--------------------------------------------------------------------------------
+CLIP_017 | Act 1 | Sc 03
+REF_IMAGES: CHAR_02 — TASNIM.png; CHAR_04 — BILKIS BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Evening-lit upscale bedroom and doorway at six-thirty PM. Tucking an unprinted blank medicine strip and a small shiny stainless steel soup thermos cleanly into a plain tote bag in her off-white cotton saree and light pink blouse, the twenty-six-year-old bride steps into the living doorway where her fifty-four-year-old mother-in-law in maroon-and-gold saree eyes her suspiciously. Medium two-shot, quiet evening ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tasnim (caring inward Bengali): “ওষুধটা দোকানে দিয়ে আসি।”
+Bilkis Begum (suspicious sharp Bengali): “সাজ ছাড়া কোথায় বেরোচ্ছ বউমা?”
+Name this output: 017
+
+--------------------------------------------------------------------------------
+CLIP_018 | Act 1 | Sc 03
+REF_IMAGES: CHAR_02 — TASNIM.png; CHAR_04 — BILKIS BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bright evening apartment living room near the main front door. Holding up the blank medicine pack and small stainless thermos politely in her off-white saree, the twenty-six-year-old bride explains calmly while the fifty-four-year-old mother-in-law in maroon-and-gold saree gives a brisk stern reminder waving her out quickly. Medium two-shot, quiet evening room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tasnim (sincere mild Bengali): “ফাহিমের জ্বর, ওষুধ দিয়েই ফিরব আম্মা।”
+Bilkis Begum (curt stern Bengali): “তাড়াতাড়ি ফিরবে, দোকানে থেকো না।”
+Name this output: 018
+
+--------------------------------------------------------------------------------
+CLIP_019 | Act 1 | Sc 03
+REF_IMAGES: CHAR_02 — TASNIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Commercial showroom inner office around seven PM with an unprinted closed tall grey steel locker in the background free of readable text. Walking politely up to the wooden desk in her off-white cotton saree, the twenty-six-year-old wife sets down the stainless thermos and blank medicine strip while a forty-two-year-old male manager in a dark jacket seated completely with his back turned to camera nods smoothly without ever showing his face. Medium wide shot, quiet indoor office ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tasnim (polite clear Bengali): “কামাল ভাই, ফাহিমের ওষুধ ডেস্কে রাখলাম।”
+Kamal (smooth offscreen Bengali): “আচ্ছা ভাবি, স্যারকে দিয়ে দেব।”
+Name this output: 019
+
+--------------------------------------------------------------------------------
+CLIP_020 | Act 1 | Sc 03
+REF_IMAGES: NONE
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Empty evening-lit showroom office after the visitor departs, framed strictly behind the desk. Standing seen only from behind in a dark jacket completely turned away from camera never revealing any facial features, the forty-two-year-old manager turns his shoulders toward the grey steel locker holding a plain silver locker key in hand while plotting silently. Medium shot, quiet evening office ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamal (sly offscreen Bengali): “ম্যানেজার বলে লকারের চাবি আমার কাছেই থাকে।”
+Kamal (calculating offscreen Bengali): “ভাবি এসেছিলেন, দোষটা ওনার ঘাড়েই যাবে।”
+Name this output: 020
+
+--------------------------------------------------------------------------------
+CLIP_021 | Act 1 | Sc 03
+REF_IMAGES: CHAR_02 — TASNIM.png; CHAR_01 — JABBAR MIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dimly lit market ground-floor guard booth around seven-fifteen PM. Glancing briefly sideways along the quiet passage before reaching softly into her bag in off-white cotton saree, the twenty-six-year-old daughter hands a warm folded black woolen muffler quietly to her fifty-eight-year-old father in navy guard uniform, whose face softens with deep moved affection. Close-medium two-shot, quiet evening corridor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tasnim (caring tender Bengali): “আব্বু, ঠান্ডায় এই মাফলারটা রেখো।”
+Jabbar Mia (touched affectionate Bengali): “ব্যস্ততার মাঝেও বাবাকে মনে রাখলি!”
+Name this output: 021
+
+--------------------------------------------------------------------------------
+CLIP_022 | Act 1 | Sc 03
+REF_IMAGES: CHAR_01 — JABBAR MIA.png; CHAR_02 — TASNIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same dim guard booth corner beside the iron gate at evening. Gently clasping her father's rough hand with glistening eyes in her off-white saree, the twenty-six-year-old daughter hesitates sorrowfully as the fifty-eight-year-old father in navy uniform urges her tenderly out toward the street before anyone notices. Close-medium two-shot, quiet night street ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar Mia (anxious protective Bengali): “কেউ দেখলে প্রশ্ন উঠবে, গাড়িতে ওঠ মা।”
+Tasnim (sorrowful heavy Bengali): “আর কতদিন পালিয়ে থাকব আব্বু?”
+Name this output: 022
+
+--------------------------------------------------------------------------------
+CLIP_023 | Act 1 | Sc 03
+REF_IMAGES: CHAR_01 — JABBAR MIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Market guard booth stool under a warm yellow bulb around seven-twenty-five PM. Wrapping the black woolen muffler neatly around his neck over his navy uniform shirt and setting his heavy black torchlight cleanly beside the closed unprinted logbook angled away from camera, the fifty-eight-year-old father sits upright in quiet protective resolve. Close-medium shot, quiet evening gate ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar Mia (worried tender Bengali): “মেয়েটার চোখে শান্তি নেই।”
+Jabbar Mia (firm devoted Bengali): “আজও সারারাত জেগে পাহারা দেব।”
+Name this output: 023
+
+--------------------------------------------------------------------------------
+CLIP_024 | Act 1 | Sc 03
+REF_IMAGES: CHAR_04 — BILKIS BEGUM.png; CHAR_02 — TASNIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Upscale apartment living room around seven-thirty PM with warm ceiling chandelier lighting. Stepping quietly inside from the main door in her off-white cotton saree, the twenty-six-year-old bride meets an impatient sidelong glance from her fifty-four-year-old mother-in-law seated on the sofa in maroon-and-gold saree and answers smoothly with calm poise. Medium two-shot, quiet indoor evening ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Bilkis Begum (suspicious sharp Bengali): “দোকান থেকে ফিরতে এতক্ষণ লাগল?”
+Tasnim (calm polite Bengali): “রাস্তায় জ্যাম ছিল আম্মা।”
+Name this output: 024
+
+--------------------------------------------------------------------------------
+CLIP_025 | Act 2 | Sc 04
+REF_IMAGES: CHAR_03 — FAHIM.png; CHAR_02 — TASNIM.png; CHAR_04 — BILKIS BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Night-lit marble dining table around nine PM. Seated comfortably in his light-blue collared shirt and black-rimmed glasses beside his fifty-four-year-old mother wearing a deep emerald-green silk saree and gold necklace, the thirty-year-old husband speaks casually while his twenty-six-year-old wife in off-white cotton saree serves rice calmly explaining her evening visit. Medium three-shot, quiet dinner table ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Fahim (friendly casual Bengali): “সন্ধ্যায় দোকানে গিয়েছিলে, দেখা হলো না!”
+Tasnim (calm gentle Bengali): “তুমি মিটিংয়ে ছিলে, ফ্লাস্ক রেখে এসেছি।”
+Name this output: 025
+
+--------------------------------------------------------------------------------
+CLIP_026 | Act 2 | Sc 04
+REF_IMAGES: CHAR_04 — BILKIS BEGUM.png; CHAR_03 — FAHIM.png; CHAR_02 — TASNIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same upscale dining table under warm night light. Glancing pointedly at the simple cotton border of her daughter-in-law's off-white saree with raised chin in her emerald-green silk saree, the fifty-four-year-old mother-in-law makes a cutting remark, causing the thirty-year-old husband in light-blue shirt and glasses to intervene firmly defending his quiet wife. Medium three-shot, quiet dinner ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Bilkis Begum (snide critical Bengali): “বাপের বাড়ির মান না থাকলে আচরণ বদলায় না।”
+Fahim (firm impatient Bengali): “আম্মু, ওর বাপের বাড়ি টেনো না!”
+Name this output: 026
+
+--------------------------------------------------------------------------------
+CLIP_027 | Act 2 | Sc 04
+REF_IMAGES: CHAR_02 — TASNIM.png; CHAR_03 — FAHIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Lamp-lit upscale bedroom around nine-thirty PM. Touching a folded plain cotton shawl softly inside the open wardrobe in her off-white cotton saree, the twenty-six-year-old wife sighs quietly, prompting her thirty-year-old husband seated on the bed edge in light-blue shirt and glasses to look up asking gently. Medium two-shot, quiet bedroom night ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tasnim (heavy inward Bengali): “মিথ্যার বোঝা এত ভারী!”
+Fahim (caring soft Bengali): “চুপ থাকো কেন? আমাকে বলো।”
+Name this output: 027
+
+--------------------------------------------------------------------------------
+CLIP_028 | Act 2 | Sc 04
+REF_IMAGES: CHAR_02 — TASNIM.png; CHAR_03 — FAHIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same warm lamp-lit bedroom at nine-forty-five PM. Turning slowly to face her husband in off-white saree hesitating on the edge of confession, the twenty-six-year-old wife asks a quiet hypothetical question, while the thirty-year-old husband removes his black-rimmed glasses briefly smiling with warm reassuring decency. Close-medium two-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tasnim (timid hopeful Bengali): “আমার বাবা সাধারণ কাজ করলে ঘৃণা করবে?”
+Fahim (sincere warm Bengali): “সৎ মানুষ হলেই যথেষ্ট।”
+Name this output: 028
+
+--------------------------------------------------------------------------------
+CLIP_029 | Act 2 | Sc 04
+REF_IMAGES: CHAR_02 — TASNIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bedroom doorway at ten PM under warm lamp light. Pausing silently in her off-white saree as a sharp demanding voice echoes from the outer hallway corridor, the twenty-six-year-old bride swallows back her unspoken truth staring quietly toward the closed door in anxious resolve. Close-medium shot, quiet night corridor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Bilkis Begum (offscreen brisk Bengali): “বউমা, কাল আত্মীয় আসবে, ঘর গুছাও!”
+Tasnim (firm inward Bengali): “আম্মার সামনে বাবাকে অপমান হতে দেব না।”
+Name this output: 029
+
+--------------------------------------------------------------------------------
+CLIP_030 | Act 2 | Sc 04
+REF_IMAGES: CHAR_01 — JABBAR MIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dimly lit market guard desk at ten-fifteen PM beside the iron gate. Entering an entry calmly with a pen inside his unprinted blank-appearing gate logbook angled away from camera wearing navy uniform shirt, navy cap, and black woolen muffler, the fifty-eight-year-old guard looks up suddenly noticing a warm yellow light glowing along an inner corridor shop. Close-medium shot, quiet night market ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar Mia (steady alert Bengali): “দোকান বন্ধ হচ্ছে, বড় তালা দেব।”
+Jabbar Mia (puzzled inward Bengali): “ফাহিমের শোরুমে আলো জ্বলছে কেন?”
+Name this output: 030
+
+--------------------------------------------------------------------------------
+CLIP_031 | Act 2 | Sc 04
+REF_IMAGES: CHAR_01 — JABBAR MIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Quiet dimmed commercial market corridor outside the glass showroom door around ten-thirty PM free of readable signs. Shining his heavy black torchlight steadily forward in navy guard uniform, the fifty-eight-year-old guard spots the shadowed dark-jacketed forty-two-year-old manager seated inside turned completely away from camera never showing any face. Medium wide shot, quiet indoor night ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar Mia (alert stern Bengali): “কে ওখানে? দোকান তো বন্ধ!”
+Kamal (smooth offscreen Bengali): “আমি কামাল চাচা, হিসাব মেলাচ্ছি।”
+Name this output: 031
+
+--------------------------------------------------------------------------------
+CLIP_032 | Act 2 | Sc 04
+REF_IMAGES: CHAR_01 — JABBAR MIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Outside the half-shuttered showroom door in the shadowed corridor at night. Jotting cleanly inside his unprinted logbook angled away from camera before looking sternly back toward the inner doorway where the offscreen voice replies politely, the fifty-eight-year-old guard in navy uniform nods calmly keeping his sharp eyes steady. Close-medium shot, quiet corridor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar Mia (dutiful firm Bengali): “বেরোনোর সময় খাতায় সই করবেন।”
+Kamal (polite offscreen Bengali): “আধঘণ্টায় বেরিয়ে যাচ্ছি চাচা।”
+Name this output: 032
+
+--------------------------------------------------------------------------------
+CLIP_033 | Act 2 | Sc 04
+REF_IMAGES: CHAR_01 — JABBAR MIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Market guard booth beside the iron entrance gate around ten-forty-five PM. Glancing briefly down at an analog wristwatch on his wrist in navy guard uniform and muffler, the fifty-eight-year-old guard narrows his eyes suspiciously staring straight down the empty silent corridor toward the showroom. Close-medium shot, quiet night street ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar Mia (wary inward Bengali): “সবাই গেছে, ও একা ভেতরে কেন?”
+Jabbar Mia (resolute alert Bengali): “আজ কড়া নজর রাখতে হবে।”
+Name this output: 033
+
+--------------------------------------------------------------------------------
+CLIP_034 | Act 2 | Sc 05
+REF_IMAGES: CHAR_02 — TASNIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dim lamp-lit bedroom beside the wooden bedside drawer at eleven PM. Sitting quietly on the floor edge in her off-white cotton saree holding a plain sealed unprinted white envelope angled away from camera lightly against her lap, the twenty-six-year-old daughter wipes silent glistening eyes in deep filial remorse. Close-medium shot, quiet night room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tasnim (moved inward Bengali): “রাত জেগে আব্বু আমার জন্য জমান!”
+Tasnim (remorseful quiet Bengali): “অথচ আমি নাম নিতে ভয় পাই!”
+Name this output: 034
+
+--------------------------------------------------------------------------------
+CLIP_035 | Act 2 | Sc 05
+REF_IMAGES: CHAR_02 — TASNIM.png; CHAR_03 — FAHIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Softly lit upscale bedroom window at eleven-ten PM. Standing beside the sheer window curtains in off-white saree gazing anxiously outside after noticing the dark unlit screen of her sleeping thirty-year-old husband's smartphone turned blank face-down on the bedside nightstand, the twenty-six-year-old wife murmurs softly in quiet worry. Medium two-shot, quiet night ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tasnim (observant quiet Bengali): “ফাহিমের ফোনটাও বন্ধ হয়ে গেল।”
+Tasnim (anxious soft Bengali): “আব্বু এখন ঠান্ডা গেটে একা আছেন।”
+Name this output: 035
+
+--------------------------------------------------------------------------------
+CLIP_036 | Act 2 | Sc 05
+REF_IMAGES: NONE
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Unlit shadowed commercial showroom office at night around eleven-twenty PM free of readable signs. Framed strictly from behind showing zero facial view, a forty-two-year-old man in a dark jacket opens the grey steel locker swiftly using a key, lifting out a brown leather cash bag and an unprinted pale document folder into his grasp. Medium wide shot, quiet indoor night ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamal (sly quiet offscreen Bengali): “১০ লাখ আর দলিল, কেউ জানার আগেই গায়েব!”
+Kamal (calculating offscreen Bengali): “সকালে সবাই ভাববে ভাবিই নিয়েছেন।”
+Name this output: 036
+
+--------------------------------------------------------------------------------
+CLIP_037 | Act 2 | Sc 05
+REF_IMAGES: CHAR_01 — JABBAR MIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dark empty market gate corridor at eleven-thirty PM. Stepping briskly from his guard booth in navy uniform, khaki trousers, navy cap, and black woolen muffler clicking on his bright heavy black torchlight, the fifty-eight-year-old guard walks steadily down the silent tiled passage checking the closed shops. Medium tracking shot, faint boot steps and quiet night ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar Mia (alert muttered Bengali): “কামাল সাহেব এখনো বেরোলেন না!”
+Jabbar Mia (firm decisive Bengali): “দোকানের সামনে আলো ফেলি।”
+Name this output: 037
+
+--------------------------------------------------------------------------------
+CLIP_038 | Act 2 | Sc 05
+REF_IMAGES: CHAR_01 — JABBAR MIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dark showroom shutter corridor around eleven-thirty-five PM free of readable signs. Sweeping the bright white beam of his heavy black torchlight across the metal shutter just as an unseen shadow ducks quickly out of sight inside a dark side alcove, the fifty-eight-year-old guard in navy uniform stops sharply peering closely through the gloom. Medium wide shot, quiet corridor echo ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar Mia (sharp alert Bengali): “কে ওখানে? কীসের আওয়াজ?”
+Jabbar Mia (wary inward Bengali): “আলোটা হঠাৎ নিভল কেন?”
+Name this output: 038
+
+--------------------------------------------------------------------------------
+CLIP_039 | Act 2 | Sc 05
+REF_IMAGES: NONE
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Shadowed back stairwell landing of the darkened market complex around eleven-forty PM. Seen strictly from behind in dark jacket and trousers carrying the brown leather bag and unprinted white document folder close against his side, the unseen forty-two-year-old figure creeps cautiously downward toward the ground exit gate. Medium wide shot, quiet stairwell night ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamal (hurried sly offscreen Bengali): “দারোয়ান সরলেই ছোট গেট দিয়ে বেরোব।”
+Kamal (eager offscreen Bengali): “রাস্তা পার হলেই ১০ লাখ আমার!”
+Name this output: 039
+
+--------------------------------------------------------------------------------
+CLIP_040 | Act 2 | Sc 05
+REF_IMAGES: CHAR_02 — TASNIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Soft evening-lit apartment balcony beside green potted leaves at eleven-forty-five PM. Stepping gently toward the camera lens in her off-white cotton saree and light pink blouse with earnest warm eyes and a soft wistful smile, the twenty-six-year-old woman invites viewers warmly to follow her father's unfolding story. Close-medium shot, quiet night breeze ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tasnim (warm earnest Bengali): “বাবার সত্য জানতে আমাদের সঙ্গেই থাকুন।”
+Tasnim (sincere inviting Bengali): “ভালো লাগলে চ্যানেলটি সাবস্ক্রাইব করুন।”
+Name this output: 040
+
+--------------------------------------------------------------------------------
+CLIP_041 | Act 2 | Sc 05
+REF_IMAGES: CHAR_02 — TASNIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same dim apartment balcony overlooking quiet midnight street lamps at eleven-fifty PM. Resting both palms anxiously upon the metal balcony grille in her off-white saree looking into the night sky, the twenty-six-year-old daughter murmurs quietly with heartfelt determination to apologize to her father next morning. Close-medium shot, faint night breeze ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tasnim (worried soft Bengali): “আব্বু ঠিক আছেন তো?”
+Tasnim (resolute earnest Bengali): “কাল সকালেই ক্ষমা চাইব, যা হয় হবে।”
+Name this output: 041
+
+--------------------------------------------------------------------------------
+CLIP_042 | Act 2 | Sc 05
+REF_IMAGES: CHAR_01 — JABBAR MIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dimly lit concrete pillar corner beside the main iron market gate at midnight. Standing completely motionless in shadow holding his unlit heavy black torchlight ready in his navy uniform and muffler, the fifty-eight-year-old guard keeps sharp focused eyes locked down the darkened corridor. Close-medium shot, still midnight ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar Mia (resolute inward Bengali): “জামাইয়ের দোকানে অঘটন হতে দেব না।”
+Jabbar Mia (watchful calm Bengali): “দেখি শেষ পর্যন্ত কে বেরোয়।”
+Name this output: 042
+
+--------------------------------------------------------------------------------
+CLIP_043 | Act 2 | Sc 05
+REF_IMAGES: NONE
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dark market interior walkway approaching the main iron gate at twelve-twenty-five after midnight. Seen strictly from behind as a dark-jacketed figure never showing his face, the forty-two-year-old man steps slowly closer carrying the brown leather bag and unprinted white document folder toward the unlit gate latch. Medium wide shot, quiet midnight echo ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamal (cautious offscreen Bengali): “গেট অন্ধকার, দারোয়ান ঘুমিয়েছে বোধহয়।”
+Kamal (eager offscreen Bengali): “ছিটকিনি খুললেই কেল্লাফতে!”
+Name this output: 043
+
+--------------------------------------------------------------------------------
+CLIP_044 | Act 2 | Sc 06
+REF_IMAGES: CHAR_04 — BILKIS BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Soft lamp-lit upscale bedroom around twelve-twenty-eight after midnight. Seated comfortably before a wooden dresser in her deep emerald-green silk saree and gold earrings organizing velvet jewelry trays calmly, the fifty-four-year-old mother-in-law lifts her chin smoothly with proud snobbish certainty. Close-medium shot, quiet midnight indoor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Bilkis Begum (haughty inward Bengali): “কাল আত্মীয়দের সামনে মান রাখতে হবে।”
+Bilkis Begum (dismissive proud Bengali): “গরিবদের ছায়া এ ঘরে রাখব না।”
+Name this output: 044
+
+--------------------------------------------------------------------------------
+CLIP_045 | Act 2 | Sc 06
+REF_IMAGES: CHAR_01 — JABBAR MIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Main iron market gate at twelve-thirty after midnight. Just as a shadowy dark-sleeved arm turned completely away from camera reaches toward the metal gate latch holding a brown leather bag, the bright white beam of the fifty-eight-year-old guard's heavy black torchlight flashes cleanly out from beside the concrete pillar illuminating the bag while the guard steps firmly forward. Medium wide shot, crisp midnight ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar Mia (stern firm Bengali): “দাঁড়ান কামাল সাহেব! ব্যাগ নিয়ে কোথায়?”
+Kamal (startled defensive offscreen Bengali): “চাচা, স্যার জরুরি কাজে আনতে বলেছেন।”
+Name this output: 045
+
+--------------------------------------------------------------------------------
+CLIP_046 | Act 2 | Sc 06
+REF_IMAGES: CHAR_01 — JABBAR MIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Inside the dimly lit market iron gate illuminated by the strong torch beam at night. Sliding the heavy metal gate chain cleanly into place without physical contact while shining his flashlight directly onto the familiar brown leather cash bag and pale unprinted document folder held by the turned-away dark-jacketed figure, the fifty-eight-year-old guard stands immovable. Medium two-figure shot, quiet night street ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar Mia (resolute firm Bengali): “লকারের ফাইল রাতে বের হয় না!”
+Kamal (indignant offscreen Bengali): “মালিকের সঙ্গে আমার কথা আছে!”
+Name this output: 046
+
+--------------------------------------------------------------------------------
+CLIP_047 | Act 2 | Sc 06
+REF_IMAGES: CHAR_01 — JABBAR MIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Front iron market gate at night. Calmly turning the padlock key on the gate chain and slipping the brass key safely into his navy uniform trouser pocket without any scuffle, the fifty-eight-year-old guard holds his ground firmly as the unseen shadow across from him yields stepping reluctantly back. Medium wide shot, quiet midnight ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar Mia (unyielding firm Bengali): “ফাহিমের অনুমতি ছাড়া ব্যাগ যাবে না!”
+Kamal (reluctant subdued offscreen Bengali): “ঠিক আছে, ব্যাগ এখানেই রাখছি!”
+Name this output: 047
+
+--------------------------------------------------------------------------------
+CLIP_048 | Act 2 | Sc 06
+REF_IMAGES: CHAR_01 — JABBAR MIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Guard booth desk and dim side market lane at night. Setting the brown leather bag and unprinted folder down onto the wooden guard counter from behind, the dark-jacketed silhouette turns away vanishing briskly out through a small unlocked pedestrian side-door into the dark alley while the fifty-eight-year-old guard stands solidly watching beside his counter. Medium wide shot, quiet midnight ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamal (harsh parting offscreen Bengali): “বলবেন ভুলে রেখে গেছি, নইলে ভালো হবে না!”
+Jabbar Mia (calm upright Bengali): “সব খাতায় লিখে রাখছি।”
+Name this output: 048
+
+--------------------------------------------------------------------------------
+CLIP_049 | Act 2 | Sc 06
+REF_IMAGES: CHAR_01 — JABBAR MIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Inside the small warm-bulb-lit guard booth beside the locked steel storage box at night. Placing the intact brown leather cash bag and unprinted document folder carefully inside the grey steel storage box and snapping its heavy padlock shut with relieved hands, the fifty-eight-year-old guard reaches into his pocket for his button phone. Close-medium shot, quiet midnight room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar Mia (relieved grateful Bengali): “আলহামদুলিল্লাহ, ১০ লাখ আর দলিল বাঁচল!”
+Jabbar Mia (purposeful inward Bengali): “এখনই ফাহিমকে ফোন করি।”
+Name this output: 049
+
+--------------------------------------------------------------------------------
+CLIP_050 | Act 2 | Sc 06
+REF_IMAGES: CHAR_01 — JABBAR MIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Small guard booth at night under warm yellow light. Holding the dark button mobile phone angled away from camera against his ear in navy uniform and woolen muffler, the fifty-eight-year-old guard lowers the phone slowly with a thoughtful brow realizing the number is switched off. Close-medium shot, quiet night ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar Mia (concerned mild Bengali): “ফাহিমের ফোন বন্ধ বলছে!”
+Jabbar Mia (caring steady Bengali): “মেয়ের ঘুম ভাঙাব না, সকালেই পৌঁছাব।”
+Name this output: 050
+
+--------------------------------------------------------------------------------
+CLIP_051 | Act 2 | Sc 06
+REF_IMAGES: CHAR_01 — JABBAR MIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Guard booth wooden desk illuminated by the heavy black torchlight angled down upon the open unprinted logbook facing away from camera at night. Writing steadily with a blue ballpoint pen along blank-appearing lines beside his locked steel box in navy guard shirt, the fifty-eight-year-old guard signs the page cleanly closing the ledger with resolve. Close shot, quiet night ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar Mia (clear steady Bengali): “রাত ১২:৩০, কামাল ব্যাগ ফেলে গেল।”
+Jabbar Mia (dutiful firm Bengali): “সকালে ফাহিমের হাতে তুলে দেব।”
+Name this output: 051
+
+--------------------------------------------------------------------------------
+CLIP_052 | Act 2 | Sc 06
+REF_IMAGES: NONE
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Empty dim night alley outside the closed commercial market complex. Standing completely facing away from camera showing only the dark jacket shoulders under a distant streetlight, the forty-two-year-old figure holds a dark phone angled downward against one ear speaking rapidly in cunning calculation. Medium wide shot, quiet midnight street ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamal (cunning offscreen phone Bengali): “দারোয়ান সকালের আগে বেরোবে না।”
+Kamal (scheming offscreen phone Bengali): “তার আগেই দোষ বউয়ের ঘাড়ে চাপাব!”
+Name this output: 052
+
+--------------------------------------------------------------------------------
+CLIP_053 | Act 2 | Sc 06
+REF_IMAGES: CHAR_02 — TASNIM.png; CHAR_03 — FAHIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dim peaceful upscale bedroom late at night. Seated quietly upright near the edge of the bed in her off-white cotton saree beside her sleeping thirty-year-old husband, the twenty-six-year-old bride folds her palms softly praying with moist concerned eyes for her father's safety. Medium two-shot, quiet midnight bedroom ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tasnim (caring inward Bengali): “আব্বু গেটে ঠান্ডায় বসে আছেন।”
+Tasnim (earnest soft Bengali): “আল্লাহ, আব্বুকে বিপদ থেকে বাঁচাও।”
+Name this output: 053
+
+--------------------------------------------------------------------------------
+CLIP_054 | Act 2 | Sc 06
+REF_IMAGES: CHAR_01 — JABBAR MIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Market guard booth in deep quiet night shadows under the dim ceiling bulb. Seated wide awake upon his stool in navy uniform and woolen muffler resting one loyal hand firmly atop the padlocked steel storage box with the black torchlight across his lap, the fifty-eight-year-old father keeps calm vigil till dawn. Close-medium shot, quiet midnight silence ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar Mia (steady loyal Bengali): “ভোর হলেই আমানত পৌঁছে দেব।”
+Jabbar Mia (protective inward Bengali): “মেয়ের মুখে কলঙ্ক লাগতে দেব না।”
+Name this output: 054
+
+--------------------------------------------------------------------------------
+CLIP_055 | Act 3 | Sc 07
+REF_IMAGES: CHAR_03 — FAHIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bright morning-lit showroom office at eight-thirty AM free of readable signs. Pulling open the tall grey steel locker door only to discover the empty shelf missing both the brown leather cash bag and folder, the thirty-year-old businessman in light-blue collared shirt and black-rimmed glasses gasps in stunned disbelief gripping the locker rim. Medium shot, quiet morning office ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Fahim (alarmed shocked Bengali): “১০ লাখের ব্যাগ আর দলিল কোথায়?!”
+Fahim (urgent tense Bengali): “কামাল, সকালে এসে কী দেখলেন?”
+Name this output: 055
+
+--------------------------------------------------------------------------------
+CLIP_056 | Act 3 | Sc 07
+REF_IMAGES: CHAR_03 — FAHIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same sunlit showroom office beside the open empty steel locker. Holding his dark smartphone angled away from camera against his ear with furrowed anxious brows behind his black-rimmed glasses, the thirty-year-old man listens stunned as his unseen manager speaks smoothly from the phone line. Close-medium shot, quiet office ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamal (sly calm phone-voice Bengali): “স্যার, কাল সন্ধ্যায় তো ভাবি এসেছিলেন!”
+Fahim (disbelieving sharp Bengali): “ও শুধু ওষুধ দিয়ে গেছে!”
+Name this output: 056
+
+--------------------------------------------------------------------------------
+CLIP_057 | Act 3 | Sc 07
+REF_IMAGES: CHAR_03 — FAHIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Showroom office wooden desk in morning sunlight. Lowering his angled-away smartphone slightly while running one hand agitatedly through his dark hair behind black-rimmed glasses, the thirty-year-old man protests firmly refusing to accept the manager's sly accusation over the speaker line. Close-medium shot, quiet office ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamal (manipulative phone-voice Bengali): “ভাবি লকার রুমে অনেকক্ষণ ছিলেন স্যার!”
+Fahim (defensive agitated Bengali): “অসম্ভব! তাসনিম এমন করবে না!”
+Name this output: 057
+
+--------------------------------------------------------------------------------
+CLIP_058 | Act 3 | Sc 07
+REF_IMAGES: CHAR_04 — BILKIS BEGUM.png; CHAR_03 — FAHIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bright morning-lit upscale living room with cream sofa. Hurrying inside pale and breathless in light-blue collared shirt and black-rimmed glasses, the thirty-year-old son alarms his fifty-four-year-old mother seated in deep emerald-green silk saree and gold jewelry as he breaks the sudden bad news. Medium two-shot, quiet morning living room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Bilkis Begum (alarmed sharp Bengali): “সকালে এমন ফ্যাকাশে ফিরলি কেন?”
+Fahim (distressed urgent Bengali): “দোকানের ১০ লাখ আর দলিল নেই আম্মু!”
+Name this output: 058
+
+--------------------------------------------------------------------------------
+CLIP_059 | Act 3 | Sc 07
+REF_IMAGES: CHAR_03 — FAHIM.png; CHAR_04 — BILKIS BEGUM.png; CHAR_02 — TASNIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Upscale living room doorway beside the dining room in bright morning daylight. Freezing abruptly while carrying a ceramic teacup in her off-white cotton saree and light pink blouse, the twenty-six-year-old wife hears her husband repeat the manager's claim just before the fifty-four-year-old mother-in-law points sharply in sudden anger. Medium three-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Fahim (troubled hesitant Bengali): “কামাল বলল তুমি লকার রুমে গিয়েছিলে।”
+Bilkis Begum (furious blunt Bengali): “গরিব ঘরের মেয়েই কাল দোকানে গিয়েছিল!”
+Name this output: 059
+
+--------------------------------------------------------------------------------
+CLIP_060 | Act 3 | Sc 07
+REF_IMAGES: CHAR_02 — TASNIM.png; CHAR_04 — BILKIS BEGUM.png; CHAR_03 — FAHIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Center of the sunlit upscale living room around nine AM. Setting the trembling teacup quickly onto the center glass table in her off-white cotton saree, the twenty-six-year-old bride stares hurt and stunned at her conflicted thirty-year-old husband as the fifty-four-year-old mother-in-law in emerald-green saree delivers a biting accusation. Medium three-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tasnim (shocked hurt Bengali): “তুমি এই অপবাদ বিশ্বাস করছ ফাহিম?!”
+Bilkis Begum (harsh accusing Bengali): “ওষুধের নামে গিয়ে সব সরিয়েছ!”
+Name this output: 060
