@@ -13,7 +13,7 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Mist-tinted night exterior outside a bright commercial market complex gate around ten-thirty PM free of readable signs. Standing upright beside the iron gate in his navy-blue guard uniform shirt, khaki trousers, and navy cap holding a heavy black torchlight, the fifty-eight-year-old guard bows politely as a fifty-four-year-old woman in maroon-and-gold silk saree and gold jewelry passes toward a parked car with a twenty-six-year-old woman in soft pastel-rose salwar kameez and white dupatta. Medium wide three-shot, quiet night street ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Bilkis Begum (haughty sharp Bengali): “এই দারোয়ান, সারারাত জেগে গেটটা ঠিকমতো পাহারা দিয়ো!”
+Bilkis Begum (haughty sharp Bengali): “এই দারোয়ান, সারারাত গেটটা ঠিকমতো পাহারা দিয়ো!”
 Jabbar Mia (humble quiet Bengali): “জি ম্যাডাম, চিন্তা করবেন না।”
 Name this output: 001
 
@@ -167,7 +167,7 @@ REF_IMAGES: CHAR_04 — BILKIS BEGUM.png; CHAR_02 — TASNIM.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
-Realistic live-action cinematic drama, 16:9. Front living room doorway in clear morning light as the thirty-year-old husband steps out off-frame. Turning immediately with chin raised in her maroon-and-gold saree and gold necklace, the fifty-four-year-old mother-in-law delivers a proud status lecture while the twenty-six-year-old bride in off-white cotton saree replies politely with lowered eyes. Medium two-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Realistic live-action cinematic drama, 16:9. Front living room doorway in clear morning light just after the husband has left for work. Turning immediately with chin raised in her maroon-and-gold saree and gold necklace, the fifty-four-year-old mother-in-law delivers a proud status lecture while the twenty-six-year-old bride in off-white cotton saree replies politely with lowered eyes. Medium two-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
 Bilkis Begum (proud blunt Bengali): “ইজ্জত না বুঝলে বড়লোক হওয়া যায় না।”
 Tasnim (polite humble Bengali): “সব দায়িত্ব মন দিয়ে করছি আম্মা।”

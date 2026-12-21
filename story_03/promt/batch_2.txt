@@ -7,11 +7,11 @@ Strict Locks: Max 4 Permanent Refs Storywide | Max 3 REF_IMAGES/Clip | Zero Text
 
 --------------------------------------------------------------------------------
 CLIP_061 | Act 3 | Sc 07
-REF_IMAGES: CHAR_04 — BILKIS BEGUM.png; CHAR_02 — TASNIM.png
+REF_IMAGES: CHAR_04 — BILKIS BEGUM.png; CHAR_02 — TASNIM.png; CHAR_03 — FAHIM.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
-Realistic live-action cinematic drama, 16:9. Sunlit upscale living room beside the sofa at morning. Gesturing sternly in her deep emerald-green silk saree and gold necklace, the fifty-four-year-old mother-in-law makes an insulting class accusation while her thirty-year-old son sits hunched silently nearby and the twenty-six-year-old bride in off-white cotton saree defends herself earnestly with moist eyes. Medium two-shot, quiet indoor morning ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Realistic live-action cinematic drama, 16:9. Sunlit upscale living room beside the sofa at morning. Gesturing sternly in her deep emerald-green silk saree and gold necklace, the fifty-four-year-old mother-in-law makes an insulting class accusation while her thirty-year-old son in light-blue collared shirt and black-rimmed glasses sits hunched silently nearby and the twenty-six-year-old bride in off-white cotton saree defends herself earnestly with moist eyes. Medium two-shot, quiet indoor morning ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
 Bilkis Begum (harsh bitter Bengali): “অভাবের ঘর থেকেই টাকার লোভ আসে!”
 Tasnim (earnest defensive Bengali): “আমি লকার ছুঁইনি, শুধু ওষুধ দিয়েছি!”
@@ -439,11 +439,11 @@ Name this output: 096
 
 --------------------------------------------------------------------------------
 CLIP_097 | Act 4 | Sc 11
-REF_IMAGES: CHAR_04 — BILKIS BEGUM.png; CHAR_02 — TASNIM.png
+REF_IMAGES: CHAR_04 — BILKIS BEGUM.png; CHAR_02 — TASNIM.png; CHAR_01 — JABBAR MIA.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
-Realistic live-action cinematic drama, 16:9. Living room sofa area in bright morning daylight. Pulling a neat stack of folded paper notes angled away from camera out from her designer purse with unbent pride in her emerald-green silk saree, the fifty-four-year-old mother-in-law holds them out condescendingly, prompting an outraged protest from the twenty-six-year-old bride in off-white cotton saree. Medium two-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Realistic live-action cinematic drama, 16:9. Living room sofa area in bright morning daylight. Pulling a neat stack of folded paper notes angled away from camera out from her designer purse with unbent pride in her emerald-green silk saree, the fifty-four-year-old mother-in-law holds them out condescendingly toward the fifty-eight-year-old guard standing steadily in navy uniform, prompting an outraged protest from the twenty-six-year-old bride in off-white cotton saree. Medium two-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
 Bilkis Begum (haughty brisk Bengali): “এই ৫,০০০ টাকা বখশিশ নাও।”
 Tasnim (indignant hurt Bengali): “উনি মান বাঁচালেন, আর আপনি বখশিশ দিচ্ছেন?!”
@@ -719,7 +719,7 @@ REF_IMAGES: CHAR_02 — TASNIM.png; CHAR_01 — JABBAR MIA.png; CHAR_03 — FAHI
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
-Realistic live-action cinematic drama, 16:9. Radiant sunlit wide pull-back shot outside the commercial complex gate free of readable signs under golden afternoon sky. Holding her fifty-eight-year-old father's arm lovingly in her pastel-green cotton saree beside her smiling thirty-year-old husband in white shirt, navy blazer, and glasses and beaming mother-in-law as the father holds his vintage black torchlight peacefully as a keepsake, the camera slowly pulls gracefully back. Wide pull-back shot, uplifting peaceful daylight ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Realistic live-action cinematic drama, 16:9. Radiant sunlit wide pull-back shot outside the commercial complex gate free of readable signs under golden afternoon sky. Holding her fifty-eight-year-old father's arm lovingly in her pastel-green cotton saree beside her smiling thirty-year-old husband in white shirt, navy blazer, and glasses as the father holds his vintage black torchlight peacefully as a keepsake, the camera slowly pulls gracefully back. Wide pull-back shot, uplifting peaceful daylight ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
 Tasnim (proud radiant Bengali): “লজ্জায় নয়, গর্ব করে বলি, ইনিই আমার বাবা!”
 Jabbar Mia (blissful emotional Bengali): “এ সম্মান শুনতেই বাবা সারাজীবন খাটে!”
