@@ -1,0 +1,726 @@
+================================================================================
+STAGE 5: VIDEO GENERATION PROMPTS — STORY 02 BATCH 2 (CLIPS 061–120)
+================================================================================
+Story: পরকীয়ার বলি হচ্ছিল নতুন বউ—ছেলের মুখোশ খুললেন শাশুড়ি নিজেই!
+Model: Google Flow (Omni 1.2 Flash) | 360p | 10s | 16:9
+Strict Locks: Max 4 Permanent Refs Storywide | Max 3 REF_IMAGES/Clip | Zero Text | 24+ Cast
+
+--------------------------------------------------------------------------------
+CLIP_061 | Act 3 | Sc 07
+REF_IMAGES: CHAR_02 — SALMA BEGUM.png; CHAR_01 — AFROZA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bright apartment living room beside the wardrobe hallway at one-forty PM. Reaching out gently to cup the chin of her surprised twenty-four-year-old daughter-in-law in dusty-teal saree, the fifty-six-year-old mother in cream-and-plum saree speaks with tender remorse as the bride's eyes glisten warmly. Close-medium two-shot, quiet afternoon ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Salma Begum (contrite affectionate Bengali): “আমার ঘরের লক্ষ্মীকে আমি নিজেই ভুল বুঝেছিলাম বউমা, মাফ করিস।”
+Afroza (moved modest Bengali): “আম্মা, আপনি এ কথা বলছেন কেন? আমার কোনো অভিযোগ নেই।”
+Name this output: 061
+
+--------------------------------------------------------------------------------
+CLIP_062 | Act 3 | Sc 07
+REF_IMAGES: CHAR_02 — SALMA BEGUM.png; CHAR_01 — AFROZA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same quiet living room corner at one-forty-five PM. Leaning slightly closer speaking in low calm confidence, the fifty-six-year-old mother outlines a quiet patient plan for the evening while the twenty-four-year-old bride listens attentively nodding in complete trust. Close-medium two-shot, quiet afternoon ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Salma Begum (measured calm Bengali): “আজ রাতটুকু চুপ থাকো মা, ওদের মনে হতে দাও ওরা জিতে গেছে।”
+Afroza (trusting steady Bengali): “আপনি যা বলবেন আম্মা, আমি ঠিক তাই করব।”
+Name this output: 062
+
+--------------------------------------------------------------------------------
+CLIP_063 | Act 3 | Sc 08
+REF_IMAGES: CHAR_02 — SALMA BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. the mother's quiet cream-walled room at four PM with her open steel wardrobe nearby. Laying her unprinted maroon leather document folder cleanly on her lap while holding a dark smartphone angled away from camera against her ear, the fifty-six-year-old mother speaks firmly to her trusted fifty-four-year-old senior lawyer on the line. Close-medium shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Salma Begum (firm resolute phone Bengali): “মনির ভাই, আমার ফ্ল্যাটের মালিকানা আমি বদলাতে দেব না।”
+Advocate Monir (reassuring firm phone Bengali): “চিন্তা নেই ভাবী, আপনার সই ছাড়া কেউ হাত দেবে না।”
+Name this output: 063
+
+--------------------------------------------------------------------------------
+CLIP_064 | Act 3 | Sc 08
+REF_IMAGES: CHAR_02 — SALMA BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same quiet bedroom beside the small desk at four-ten PM. Resting one calm steady palm over the closed maroon leather folder holding her dark smartphone angled away from camera, the fifty-six-year-old mother confirms next-morning legal preparations clearly over the speaker call. Close shot, quiet indoor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Salma Begum (clear decisive phone Bengali): “কাল সকাল সাড়ে নয়টায় আসুন, সাথে নিরাপত্তার সব কাগজ নিয়ে আসবেন।”
+Advocate Monir (steady loyal phone Bengali): “অবশ্যই ভাবী, আপনার পেনশন ও সম্পত্তি পুরোপুরি সুরক্ষিত থাকবে।”
+Name this output: 064
+
+--------------------------------------------------------------------------------
+CLIP_065 | Act 3 | Sc 08
+REF_IMAGES: CHAR_02 — SALMA BEGUM.png; CHAR_01 — AFROZA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. the mother's quiet bedroom at four-twenty PM. Holding her dark smartphone angled away from camera speaking politely to the bride's fifty-eight-year-old father on the line, the fifty-six-year-old mother exchanges calm words as the twenty-four-year-old bride watches beside the cot with surprised emotion. Medium two-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Salma Begum (polite grave phone Bengali): “বেয়াই সাহেব, কাল সকালেই একবার ঢাকায় মেয়ের বাড়ি আসবেন—খুব দরকার।”
+Rafiq Saheb (worried frail phone Bengali): “সব ঠিক আছে তো বেয়াইন? আফরোজা সুস্থ আছে তো?”
+Name this output: 065
+
+--------------------------------------------------------------------------------
+CLIP_066 | Act 3 | Sc 08
+REF_IMAGES: CHAR_02 — SALMA BEGUM.png; CHAR_01 — AFROZA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same quiet bedroom at four-twenty-five PM. Reassuring the father gently into the dark phone angled away from camera before lowering it calmly, the fifty-six-year-old mother glances warmly at the twenty-four-year-old bride in dusty-teal saree wiping her eyes gently beside her. Close-medium two-shot, quiet indoor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Salma Begum (warm steady phone Bengali): “মেয়ের কোনো ভয় নেই ভাই, আমি ওর মা হয়ে পাশে আছি।”
+Afroza (concerned gentle Bengali): “আব্বু ভয় পেয়ে যাবেন আম্মা, উনি তো হার্টের রোগী।”
+Name this output: 066
+
+--------------------------------------------------------------------------------
+CLIP_067 | Act 3 | Sc 08
+REF_IMAGES: CHAR_02 — SALMA BEGUM.png; CHAR_01 — AFROZA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Beside the quilted wooden cot in soft afternoon light at four-thirty PM. Handing the unprinted maroon leather document folder briefly for her twenty-four-year-old daughter-in-law to hold before tucking it safely beneath her own pillow, the fifty-six-year-old mother gives steady comfort as the bride smiles gratefully. Close-medium two-shot, quiet afternoon ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Salma Begum (firm reassuring Bengali): “বাবার দু লাখ আর গয়নার হিসেবও কাল পরিষ্কার হবে।”
+Afroza (relieved grateful Bengali): “আপনার সাহস দেখে আমার ভয়ের বুক হালকা হলো আম্মা।”
+Name this output: 067
+
+--------------------------------------------------------------------------------
+CLIP_068 | Act 3 | Sc 08
+REF_IMAGES: CHAR_02 — SALMA BEGUM.png; CHAR_01 — AFROZA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Compact tiled kitchen bathed in warm five PM afternoon sunlight. Standing warmly beside the counter as tea simmers in a small kettle, the fifty-six-year-old mother gently applies soothing white ointment onto the tender red finger spot of her twenty-four-year-old daughter-in-law with deep maternal care. Close-medium two-shot, quiet kitchen ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Salma Begum (gentle wise Bengali): “অন্যের সুখের জন্য নিজেকে পুড়িয়ে ফেললে কেউ দাম দেয় না মা।”
+Afroza (wistful soft Bengali): “আমি শুধু ভেবেছিলাম একটু ভালোবাসা দিয়ে সব ঠিক করা যায়।”
+Name this output: 068
+
+--------------------------------------------------------------------------------
+CLIP_069 | Act 3 | Sc 08
+REF_IMAGES: CHAR_04 — MOU.png; CHAR_02 — SALMA BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Apartment front doorway at five-fifteen PM in soft late afternoon glow. Knocking lightly and stepping inside in her emerald-green kurti with curious calculating eyes, the twenty-seven-year-old neighbor asks casually, while the fifty-six-year-old mother in cream-and-plum saree replies smoothly with poised calm composure. Medium two-shot, quiet living room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mou (probing polite Bengali): “আন্টি, কাল সকালে জাহিদদের নাকি পারিবারিক মিটিং—তাই একটু খোঁজ নিলাম।”
+Salma Begum (calm poised Bengali): “হ্যাঁ মা, কাল সকালেই সব চূড়ান্ত মীমাংসা হয়ে যাবে—তুমিও থেকো।”
+Name this output: 069
+
+--------------------------------------------------------------------------------
+CLIP_070 | Act 3 | Sc 08
+REF_IMAGES: CHAR_04 — MOU.png; CHAR_03 — ZAHID.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. In the first half, standing in the beige apartment hallway at five-twenty PM, the twenty-seven-year-old woman in emerald-green kurti speaks triumphantly into her dark smartphone angled away from camera. In the second half, seated at an office desk, the thirty-year-old man in charcoal-gray shirt grins eagerly answering into his phone. Medium shots, quiet indoor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mou (triumphant phone Bengali): “তোমার মা একদম রেডি জাহিদ, কাল সকালেই পথ পরিষ্কার হয়ে যাবে!”
+Zahid (eager confident phone Bengali): “দারুণ খবর! আমি আজ রাতেই আলাদা থাকার কাগজ প্রিন্ট করে আনব।”
+Name this output: 070
+
+--------------------------------------------------------------------------------
+CLIP_071 | Act 3 | Sc 08
+REF_IMAGES: CHAR_02 — SALMA BEGUM.png; CHAR_01 — AFROZA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Quiet apartment living room at five-thirty PM after softly shutting the main front door. Turning calmly toward her twenty-four-year-old daughter-in-law in dusty-teal saree with a subtle knowing smile behind her glasses, the fifty-six-year-old mother stands tall reassuring the slightly anxious twenty-four-year-old bride gently. Medium two-shot, quiet dusk ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Salma Begum (calm knowing Bengali): “লোভ মানুষকে অন্ধ করে দেয়, কাল সকালের সূর্য ওদের চোখ খুলে দেবে।”
+Afroza (anxious quiet Bengali): “আম্মা, জাহিদ যদি বাড়াবাড়ি করে? আমি খুব চিন্তায় আছি।”
+Name this output: 071
+
+--------------------------------------------------------------------------------
+CLIP_072 | Act 3 | Sc 09
+REF_IMAGES: CHAR_03 — ZAHID.png; CHAR_02 — SALMA BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dining room under warm night pendant light at eight-thirty PM. Politely serving steamed rice with a steel spoon onto his fifty-six-year-old mother's plate in smooth practiced charm, the thirty-year-old son in charcoal-gray shirt makes lofty promises as the mother replies evenly without revealing anything. Medium two-shot, quiet dinner table ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Zahid (feigned doting Bengali): “আম্মু, নতুন প্রজেক্টে তোমার নামেও আলাদা ঘর রাখছি—তোমার আর চিন্তা নেই।”
+Salma Begum (calm measured Bengali): “খুব ভালো কথা বাবা, সকালেই সব কাগজ সামনে রাখা হবে।”
+Name this output: 072
+
+--------------------------------------------------------------------------------
+CLIP_073 | Act 3 | Sc 09
+REF_IMAGES: CHAR_03 — ZAHID.png; CHAR_01 — AFROZA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same dining table at eight-forty PM under warm ceiling light. Glancing sideways with confident arrogance believing his mother supports him, the thirty-year-old husband issues a curt command to the twenty-four-year-old bride in dusty-teal saree, who holds his gaze calmly with quiet steady poise. Medium two-shot, quiet dinner room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Zahid (curt arrogant Bengali): “কাল সকালে ব্যাগ গুছিয়ে রেখো, অযথা নাটক করে লাভ হবে না।”
+Afroza (calm poised Bengali): “আমারও কিছু কথা আছে, কাল সবার সামনেই সেগুলো বলব।”
+Name this output: 073
+
+--------------------------------------------------------------------------------
+CLIP_074 | Act 3 | Sc 09
+REF_IMAGES: CHAR_03 — ZAHID.png; CHAR_01 — AFROZA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Cream-walled master bedroom at nine-thirty PM under warm bedside lamp. Removing an unprinted plain white paper folder from his dark briefcase angled away from camera, the thirty-year-old man in charcoal-gray shirt sets a demeaning offer before his twenty-four-year-old wife, who steps back speaking in stunned disbelief. Medium two-shot, quiet night ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Zahid (condescending blunt Bengali): “এই কাগজে সই করলে হাতে পঞ্চাশ হাজার দিয়ে বাপের বাড়ি পাঠিয়ে দেব।”
+Afroza (indignant shocked Bengali): “আমার বাবার ২ লাখ আর গয়নার বদলে পঞ্চাশ হাজার?!”
+Name this output: 074
+
+--------------------------------------------------------------------------------
+CLIP_075 | Act 3 | Sc 09
+REF_IMAGES: CHAR_01 — AFROZA.png; CHAR_03 — ZAHID.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same master bedroom beside the wooden table at nine-forty-five PM. Looking straight back with calm fearless dignity in her dusty-teal saree refusing to touch the folder, the twenty-four-year-old bride speaks steadily while the thirty-year-old husband laughs mockingly turning toward the bed. Close-medium two-shot, quiet night ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Afroza (firm resolute Bengali): “কোনো কাগজেই সই করব না, কাল আম্মুর সামনেই হিসেব হবে।”
+Zahid (dismissive confident Bengali): “আম্মু তো আমারই মা, উনি বাইরের মেয়ের কথা শুনবেন?”
+Name this output: 075
+
+--------------------------------------------------------------------------------
+CLIP_076 | Act 3 | Sc 09
+REF_IMAGES: CHAR_01 — AFROZA.png; CHAR_03 — ZAHID.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Master bedroom at ten PM in dim nightstand lamp glow. Placing her father's small silver keyring gently beside the lamp as her thirty-year-old husband lies casually on the pale-blue bed, the twenty-four-year-old wife stands calmly resolute in silent moral courage. Medium two-shot, quiet night ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Afroza (quiet resolute Bengali): “মা হয়ে যিনি আজ আমার ঢাল হলেন, তাঁর বিশ্বাস আমি রাখবই।”
+Zahid (casual dismissive Bengali): “সকাল নয়টার মধ্যে সব শেষ হয়ে যাবে, ঘুমিয়ে থাকো।”
+Name this output: 076
+
+--------------------------------------------------------------------------------
+CLIP_077 | Act 3 | Sc 09
+REF_IMAGES: CHAR_02 — SALMA BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. the mother's quiet lamp-lit room at ten-fifteen PM. Seated calmly beside her desk resting one gentle hand upon a small vintage unprinted wooden picture frame resting atop the maroon leather folder, the fifty-six-year-old mother in cream-and-plum saree vows silently with firm solemn dignity. Close-medium shot, quiet night room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Salma Begum (solemn reflective Bengali): “তুমি সারাজীবন সততার শিক্ষা দিয়েছো, ছেলে তা ধরে রাখেনি।”
+Salma Begum (firm dignified Bengali): “তবু তোমার ঘরের সম্মান আমি এই বউমাকে দিয়েই বাঁচাব।”
+Name this output: 077
+
+--------------------------------------------------------------------------------
+CLIP_078 | Act 3 | Sc 09
+REF_IMAGES: CHAR_02 — SALMA BEGUM.png; CHAR_01 — AFROZA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Open doorway of the mother's calm bedroom at ten-thirty PM. Tucking the brass key and maroon leather folder securely inside her plain handbag, the fifty-six-year-old mother smiles warmly at the arriving twenty-four-year-old bride in dusty-teal saree who beams with deep emotional gratitude. Medium two-shot, quiet night ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Salma Begum (gentle reassuring Bengali): “ঘুমিয়ে পড় মা, কাল সকালে তোর জীবনের নতুন ভোর হবে।”
+Afroza (grateful emotional Bengali): “আপনার মতো মা থাকলে কোনো মেয়েকেই কাঁদতে হতো না আম্মা।”
+Name this output: 078
+
+--------------------------------------------------------------------------------
+CLIP_079 | Act 3 | Sc 09
+REF_IMAGES: CHAR_04 — MOU.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dimly lit apartment corridor outside the neighboring door at ten-forty-five PM. Pausing in her emerald-green kurti holding a dark smartphone angled away from camera against her ear while glancing casually toward the closed main door across the landing, the twenty-seven-year-old woman smiles quietly with scheming confidence. Close shot, quiet night hallway ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mou (confident scheming phone Bengali): “কাল দুপুরের মধ্যেই জাহিদ দলিল নিয়ে ফ্ল্যাটের বাকি কাজ সারবে।”
+Mou (calculating quiet Bengali): “বোকা বউ আর বুড়ি মা—দুজনের কেউই কিছু বুঝল না!”
+Name this output: 079
+
+--------------------------------------------------------------------------------
+CLIP_080 | Act 3 | Sc 09
+REF_IMAGES: CHAR_01 — AFROZA.png; CHAR_02 — SALMA BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Quiet split window atmosphere inside the peaceful apartment at eleven PM under cool night street glow. In the soft lamp-lit dining hallway, the twenty-four-year-old bride sits peacefully with calm eyes while the fifty-six-year-old mother stands quietly by the bedroom threshold with unwavering steady purpose. Medium wide two-shot, quiet midnight city ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Afroza (quiet hopeful Bengali): “সত্যি চাপা থাকলেও একদিন আলো দেখেই ছাড়ে।”
+Salma Begum (steady resolute Bengali): “সকাল সাড়ে নয়টায় সব মুখোশ খুলে যাবে।”
+Name this output: 080
+
+--------------------------------------------------------------------------------
+CLIP_081 | Act 4 | Sc 10
+REF_IMAGES: CHAR_03 — ZAHID.png; CHAR_02 — SALMA BEGUM.png; CHAR_01 — AFROZA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit morning apartment living room at nine-thirty AM. Seated comfortably on the dark-wood sofa in charcoal-gray office shirt with an unprinted white folder resting before him on the glass coffee table, the thirty-year-old man greets confidently as his fifty-six-year-old mother in cream-and-plum saree and twenty-four-year-old wife step calmly out together. Medium wide three-shot, quiet morning ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Zahid (brisk cheerful Bengali): “গুড মর্নিং আম্মু, সব কাজ গুছিয়েই এনেছি—এখনই কথাটা শেষ করি।”
+Salma Begum (calm poised Bengali): “হ্যাঁ বাবা, সবাই আসুক—তোর সব কথাই আজ পরিষ্কার করে শুনব।”
+Name this output: 081
+
+--------------------------------------------------------------------------------
+CLIP_082 | Act 4 | Sc 10
+REF_IMAGES: CHAR_04 — MOU.png; CHAR_02 — SALMA BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Open apartment front doorway opening into the bright living room at nine-thirty-three AM. Striding smoothly inside wearing her emerald-green kurti and carrying a pale unprinted project folder confidently, the twenty-seven-year-old woman offers a bright greeting while the fifty-six-year-old mother watches evenly without blinking. Medium two-shot, quiet daytime room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mou (overconfident smooth Bengali): “গুড মর্নিং আন্টি, জাহিদ ডেকেছিল বলেই নিচে থেকে চলে এলাম।”
+Salma Begum (calm pointed Bengali): “ভালোই করেছো, আজকের সত্যিটা তো তোমারও শোনা দরকার।”
+Name this output: 082
+
+--------------------------------------------------------------------------------
+CLIP_083 | Act 4 | Sc 10
+REF_IMAGES: CHAR_03 — ZAHID.png; CHAR_01 — AFROZA.png; CHAR_04 — MOU.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Morning-lit living room sofa area at nine-thirty-six AM. Pointing briskly toward the standing twenty-four-year-old bride in dusty-teal saree while the twenty-seven-year-old neighbor sits comfortably beside him on the sofa, the thirty-year-old husband declares his ultimatum harshly, prompting a sharp immediate reply from his wife. Medium three-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Zahid (blunt arrogant Bengali): “আফরোজা আমার স্ত্রীর মর্যাদার যোগ্য নয়, ওকে আজই বাপের বাড়ি পাঠাব!”
+Afroza (firm upright Bengali): “যোগ্য-অযোগ্য ঠিক করার আগে আমার গয়না আর আব্বুর টাকা ফেরত দাও।”
+Name this output: 083
+
+--------------------------------------------------------------------------------
+CLIP_084 | Act 4 | Sc 10
+REF_IMAGES: CHAR_03 — ZAHID.png; CHAR_02 — SALMA BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same sunlit living area at nine-forty AM. Brushing past his wife's words with an impatient hand wave, the thirty-year-old son in charcoal-gray shirt turns confidently toward his fifty-six-year-old mother in cream-and-plum saree expecting the property folder, yet she keeps her calm hands folded waiting poisedly. Medium two-shot, quiet indoor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Zahid (impatient demanding Bengali): “আম্মু, আলমারি থেকে ফ্ল্যাটের ফাইলটা দাও—আমার নতুন প্রজেক্টে লাগবে।”
+Salma Begum (composed dignified Bengali): “ফাইল আমার হাতেই আছে জাহিদ, কিন্তু আরও দুজন অতিথি আসছেন।”
+Name this output: 084
+
+--------------------------------------------------------------------------------
+CLIP_085 | Act 4 | Sc 10
+REF_IMAGES: CHAR_02 — SALMA BEGUM.png; CHAR_03 — ZAHID.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Front living room entrance as the doorbell chimes softly at nine-forty-three AM. Opening the door smoothly in her cream-and-plum saree, the fifty-six-year-old mother welcomes inside a frail fifty-eight-year-old elderly father in off-white panjabi and glasses alongside a fifty-four-year-old senior lawyer in dark navy blazer and black briefcase, startling the thirty-year-old man. Medium wide shot, soft doorbell and morning ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Zahid (startled tense Bengali): “এরা এখানে কেন আম্মু? উকিল আর ওনার বাবাকে কে ডেকেছে?!”
+Salma Begum (firm calm Bengali): “আমি ডেকেছি, ঘরের ভেতর অনেক কথা জমে আছে—ভেতরে আসুন ভাই।”
+Name this output: 085
+
+--------------------------------------------------------------------------------
+CLIP_086 | Act 4 | Sc 10
+REF_IMAGES: CHAR_02 — SALMA BEGUM.png; CHAR_01 — AFROZA.png; CHAR_04 — MOU.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit living room near the wooden dining table at nine-forty-five AM. Stepping gently beside his twenty-four-year-old daughter in dusty-teal saree, the frail fifty-eight-year-old elderly father in off-white panjabi apologizes anxiously, prompting the fifty-six-year-old mother in cream-and-plum saree to answer gravely while the twenty-seven-year-old neighbor stiffens uneasily on the sofa. Medium wide shot, quiet indoor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafiq Saheb (anxious humble Bengali): “কী হয়েছে বেয়াইন? আফরোজা কোনো ভুল করে থাকলে আমি ক্ষমা চাইছি।”
+Salma Begum (grave dignified Bengali): “আপনি নয় ভাই, আজ ক্ষমা চাইবার পালা আমাদের পরিবারের।”
+Name this output: 086
+
+--------------------------------------------------------------------------------
+CLIP_087 | Act 4 | Sc 10
+REF_IMAGES: CHAR_03 — ZAHID.png; CHAR_04 — MOU.png; CHAR_02 — SALMA BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Living room sofa and glass coffee table at nine-forty-seven AM. Standing abruptly in irritation beside the tense twenty-seven-year-old neighbor in emerald-green kurti, the thirty-year-old man objects sharply, while the fifty-four-year-old senior lawyer in navy blazer places his plain leather briefcase firmly down beside the mother's maroon folder. Medium wide shot, quiet morning ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Zahid (angry defensive Bengali): “একটা ঘরোয়া ব্যাপারে বাইরের উকিল ডাকার কী দরকার ছিল আম্মু?!”
+Advocate Monir (measured authoritative Bengali): “ব্যাপারটা শুধু ঘরোয়া নয় জাহিদ, এখানে সম্পত্তি ও অর্থের হিসাব আছে।”
+Name this output: 087
+
+--------------------------------------------------------------------------------
+CLIP_088 | Act 4 | Sc 10
+REF_IMAGES: CHAR_02 — SALMA BEGUM.png; CHAR_03 — ZAHID.png; CHAR_04 — MOU.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Center of the still quiet sunlit living room at nine-fifty AM. Stepping squarely before her thirty-year-old son looking straight through her rectangular glasses with unflinching moral authority, the fifty-six-year-old mother commands plain answers, making the twenty-seven-year-old neighbor step forward nervously trying to interrupt smoothly. Medium three-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Salma Begum (stern commanding Bengali): “বউমাকে তিন মাস ধরে অপমান করেছিস, এবার আমার প্রশ্নের জবাব দে।”
+Mou (nervous smooth Bengali): “আন্টি, আপনি বোধহয় জাহিদ ভাইকে ভুল বুঝছেন…”
+Name this output: 088
+
+--------------------------------------------------------------------------------
+CLIP_089 | Act 4 | Sc 11
+REF_IMAGES: CHAR_02 — SALMA BEGUM.png; CHAR_03 — ZAHID.png; CHAR_04 — MOU.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Glass coffee table in the sunlit apartment living room at nine-fifty-two AM. Raising one hand decisively toward the twenty-seven-year-old neighbor in emerald-green kurti and laying unprinted pale copy pages angled away from camera onto the table, the fifty-six-year-old mother exposes everything clearly, turning the thirty-year-old man pale and speechless. Medium three-shot, quiet morning ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Salma Begum (authoritative blunt Bengali): “চুপ করো মৌ! গতকাল ছাদের সিঁড়িতে তোমাদের সব কথা আমি শুনেছি।”
+Zahid (pale panicked Bengali): “আম্মু, তুমি… তুমি সিঁড়িতে ছিলে?!”
+Name this output: 089
+
+--------------------------------------------------------------------------------
+CLIP_090 | Act 4 | Sc 11
+REF_IMAGES: CHAR_02 — SALMA BEGUM.png; CHAR_01 — AFROZA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Living room near the dining doorway at nine-fifty-five AM. Gesturing cleanly toward the shocked twenty-four-year-old bride in dusty-teal saree and her fifty-eight-year-old frail elderly father in off-white panjabi, the fifty-six-year-old mother exposes the full financial deception aloud as the father closes his eyes in deep stunned sorrow. Medium three-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Salma Begum (firm candid Bengali): “বেয়াই, আপনার দু লাখ আর গয়নায় ও ফ্ল্যাট বুক করেছে!”
+Rafiq Saheb (heartbroken stunned Bengali): “জামাই! আমার পেনশনের শেষ সম্বল নিয়ে এভাবে ঠকালে?!”
+Name this output: 090
+
+--------------------------------------------------------------------------------
+CLIP_091 | Act 4 | Sc 11
+REF_IMAGES: CHAR_03 — ZAHID.png; CHAR_02 — SALMA BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit living area beside the dark-wood sofa at nine-fifty-eight AM. Flailing one hand hastily trying to deny everything in charcoal-gray shirt, the thirty-year-old son stops dead as his fifty-six-year-old mother in cream-and-plum saree confronts him with his cruelest words spoken in trembling heartbreak. Close-medium two-shot, quiet morning ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Zahid (flustered defensive Bengali): “এসব মিথ্যা কথা আম্মু—আমি শুধু ব্যবসার জন্য শেয়ার নিয়েছিলাম!”
+Salma Begum (hurt piercing Bengali): “নিজের মাকে ওল্ডহোমে পাঠানোর কথা বলার সময় লজ্জা করেনি তোর?!”
+Name this output: 091
+
+--------------------------------------------------------------------------------
+CLIP_092 | Act 4 | Sc 11
+REF_IMAGES: CHAR_01 — AFROZA.png; CHAR_03 — ZAHID.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same sunlit living room at ten AM. Stepping slightly forward in disbelief with moist shocked eyes in her dusty-teal saree, the twenty-four-year-old wife speaks in quiet repulsion, while the fifty-four-year-old senior lawyer in dark navy blazer looks gravely at the slumped thirty-year-old man sitting down bowed in shame. Medium three-shot, quiet morning ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Afroza (stunned indignant Bengali): “নিজের মাকেও এমন কথা বলতে পারলে জাহিদ?! মানুষ এত স্বার্থপর হয়!”
+Advocate Monir (solemn stern Bengali): “মায়ের প্রতি এই আচরণ আর পরকীয়া—দুই দিকেই তুমি হেরে গেছো জাহিদ।”
+Name this output: 092
+
+--------------------------------------------------------------------------------
+CLIP_093 | Act 4 | Sc 11
+REF_IMAGES: CHAR_04 — MOU.png; CHAR_03 — ZAHID.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sofa corner of the bright living room at ten-oh-three AM. Rising hurriedly clutching her pale folder and tan leather handbag defensively in emerald-green kurti, the twenty-seven-year-old woman shifts all blame smoothly, causing the thirty-year-old man in charcoal-gray shirt to spin round staring at her in shock. Medium two-shot, quiet indoor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mou (self-preserving slick Bengali): “আমাকে টানবেন না আন্টি—জাহিদই বলেছিল ওর সংসার নাকি ভেঙে গেছে!”
+Zahid (shocked betrayed Bengali): “কী?! তুমিই তো রোজ আমাকে চাপ দিতে ফ্ল্যাটের বুকিং করতে!”
+Name this output: 093
+
+--------------------------------------------------------------------------------
+CLIP_094 | Act 4 | Sc 11
+REF_IMAGES: CHAR_02 — SALMA BEGUM.png; CHAR_01 — AFROZA.png; CHAR_03 — ZAHID.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Glass coffee table in the living room at ten-oh-five AM. Opening the maroon leather folder holding blank-backed official property sheets angled away from camera, the fifty-four-year-old senior lawyer in dark navy blazer addresses the stunned thirty-year-old son clearly as the fifty-six-year-old mother places one protective hand warmly over her twenty-four-year-old daughter-in-law's shoulder. Medium wide shot, quiet morning ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Advocate Monir (clear decisive Bengali): “জাহিদ, এই তিনতলা ফ্ল্যাট পুরোপুরি সালমা ভাবীর—তোমার কোনো অংশ নেই!”
+Salma Begum (firm proud Bengali): “আজ থেকেই আমার সব সঞ্চয় ও ফ্ল্যাটের নমিনি থাকবে কেবল আফরোজা!”
+Name this output: 094
+
+--------------------------------------------------------------------------------
+CLIP_095 | Act 4 | Sc 11
+REF_IMAGES: CHAR_02 — SALMA BEGUM.png; CHAR_01 — AFROZA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Beside the sunlit dining doorway at ten-oh-eight AM. Joining both palms gratefully toward the fifty-six-year-old mother in cream-and-plum saree, the fifty-eight-year-old frail elderly father in off-white panjabi speaks with deep emotional reverence while the twenty-four-year-old bride wraps her arms kindly around her mother-in-law. Medium three-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafiq Saheb (moved grateful Bengali): “আপনি শুধু বেয়াইন নন, আজ থেকে আমার মেয়ের আসল জন্মদাত্রী মা!”
+Salma Begum (dignified wise Bengali): “এক নারীর সম্মান বাঁচাতে আরেক নারী না দাঁড়ালে সমাজ বাঁচবে কীভাবে?”
+Name this output: 095
+
+--------------------------------------------------------------------------------
+CLIP_096 | Act 4 | Sc 11
+REF_IMAGES: CHAR_03 — ZAHID.png; CHAR_02 — SALMA BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Living room sofa area at ten-ten AM. Jumping awkwardly upright in sudden panic seeing his apartment leverage slip away, the thirty-year-old son in charcoal-gray shirt protests desperately, while his fifty-six-year-old mother in cream-and-plum saree answers with calm unbreakable moral clarity. Medium two-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Zahid (panicked desperate Bengali): “আম্মু, তুমি নিজের ছেলেকে বাদ দিয়ে ওকে সব লিখে দিচ্ছো?!”
+Salma Begum (unyielding grave Bengali): “যে ছেলে মা আর স্ত্রীকে ঠকায়, সে আমার ঘরের ছাদেরও যোগ্য নয়।”
+Name this output: 096
+
+--------------------------------------------------------------------------------
+CLIP_097 | Act 4 | Sc 12
+REF_IMAGES: CHAR_03 — ZAHID.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Glass coffee table in the sunlit apartment living room at ten-twelve AM. Sliding a clean unprinted folded notice sheet angled away from camera across the glass toward the pale thirty-year-old man in charcoal-gray shirt, the fifty-four-year-old senior lawyer in dark navy blazer issues strict final terms while the man pleads nervously. Medium two-shot, quiet morning ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Advocate Monir (strict measured Bengali): “গয়না আর দু লাখ কালই ফেরত দেবে, নইলে অফিসে নালিশ যাবে।”
+Zahid (pleading anxious Bengali): “অফিসে জানালে আমার চাকরিটা চলে যাবে চাচা, সময় দিন প্লিজ!”
+Name this output: 097
+
+--------------------------------------------------------------------------------
+CLIP_098 | Act 4 | Sc 12
+REF_IMAGES: CHAR_04 — MOU.png; CHAR_03 — ZAHID.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Living area beside the sofa at ten-fifteen AM. Stepping coolly backward in her emerald-green kurti adjusting her tan shoulder bag cleanly as every financial benefit vanishes, the twenty-seven-year-old woman drops all pretense completely, leaving the thirty-year-old man in charcoal-gray shirt gaping in stunned disbelief. Medium two-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mou (blunt detached Bengali): “তোমার নিজেরই থাকার জায়গা নেই, আমি অযথা ঝামেলায় জড়াব না জাহিদ!”
+Zahid (shocked dismayed Bengali): “মৌ! আমার সব কিছু তো তোমার কথামতোই খরচ করেছি—এখন পালাচ্ছো?!”
+Name this output: 098
+
+--------------------------------------------------------------------------------
+CLIP_099 | Act 4 | Sc 12
+REF_IMAGES: CHAR_04 — MOU.png; CHAR_02 — SALMA BEGUM.png; CHAR_03 — ZAHID.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Open apartment entrance doorway at ten-eighteen AM. Casting one parting dismissive smile over her shoulder in emerald-green kurti before walking briskly out into the corridor leaving the thirty-year-old man frozen near the door, the twenty-seven-year-old woman leaves as the fifty-six-year-old mother delivers calm quiet wisdom behind. Medium wide three-shot, quiet daytime ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mou (glib parting Bengali): “হিসাব মিলে না যেখানে, সেখানে সময় নষ্ট করার মানুষ আমি নই—ভালো থেকো!”
+Salma Begum (sober knowing Bengali): “দেখলি তো? স্বার্থের সম্পর্ক টাকা ফুরালেই দরজা পেরিয়ে চলে যায়।”
+Name this output: 099
+
+--------------------------------------------------------------------------------
+CLIP_100 | Act 4 | Sc 12
+REF_IMAGES: CHAR_03 — ZAHID.png; CHAR_02 — SALMA BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit living room beside the glass coffee table at ten-twenty AM. Turning slowly back in crushed humility with bowed shoulders past the unprinted white folder on the table, the thirty-year-old son apologizes softly to his fifty-six-year-old mother in cream-and-plum saree, who stands firm with grave clear truth. Medium two-shot, quiet morning ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Zahid (broken humble Bengali): “আম্মু, ও আমাকে ব্যবহার করেছে—আমার ভুল হয়ে গেছে আম্মু!”
+Salma Begum (stern sober Bengali): “ভুল নয়, ওটা ছিল তোর অহংকার—আজ নিজের চোখে ফল দেখ।”
+Name this output: 100
+
+--------------------------------------------------------------------------------
+CLIP_101 | Act 4 | Sc 12
+REF_IMAGES: CHAR_01 — AFROZA.png; CHAR_03 — ZAHID.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Living room doorway at ten-twenty-one AM as the fifty-eight-year-old frail father stands quietly beside his daughter holding her sleeve gently. Looking steadily at her humbled thirty-year-old husband with dry dignified clarity in her dusty-teal saree, the twenty-four-year-old wife speaks truthfully as he bows his head promising quick restitution. Medium two-shot, quiet indoor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Afroza (calm piercing Bengali): “যার জন্য আমাকে তিন মাস কাঁদালে, সে দু মিনিটেই পালাল।”
+Zahid (remorseful subdued Bengali): “গয়না আর বুকিং কালই বাতিল করে এনে দেব আফরোজা।”
+Name this output: 101
+
+--------------------------------------------------------------------------------
+CLIP_102 | Act 4 | Sc 12
+REF_IMAGES: CHAR_02 — SALMA BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Glass coffee table in the sunlit living room at ten-twenty-two AM. Lifting the unprinted white paper sheet cleanly off the table and tearing it steadily down the middle into two neat halves, the fifty-six-year-old mother sets the pieces down before the fifty-four-year-old senior lawyer in dark navy blazer nodding in steady approval. Close-medium two-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Salma Begum (decisive authoritative Bengali): “বাড়ি থেকে কে যাবে আর কে থাকবে, তা তুই ঠিক করবি না!”
+Advocate Monir (respectful steady Bengali): “ভাবী একদম সঠিক সিদ্ধান্ত নিয়েছেন, কাগজের সব শর্ত বহাল থাকবে।”
+Name this output: 102
+
+--------------------------------------------------------------------------------
+CLIP_103 | Act 4 | Sc 12
+REF_IMAGES: CHAR_03 — ZAHID.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Apartment front hallway beside the living room at ten-twenty-four AM. Picking up his plain black leather briefcase before parting, the fifty-four-year-old senior lawyer in dark navy blazer sets an unmistakable final deadline while the thirty-year-old man in charcoal-gray shirt nods hastily in subdued compliance. Medium two-shot, quiet morning hallway ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Advocate Monir (firm final Bengali): “আগামীকাল বিকেলের মধ্যে গয়না আর টাকা ভাবীর হাতে বুঝিয়ে দেবে।”
+Zahid (compliant quiet Bengali): “জি চাচা, আমি আজই ডেভেলপারের অফিস থেকে সব ছাড়িয়ে আনব।”
+Name this output: 103
+
+--------------------------------------------------------------------------------
+CLIP_104 | Act 4 | Sc 12
+REF_IMAGES: CHAR_02 — SALMA BEGUM.png; CHAR_01 — AFROZA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit living room near the wooden dining chairs at ten-twenty-five AM. Resting a gentle weary hand on his twenty-four-year-old daughter's head in dusty-teal saree, the fifty-eight-year-old elderly father in off-white panjabi prepares softly to leave with her, yet the fifty-six-year-old mother in cream-and-plum saree holds her arm warmly declining. Medium three-shot, quiet morning ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafiq Saheb (gentle weary Bengali): “চলো মা, নিজের বাড়ি চলে যাই—আর অপমান সইতে হবে না।”
+Salma Begum (warm protective Bengali): “কোথায় যাবে ভাই? এই বাড়িটা ওরই নিজের ঘর।”
+Name this output: 104
+
+--------------------------------------------------------------------------------
+CLIP_105 | Act 5 | Sc 13
+REF_IMAGES: CHAR_03 — ZAHID.png; CHAR_01 — AFROZA.png; CHAR_02 — SALMA BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Apartment living area at noon the following day under bright natural daylight. Stepping humbly indoors looking tired in charcoal-gray shirt, the thirty-year-old husband places a sealed unprinted brown envelope and the closed maroon velvet jewelry box gently upon the glass table before his twenty-four-year-old wife and fifty-six-year-old mother. Medium three-shot, quiet daytime room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Zahid (subdued honest Bengali): “আফরোজা, বুকিং বাতিল করে দু লাখ আর সব গয়না এনেছি।”
+Salma Begum (practical calm Bengali): “চেক-গয়না গুনে রফিক ভাইয়ের অ্যাকাউন্টে ফেরত দেওয়ার ব্যবস্থা কর।”
+Name this output: 105
+
+--------------------------------------------------------------------------------
+CLIP_106 | Act 5 | Sc 13
+REF_IMAGES: CHAR_01 — AFROZA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Wooden dining table in warm midday light at twelve-fifteen PM. Lifting the maroon velvet box lid quietly verifying all jewelry inside is untouched before handing the sealed unprinted brown envelope cleanly back to her fifty-eight-year-old father in off-white panjabi, the twenty-four-year-old daughter smiles gently in deep relief. Close-medium two-shot, quiet daytime ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafiq Saheb (gentle generous Bengali): “আমার টাকা মেয়ের ভবিষ্যতের জন্যই থাকুক, শুধু মা ভালো থাকলেই চলবে।”
+Afroza (respectful loving Bengali): “না আব্বু, আপনার পেনশনের টাকা আপনার কাছেই নিরাপদ থাকুক।”
+Name this output: 106
+
+--------------------------------------------------------------------------------
+CLIP_107 | Act 5 | Sc 13
+REF_IMAGES: CHAR_03 — ZAHID.png; CHAR_01 — AFROZA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Open center floor of the living room at twelve-thirty PM. Standing meekly with lowered shoulders and deeply apologetic eyes in his charcoal-gray shirt, the thirty-year-old man asks timidly for forgiveness, while the twenty-four-year-old bride in dusty-teal saree holds calm poised self-respect answering clearly. Medium two-shot, quiet midday ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Zahid (contrite pleading Bengali): “আফরোজা, অমানুষের মতো আচরণ করেছি—একটা বার কি ক্ষমা করবে?”
+Afroza (calm principled Bengali): “ক্ষমা কথায় হয় না জাহিদ, বিশ্বাস জোড়া লাগে কাজে।”
+Name this output: 107
+
+--------------------------------------------------------------------------------
+CLIP_108 | Act 5 | Sc 13
+REF_IMAGES: CHAR_02 — SALMA BEGUM.png; CHAR_03 — ZAHID.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same sunlit living room at twelve-forty PM. Facing her thirty-year-old son firmly without any soft weakness behind her glasses, the fifty-six-year-old mother in cream-and-plum saree sets clear moral boundaries, prompting the humbled son to nod slowly accepting his distance quietly. Medium two-shot, quiet afternoon ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Salma Begum (firm upright Bengali): “বাইরে গিয়ে সৎ হয়ে ফিরে আয়, তারপর বউমা ভাববে।”
+Zahid (humbled resigned Bengali): “বুঝেছি আম্মু, যোগ্য না হয়ে তোমাদের কষ্ট দেব না।”
+Name this output: 108
+
+--------------------------------------------------------------------------------
+CLIP_109 | Act 5 | Sc 13
+REF_IMAGES: CHAR_03 — ZAHID.png; CHAR_02 — SALMA BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Front apartment doorway leading to the beige elevator corridor at twelve-fifty PM. Rolling a modest small travel bag out onto the landing in charcoal-gray shirt, the thirty-year-old son pauses looking sorrowfully back toward his fifty-six-year-old mother in cream-and-plum saree standing calm and steady at the threshold. Medium wide shot, quiet corridor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Zahid (quiet regretful Bengali): “আম্মু, নিজের ওষুধ ঠিকমতো খেয়ো—আর আফরোজা, ভালো থেকো।”
+Salma Begum (calm solemn Bengali): “নিজের ভুল থেকে শিক্ষা নে জাহিদ, সেটাই তোর আসল প্রায়শ্চিত্ত।”
+Name this output: 109
+
+--------------------------------------------------------------------------------
+CLIP_110 | Act 5 | Sc 13
+REF_IMAGES: CHAR_02 — SALMA BEGUM.png; CHAR_01 — AFROZA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Warm late afternoon sunlit living room doorway at four PM. Bowing respectfully with peaceful relief in his off-white panjabi, the fifty-eight-year-old elderly father bids a serene farewell as the fifty-six-year-old mother in cream-and-plum saree clasps the twenty-four-year-old bride's hand reassuringly beside her. Medium three-shot, quiet afternoon ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafiq Saheb (relieved grateful Bengali): “বেয়াইন, মেয়েকে আপনার হাতে রেখে যাচ্ছি—এর চেয়ে বড় ভরসা আর নেই।”
+Salma Begum (warm reassuring Bengali): “নিশ্চিন্তে বাড়ি যান ভাই, আমি ওর মায়ের দায়িত্বই পালন করব।”
+Name this output: 110
+
+--------------------------------------------------------------------------------
+CLIP_111 | Act 5 | Sc 14
+REF_IMAGES: CHAR_02 — SALMA BEGUM.png; CHAR_01 — AFROZA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Peaceful golden five PM sunlit living room beside the dark-wood sofa set. Sipping warm tea together comfortably in calm mutual respect, the fifty-six-year-old mother in cream-and-plum saree offers financial encouragement while the twenty-four-year-old woman in dusty-teal saree shares an energetic independent plan brightly. Medium two-shot, quiet golden afternoon ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Salma Begum (generous encouraging Bengali): “পেনশনের অর্ধেক দিয়ে তোর জন্য স্কুল বা বুটিকের কাজ দেখব।”
+Afroza (hopeful confident Bengali): “বাবার টাকায় ঘরে বসেই অনলাইন টিউটোরিং শুরু করব আম্মা।”
+Name this output: 111
+
+--------------------------------------------------------------------------------
+CLIP_112 | Act 5 | Sc 14
+REF_IMAGES: CHAR_01 — AFROZA.png; CHAR_02 — SALMA BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Golden afternoon apartment balcony lined with lush potted money plants at five-thirty PM. Watering the green leaves gently from a small steel jug in her dusty-teal saree, the twenty-four-year-old bride glances tenderly toward the smiling fifty-six-year-old mother standing proudly beside the balcony grille. Medium two-shot, gentle sunset breeze and birdsong ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Afroza (grateful heartfelt Bengali): “ভেবেছিলাম একা পড়ে গেছি—আপনি না থাকলে সব শেষ হতো।”
+Salma Begum (warm wise Bengali): “বউকে মেয়ের মর্যাদা না দিলে কোনো ঘর সুখী হয় না।”
+Name this output: 112
+
+--------------------------------------------------------------------------------
+CLIP_113 | Act 5 | Sc 14
+REF_IMAGES: CHAR_01 — AFROZA.png; CHAR_02 — SALMA BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Clean sunlit master bedroom at six PM beside the open wooden wardrobe. Placing the closed maroon velvet jewelry box safely inside beside her father's small silver keyring, the twenty-four-year-old woman in dusty-teal saree turns smiling with quiet self-assurance toward the encouraging fifty-six-year-old mother at the doorway. Medium two-shot, quiet evening ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Afroza (self-reliant steady Bengali): “অন্যের ভরসায় নয়, নিজের পায়ে দাঁড়াতে পারলেই মেয়ের আসল সম্মান।”
+Salma Begum (proud approving Bengali): “ঠিক বলেছিস বউমা, কাল থেকেই তোর কাজের সব ব্যবস্থা করব।”
+Name this output: 113
+
+--------------------------------------------------------------------------------
+CLIP_114 | Act 5 | Sc 14
+REF_IMAGES: CHAR_02 — SALMA BEGUM.png; CHAR_01 — AFROZA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Pale-beige apartment hallway at six-fifteen PM looking briefly across toward an empty closed neighboring flat door with a dark unprinted metal latch. Stepping inside their warm home serenely, the fifty-six-year-old mother and twenty-four-year-old bride close their own door calmly with peaceful dignity. Medium two-shot, quiet hallway ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Salma Begum (calm reflective Bengali): “অন্যের ঘর ভেঙে কেউ কোনোদিন সুখের ঘর বানাতে পারে না।”
+Afroza (peaceful steady Bengali): “আমাদের ঘরের শান্তি আর কখনোই নষ্ট হতে দেব না আম্মা।”
+Name this output: 114
+
+--------------------------------------------------------------------------------
+CLIP_115 | Act 5 | Sc 14
+REF_IMAGES: CHAR_02 — SALMA BEGUM.png; CHAR_01 — AFROZA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Warm evening-lit dining table at six-thirty PM with freshly steamed rice and curry dishes served neatly. Sitting comfortably side by side without fear or tension, the fifty-six-year-old mother in cream-and-plum saree and twenty-four-year-old bride share warm dinner smiling peacefully together. Close-medium two-shot, cozy quiet indoor night ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Salma Begum (content happy Bengali): “অনেকদিন পর ঘরের টেবিলে বসে এমন শান্তিতে ভাত খাচ্ছি রে বউমা!”
+Afroza (warm joyful Bengali): “আপনার মুখে এই হাসিটুকু দেখাই আমার সবচেয়ে বড় পাওয়া আম্মা।”
+Name this output: 115
+
+--------------------------------------------------------------------------------
+CLIP_116 | Act 5 | Sc 15
+REF_IMAGES: CHAR_02 — SALMA BEGUM.png; CHAR_01 — AFROZA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. One week later at nine-thirty AM in the radiant sun-drenched living room. Dressed neatly in her soft dusty-teal cotton saree seated at the clean wooden table beside a sleek closed notebook and open laptop facing away from camera, the twenty-four-year-old woman smiles cheerfully as her proud fifty-six-year-old mother in cream-and-plum saree rests one warm hand kindly on her shoulder. Medium two-shot, bright morning birdsong ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Salma Begum (proud joyful Bengali): “প্রথম সপ্তাহেই এতগুলো ছাত্র পেয়ে গেলি—তোর বাবার মুখ উজ্জ্বল করলি মা!”
+Afroza (grateful beaming Bengali): “সবই আপনার দোয়া আর সাহসের ফল আম্মা, একা আমি পারতাম না।”
+Name this output: 116
+
+--------------------------------------------------------------------------------
+CLIP_117 | Act 5 | Sc 15
+REF_IMAGES: CHAR_02 — SALMA BEGUM.png; CHAR_01 — AFROZA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit apartment balcony beside lush green plants at nine-thirty-five AM. Standing side by side in radiant morning sunlight looking earnestly toward the camera, the fifty-six-year-old mother in cream-and-plum saree and twenty-four-year-old bride in dusty-teal saree share a warm heartfelt social message together. Close-medium two-shot, bright morning breeze ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Salma Begum (sincere advisory Bengali): “ছেলের অন্যায় ঢাকতে নিরীহ বউকে কখনো বলি দেবেন না।”
+Afroza (warm hopeful Bengali): “ঘরে এমন শাশুড়ি থাকলে কোনো বউকেই চোখের জল ফেলতে হবে না।”
+Name this output: 117
+
+--------------------------------------------------------------------------------
+CLIP_118 | Act 5 | Sc 15
+REF_IMAGES: CHAR_02 — SALMA BEGUM.png; CHAR_01 — AFROZA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bright morning-lit balcony rail at nine-forty AM. Holding a dark smartphone angled away from camera comfortably between them on a cheerful family call, the fifty-six-year-old mother and smiling twenty-four-year-old bride chat happily with the bride's father sounding relaxed and proud. Close-medium two-shot, crisp morning ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Salma Begum (cheerful proud phone Bengali): “দেখুন ভাই, আপনার মেয়ে আজ নিজের যোগ্যতায় ঘরে বসেই উপার্জন করছে।”
+Afroza (bright loving Bengali): “ভালো থাকবেন আব্বু, সামনের মাসেই আমরা দুজন মিলে আপনাকে দেখতে আসব।”
+Name this output: 118
+
+--------------------------------------------------------------------------------
+CLIP_119 | Act 5 | Sc 15
+REF_IMAGES: CHAR_02 — SALMA BEGUM.png; CHAR_01 — AFROZA.png; CHAR_03 — ZAHID.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Apartment living room doorway looking slightly out toward the open corridor landing at nine-forty-five AM. Setting a small unprinted paper fruit bag quietly outside near the door frame in his charcoal-gray shirt with bowed humble gaze, the thirty-year-old man steps respectfully back while inside the fifty-six-year-old mother and twenty-four-year-old bride stand calm and poised. Medium wide three-shot, quiet morning ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Salma Begum (calm firm Bengali): “সময় হলে তবেই ক্ষমা মিলবে, সৎ মানুষ হয়ে ফিরে এলে দরজা খুলবে।”
+Afroza (measured dignified Bengali): “সম্মান ফিরিয়ে আনতে হলে কাজের মাধ্যমেই প্রমাণ দিতে হবে।”
+Name this output: 119
+
+--------------------------------------------------------------------------------
+CLIP_120 | Act 5 | Sc 15
+REF_IMAGES: CHAR_02 — SALMA BEGUM.png; CHAR_01 — AFROZA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Grand sunlit wide cinematic pull-back shot along the verdant morning-lit apartment balcony at nine-fifty AM. Standing smiling side by side in radiant golden morning sun among potted green plants, the dignified fifty-six-year-old mother in cream-and-plum saree and self-reliant twenty-four-year-old bride in dusty-teal saree look happily toward camera as it smoothly pulls back into the bright sky horizon. Wide pull-back shot, peaceful morning birdsong ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Salma Begum (dignified warm Bengali): “পরকীয়ার অন্ধকার যতই বড় হোক, সত্যের আলোয় সব হার মানে!”
+Afroza (bright serene Bengali): “শাশুড়ি মা হয়ে ঢাল হলে কোনো বউ অসহায় থাকে না।”
+Name this output: 120

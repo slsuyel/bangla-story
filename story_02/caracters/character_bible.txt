@@ -1,0 +1,80 @@
+================================================================================
+STAGE 4: CHARACTER & LOCATION BIBLE (STORY 02 — ৪-ইমেজ প্রোডাকশন লক)
+================================================================================
+Title: পরকীয়ার বলি হচ্ছিল নতুন বউ—ছেলের মুখোশ খুললেন শাশুড়ি নিজেই!
+Strict Lock: Max 4 Permanent Portraits (CHAR_01..CHAR_04) | Max 3 REF_IMAGES per Clip
+All Characters: 24+ Adult Cast Only | Zero Text/Watermarks in Portraits
+
+================================================================================
+PART A: PERMANENT REFERENCE CHARACTERS (CHAR_01 – CHAR_04)
+================================================================================
+
+[CHAR_01] Filename: CHAR_01 — AFROZA.png
+- নাম ও বয়স: আফরোজা (২৪), নতুন বউ ও স্নাতক-পাস শিক্ষিতা গৃহবধূ।
+- Physical & Facial Lock: Twenty-four-year-old Bangladeshi woman with natural warm-wheatish skin, gentle dark expressive eyes, soft oval face, and long dark hair parted neatly down the middle and tied back in a clean low braid.
+- Signature Outfit & Props: Modest soft dusty-teal cotton handloom saree with a thin woven border over a matching plain blouse, tiny plain silver nose stud; carrying a plain silver keyring or empty dark velvet jewelry box (when checking ornaments).
+- Character & Speech Style: ভদ্র, সংযত, স্বামীর প্রতি বিশ্বাসী কিন্তু অপমানে দৃঢ় ও আত্মসম্মানী; নম্র কিন্তু স্পষ্ট বাংলা।
+
+[CHAR_02] Filename: CHAR_02 — SALMA BEGUM.png
+- নাম ও বয়স: সালমা বেগম (৫৬), অবসরপ্রাপ্ত প্রাথমিক বিদ্যালয় প্রধান শিক্ষিকা ও শাশুড়ি।
+- Physical & Facial Lock: Fifty-six-year-old dignified Bangladeshi woman with warm mature wheatish skin, gentle lines around calm perceptive eyes, silver-streaked black hair tied cleanly into a neat low bun, wearing thin gold-rimmed rectangular glasses.
+- Signature Outfit & Props: Crisp cream-and-soft-plum handloom cotton saree over a modest blouse; recurring props: maroon leather document folder, brass cupboard key, small folding umbrella.
+- Character & Speech Style: গম্ভীর, শৃঙ্খলাপরায়ণ, শুরুতে ছেলের কথায় অন্ধ বিশ্বাসী; সত্য জানার পর অটল ন্যায়বিচারক।
+
+[CHAR_03] Filename: CHAR_03 — ZAHID.png
+- নাম ও বয়স: জাহিদ (৩০), প্রজেক্ট সিভিল ইঞ্জিনিয়ার ও স্বামী।
+- Physical & Facial Lock: Thirty-year-old Bangladeshi man with medium olive-brown skin, neatly side-parted thick black hair, clean-shaven jaw with light stubble, confident slightly aloof gaze.
+- Signature Outfit & Props: Crisp charcoal-gray collared button-down office shirt with rolled or buttoned sleeves, dark trousers, silver-strap wristwatch; carrying dark smartphone angled away from camera and blank white printed folder.
+- Character & Speech Style: বাইরে মিষ্টি ও যুক্তিবাদী, ঘরে অহংকারী, স্বার্থপর ও কথা ঘোরানোয় পটু।
+
+[CHAR_04] Filename: CHAR_04 — MOU.png
+- নাম ও বয়স: মৌ (২৭), পাশের ফ্ল্যাটের আধুনিক কর্পোরেট প্রতিবেশিনী ও পরকীয়ার সঙ্গী।
+- Physical & Facial Lock: Twenty-seven-year-old Bangladeshi woman with smooth light-wheatish skin, sleek shoulder-length dark-brown hair worn loose, arched brows, poised calculating smile.
+- Signature Outfit & Props: Tailored modern emerald-green knee-length cotton-silk kurti paired with black trousers and small pearl stud earrings; carrying a modern tan handbag, lunch box, or blank pale booking folder.
+- Character & Speech Style: মুখোশধারী মিষ্টি ভদ্রতা, সুযোগসন্ধানী ও হিসাবি।
+
+================================================================================
+PART B: MINIMAL SUPPORTING CAST (TEXT-ONLY — NO PORTRAIT REFS)
+================================================================================
+
+1. Rafiq Saheb (রফিক সাহেব, ৫৮ — আফরোজার বাবা):
+   - Text Lock: Fifty-eight-year-old humble elderly Bangladeshi man with frail slender build, neatly combed thinning gray hair, simple rectangular glasses, wearing a clean off-white cotton panjabi with warm weary eyes.
+2. Advocate Monir (অ্যাডভোকেট মনির, ৫৪ — পারিবারিক উকিল):
+   - Text Lock: Fifty-four-year-old poised senior Bangladeshi lawyer with neat salt-and-pepper hair, thick dark rectangular glasses, crisp white collared shirt under a dark navy blazer, holding a plain black leather briefcase.
+
+================================================================================
+PART C: LOCATION & LIGHTING CONTINUITY LOCKS
+================================================================================
+
+LOC_01 | বসার ও ডাইনিং ঘর (Living & Dining Area):
+- Visual Lock: Middle-class Dhaka concrete three-story apartment; pale off-white plastered walls, warm tiled floor, wooden six-chair dining table, modest dark-wood sofa set with cream cushions, ceiling fan, framed scenic wall art free of readable text.
+- Lighting: Cool dim rain-night tube/warm pendant lamp at night (`23:30`); bright natural balcony daylight during morning/afternoon (`08:00–17:00`).
+
+LOC_02 | জাহিদ ও আফরোজার শোবার ঘর (Master Bedroom):
+- Visual Lock: Cream-painted walls, plain wooden double bed with soft pale-blue cotton bedsheet, steel/wooden wardrobe against wall, bedside nightstand with small table lamp, window with cotton curtains.
+
+LOC_03 | সালমা বেগমের ঘর (Salma Begum's Bedroom):
+- Visual Lock: Quiet modest room with pale cream walls, single wooden cot with neat floral quilt, sturdy steel wardrobe holding the maroon leather document folder and brass key, small side table with medicine strips facing away from camera and framed old photo.
+
+LOC_04 | রান্নাঘর ও বারান্দা (Kitchen & Balcony):
+- Visual Lock: Compact tiled kitchen with concrete counter, steel utensils, gas burner, clean sink; narrow apartment balcony with iron grille, potted green money plants/tulsi, overlooking wet city street lights at night or bright morning sky.
+
+LOC_05 | লিফট করিডোর, ছাদের সিঁড়ি ও নিচতলার প্রবেশপথ (Corridor, Stairwell & Gate):
+- Visual Lock: Pale-beige painted apartment landing beside simple metal elevator door; quiet dimly lit concrete stairwell leading upward with tall frosted glass window; ground entrance beside a small wooden guard desk with an open blank-appearing log ledger facing away from camera.
+
+================================================================================
+PART D: STUDIO PORTRAIT GENERATION PROMPTS (16:9 | ZERO TEXT)
+================================================================================
+
+1. CHAR_01 — AFROZA.png:
+   Studio chest-up portrait of a twenty-four-year-old everyday Bangladeshi woman with natural warm-wheatish skin, gentle dark brown eyes, soft oval face, dark hair parted cleanly in the middle and tied neatly back, tiny subtle silver nose stud, wearing a modest soft dusty-teal handloom cotton saree with a thin woven border. Clean plain off-white background, soft natural studio lighting, realistic skin texture, 16:9, no text, no watermarks, no borders.
+
+2. CHAR_02 — SALMA BEGUM.png:
+   Studio chest-up portrait of a fifty-six-year-old dignified everyday Bangladeshi woman with warm mature wheatish skin, calm perceptive eyes behind thin gold-rimmed rectangular glasses, silver-streaked black hair tied back into a neat low bun, wearing a crisp cream-and-soft-plum handloom cotton saree. Clean plain off-white background, soft natural studio lighting, realistic skin texture, 16:9, no text, no watermarks, no borders.
+
+3. CHAR_03 — ZAHID.png:
+   Studio chest-up portrait of a thirty-year-old everyday Bangladeshi man with medium olive-brown skin, neatly side-parted thick black hair, clean-shaven jaw with subtle stubble, confident poised expression, wearing a crisp charcoal-gray collared button-down office shirt. Clean plain off-white background, soft natural studio lighting, realistic skin texture, 16:9, no text, no watermarks, no borders.
+
+4. CHAR_04 — MOU.png:
+   Studio chest-up portrait of a twenty-seven-year-old modern everyday Bangladeshi woman with smooth light-wheatish skin, sleek shoulder-length dark-brown hair worn loose, arched brows, poised polite half-smile, tiny pearl stud earrings, wearing a tailored emerald-green knee-length cotton-silk kurti. Clean plain off-white background, soft natural studio lighting, realistic skin texture, 16:9, no text, no watermarks, no borders.
+================================================================================
