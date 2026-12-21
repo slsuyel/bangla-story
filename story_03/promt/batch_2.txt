@@ -11,7 +11,7 @@ REF_IMAGES: CHAR_04 — BILKIS BEGUM.png; CHAR_02 — TASNIM.png; CHAR_03 — FA
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
-Realistic live-action cinematic drama, 16:9. Sunlit upscale living room beside the sofa at morning. Gesturing sternly in her deep emerald-green silk saree and gold necklace, the fifty-four-year-old mother-in-law makes an insulting class accusation while her thirty-year-old son in light-blue collared shirt and black-rimmed glasses sits hunched silently nearby and the twenty-six-year-old bride in off-white cotton saree defends herself earnestly with moist eyes. Medium two-shot, quiet indoor morning ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Realistic live-action cinematic drama, 16:9. Sunlit upscale living room beside the sofa at morning. Gesturing sternly in her deep emerald-green silk saree and gold necklace, the fifty-four-year-old mother-in-law makes an insulting class accusation while her thirty-year-old son in light-blue collared shirt and black-rimmed glasses sits hunched silently nearby and the twenty-six-year-old bride in off-white cotton saree defends herself earnestly with moist eyes. Medium three-shot, quiet indoor morning ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
 Bilkis Begum (harsh bitter Bengali): “অভাবের ঘর থেকেই টাকার লোভ আসে!”
 Tasnim (earnest defensive Bengali): “আমি লকার ছুঁইনি, শুধু ওষুধ দিয়েছি!”
@@ -443,7 +443,7 @@ REF_IMAGES: CHAR_04 — BILKIS BEGUM.png; CHAR_02 — TASNIM.png; CHAR_01 — JA
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
-Realistic live-action cinematic drama, 16:9. Living room sofa area in bright morning daylight. Pulling a neat stack of folded paper notes angled away from camera out from her designer purse with unbent pride in her emerald-green silk saree, the fifty-four-year-old mother-in-law holds them out condescendingly toward the fifty-eight-year-old guard standing steadily in navy uniform, prompting an outraged protest from the twenty-six-year-old bride in off-white cotton saree. Medium two-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Realistic live-action cinematic drama, 16:9. Living room sofa area in bright morning daylight. Pulling a neat stack of folded paper notes angled away from camera out from her designer purse with unbent pride in her emerald-green silk saree, the fifty-four-year-old mother-in-law holds them out condescendingly toward the fifty-eight-year-old guard standing steadily in navy uniform, prompting an outraged protest from the twenty-six-year-old bride in off-white cotton saree. Medium three-shot, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
 Bilkis Begum (haughty brisk Bengali): “এই ৫,০০০ টাকা বখশিশ নাও।”
 Tasnim (indignant hurt Bengali): “উনি মান বাঁচালেন, আর আপনি বখশিশ দিচ্ছেন?!”
