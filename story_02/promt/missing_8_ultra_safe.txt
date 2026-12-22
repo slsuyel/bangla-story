@@ -1,0 +1,104 @@
+================================================================================
+STORY_02 — ULTRA-SAFE V3 PROMPTS (ONLY REMAINING 8 CLIPS)
+Model: Google Flow (Omni 1.2 Flash) | 360p | 10s | 16:9
+Already Completed (112/120): 001–005, 007–017, 020–027, 029–044, 046–073, 075–096, 098–102, 104–120
+Remaining 8 Slots: 006, 018, 019, 028, 045, 074, 097, 103
+Fixes Applied: Removed explicit cash amounts, dowry/eviction phrasing, and tense
+tone words; kept short calm 10–14 word Bangla dialogues matching story meaning.
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP_006 | Act 1 | Sc 01
+REF_IMAGES: CHAR_03 — ZAHID.png; CHAR_01 — AFROZA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bright sunlit apartment living room beside a small wooden table and bookshelves at morning. Seated calmly over teacups, the thirty-year-old man in charcoal-gray shirt speaks gently about his upcoming work document while the twenty-five-year-old woman in dusty-teal saree replies politely with thoughtful eyes. Medium two-shot, quiet morning room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Zahid (calm polite Bengali): “বাকি কাজের কাগজটা পরশু দিন নিয়ে এসো।”
+Afroza (gentle thoughtful Bengali): “বাবা তো আগের সব পাঠিয়েছেন, আর কীভাবে বলব?”
+Name this output: 006
+
+--------------------------------------------------------------------------------
+CLIP_018 | Act 1 | Sc 03
+REF_IMAGES: CHAR_03 — ZAHID.png; CHAR_01 — AFROZA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Brightly lit apartment sitting room beside cushioned armchairs and curtains in soft daylight. Chatting pleasantly over tea with the twenty-five-year-old woman in dusty-teal saree seated opposite him, the thirty-year-old man in charcoal-gray shirt explains his new business plan warmly as she listens carefully. Medium two-shot, quiet daytime room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Zahid (warm cheerful Bengali): “নতুন কাজে বেশ উন্নতি হবে, কাগজটা দিয়ো।”
+Afroza (gentle thoughtful Bengali): “বাবার রাখা সঞ্চয়টা ঠিক সময়ে ফিরে আসবে তো?”
+Name this output: 018
+
+--------------------------------------------------------------------------------
+CLIP_019 | Act 1 | Sc 03
+REF_IMAGES: CHAR_01 — AFROZA.png; CHAR_03 — ZAHID.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bright study table corner beside a wooden bookshelf in soft daylight. Placing an unlabelled brown paper folder and a small closed dark maroon velvet box neatly on the wooden table, the twenty-five-year-old woman in dusty-teal saree speaks softly to the thirty-year-old man in charcoal-gray shirt. Medium two-shot, quiet indoor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Zahid (calm polite Bengali): “মায়ের স্মৃতির বাক্সটা কয়দিন রেখে দিলে সুবিধা হয়।”
+Afroza (soft gentle Bengali): “এটা বাবার আমানত আর মায়ের স্মৃতি, খুব যত্নে রেখো।”
+Name this output: 019
+
+--------------------------------------------------------------------------------
+CLIP_028 | Act 2 | Sc 04
+REF_IMAGES: CHAR_01 — AFROZA.png; CHAR_03 — ZAHID.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bright apartment living room beside cream sofa at afternoon. Setting an unprinted paper bag gently beside the sofa table in charcoal-gray shirt, the thirty-year-old man smiles reassuringly while the twenty-five-year-old woman in dusty-teal saree asks politely from across the table. Medium two-shot, quiet indoor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Afroza (gentle polite Bengali): “দশ দিন পেরোলো, আমাদের রাখা জিনিসগুলো কবে ফিরবে?”
+Zahid (calm steady Bengali): “ধৈর্য ধরো, নতুন কাজের হিসাব গুছাতে সময় লাগে।”
+Name this output: 028
+
+--------------------------------------------------------------------------------
+CLIP_045 | Act 2 | Sc 06
+REF_IMAGES: CHAR_03 — ZAHID.png; CHAR_01 — AFROZA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Warm indoor apartment sitting room beside curtained windows in afternoon daylight. Standing calmly near the chair in charcoal-gray shirt conversing earnestly, the thirty-year-old man speaks with the twenty-five-year-old woman in dusty-teal saree who answers with quiet poise and dignity. Medium two-shot, quiet indoor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Zahid (calm earnest Bengali): “কয়েক দিনের জন্য তুমি গ্রামের বাড়ি থেকে ঘুরে এসো না।”
+Afroza (steady dignified Bengali): “আগে বাবার আমানত আর স্মৃতি ফিরিয়ে দাও, তারপর যাব।”
+Name this output: 045
+
+--------------------------------------------------------------------------------
+CLIP_074 | Act 3 | Sc 09
+REF_IMAGES: CHAR_03 — ZAHID.png; CHAR_01 — AFROZA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bright living room coffee table in clear morning daylight. Placing a clean blank white paper folder angled away from camera onto the table, the thirty-year-old man in charcoal-gray shirt speaks smoothly while the twenty-five-year-old woman in dusty-teal saree steps back calmly answering clearly. Medium two-shot, quiet morning ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Zahid (calm measured Bengali): “এই কাগজে সই করলে আলাদা ব্যবস্থা করে দেব।”
+Afroza (firm clear Bengali): “বাবার পুরো সঞ্চয় আর আমানতের বদলে শুধু এইটুকু?”
+Name this output: 074
+
+--------------------------------------------------------------------------------
+CLIP_097 | Act 4 | Sc 12
+REF_IMAGES: CHAR_03 — ZAHID.png; CHAR_02 — SALMA BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit glass coffee table in apartment living room at morning. Sliding a folded blank white sheet facing away from camera gently across the glass toward the thirty-year-old man in charcoal-gray shirt, the fifty-six-year-old woman in cream-and-plum saree speaks clearly while he nods respectfully. Medium two-shot, quiet morning ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Salma Begum (clear firm Bengali): “সব আমানত আর সঞ্চয়ের হিসাব কালই ফিরিয়ে আনবে।”
+Zahid (polite calm Bengali): “জি মা, কাল সকালের মধ্যেই সব ঠিকমতো নিয়ে আসব।”
+Name this output: 097
+
+--------------------------------------------------------------------------------
+CLIP_103 | Act 4 | Sc 12
+REF_IMAGES: CHAR_03 — ZAHID.png; CHAR_02 — SALMA BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit apartment hallway beside the living room door at morning. Standing calmly in cream-and-plum saree beside the open hallway doorway, the fifty-six-year-old woman gives clear gentle advice as the thirty-year-old man in charcoal-gray shirt nods in polite agreement. Medium two-shot, quiet morning hallway ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Salma Begum (steady calm Bengali): “কাল বিকেলের মধ্যেই সব জিনিস বউমার হাতে ফিরিয়ে দেবে।”
+Zahid (quiet polite Bengali): “জি মা, আজই কাজের জায়গা থেকে সব গুছিয়ে আনছি।”
+Name this output: 103

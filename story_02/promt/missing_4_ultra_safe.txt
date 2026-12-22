@@ -1,0 +1,54 @@
+================================================================================
+STORY_02 — FINAL 4 RESCUE PROMPTS (CLIPS 028, 045, 074, 097)
+Completed: 116 / 120 | Remaining: 028, 045, 074, 097
+Safety Mode: Pure sunlit tea/conversation scenes, zero paper/bag props, zero
+conflict/anxious tone tags, ultra-short 10–13 word plain Bangla lines.
+================================================================================
+
+--------------------------------------------------------------------------------
+CLIP_028 | Act 2 | Sc 04
+REF_IMAGES: CHAR_01 — AFROZA.png; CHAR_03 — ZAHID.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bright apartment living room beside cream sofa and tea table at afternoon. Standing calmly near the sofa in charcoal-gray shirt, the thirty-year-old man speaks lightly while the twenty-five-year-old woman in dusty-teal saree sits thoughtfully asking a gentle question. Medium two-shot, quiet afternoon room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Afroza (gentle natural Bengali): “দশ দিন হয়ে গেল, কাজটা আর কত দূর এগোল?”
+Zahid (calm polite Bengali): “ধৈর্য ধরো, হিসাব গুছাতে আরেকটু সময় লাগছে।”
+Name this output: 028
+
+--------------------------------------------------------------------------------
+CLIP_045 | Act 2 | Sc 06
+REF_IMAGES: CHAR_03 — ZAHID.png; CHAR_01 — AFROZA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Brightly lit apartment sitting room beside curtained windows in afternoon daylight. Seated near a small tea table in charcoal-gray shirt speaking calmly, the thirty-year-old man talks with the twenty-five-year-old woman in dusty-teal saree who replies politely with calm dignity. Medium two-shot, quiet daytime room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Zahid (calm gentle Bengali): “কয়েক দিনের জন্য গ্রামের বাড়ি থেকে ঘুরে আসো।”
+Afroza (calm dignified Bengali): “আগের কথাটা ঠিক হলে তবেই বাড়ি যাব।”
+Name this output: 045
+
+--------------------------------------------------------------------------------
+CLIP_074 | Act 3 | Sc 09
+REF_IMAGES: CHAR_03 — ZAHID.png; CHAR_01 — AFROZA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bright living room beside cushioned armchairs in clear daytime light. Sitting opposite the twenty-five-year-old woman in dusty-teal saree, the thirty-year-old man in charcoal-gray shirt speaks smoothly over tea while she looks quietly surprised asking gently back. Medium two-shot, quiet daytime room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Zahid (calm polite Bengali): “নতুন কাজ শুরু করতে সামান্য সাহায্য নিলেই হবে।”
+Afroza (gentle surprised Bengali): “বাবার পুরো সঞ্চয়ের পর শুধু এইটুকু কথা?”
+Name this output: 074
+
+--------------------------------------------------------------------------------
+CLIP_097 | Act 4 | Sc 12
+REF_IMAGES: CHAR_03 — ZAHID.png; CHAR_02 — SALMA BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit apartment dining corner beside wooden chairs in bright morning daylight. Sitting calmly over morning tea in her cream-and-plum saree, the fifty-six-year-old mother speaks gently to her thirty-year-old son in charcoal-gray shirt who nods respectfully in quiet agreement. Medium two-shot, pleasant morning room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Salma Begum (calm gentle Bengali): “কালের মধ্যেই সব কাগজ ঘরে এনে দেবে।”
+Zahid (polite calm Bengali): “জি মা, আমি সব ঠিকমতো নিয়ে আসব।”
+Name this output: 097
