@@ -1,0 +1,726 @@
+================================================================================
+STAGE 5: VIDEO GENERATION PROMPTS — STORY 04 BATCH 1 (CLIPS 001–060)
+================================================================================
+Story: দুই স্ত্রী মুখোমুখি, শত্রুতা না করে একসাথে প্রতারক স্বামীর মুখোশ খুলল
+Model: Google Flow (Omni 1.2 Flash) | 360p | 10s | 16:9
+Strict Locks: Max 4 Permanent Refs Storywide | Max 3 REF_IMAGES/Clip | Zero Text | 27+ Cast
+
+--------------------------------------------------------------------------------
+CLIP_001 | Act 1 | Sc 01
+REF_IMAGES: CHAR_01 — SABINA.png; CHAR_02 — RIYA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Warm late-afternoon sunlight in a Dhaka apartment hallway before a mahogany main door at 4:30 PM. Carrying her worn brown cloth shoulder bag in a teal-green cotton sari with thin red border and neat single braid, a twenty-eight-year-old woman presses the doorbell, and a twenty-seven-year-old woman in a pastel-lavender salwar kameez, matching dupatta, and thin gold watch opens the door and freezes in mutual shock. Medium two-shot, faint hallway door ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Sabina (stunned suspicious Bengali): “এই তো মাহমুদের বাসা, কিন্তু দরজা খুললেন আপনি কে?”
+Riya (firm puzzled Bengali): “আপনি কাকে খুঁজছেন বলুন, আমিই তো মাহমুদের স্ত্রী রিয়া!”
+Name this output: 001
+
+--------------------------------------------------------------------------------
+CLIP_002 | Act 1 | Sc 01
+REF_IMAGES: CHAR_01 — SABINA.png; CHAR_02 — RIYA.png; CHAR_03 — MAHMUD.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Open Dhaka apartment threshold opening into a bright living room at afternoon. Gripping the strap of her brown cloth bag tightly as her shoulders stiffen, the twenty-eight-year-old woman in teal-green sari steps inward just as a thirty-four-year-old man in light sky-blue check formal shirt and black-framed glasses steps from inside holding a porcelain teacup and halts mid-step. Medium three-shot, tense doorway silence, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mahmud (flustered alarmed Bengali): “সাবিনা, তুমি হঠাৎ না বলে ঢাকায় চলে এলে কেন!”
+Sabina (outraged shaky Bengali): “মানে কী, আমার ঘরে বসে ইনি নিজেকে তোমার বউ বলছেন!”
+Name this output: 002
+
+--------------------------------------------------------------------------------
+CLIP_003 | Act 1 | Sc 01
+REF_IMAGES: CHAR_02 — RIYA.png; CHAR_03 — MAHMUD.png; CHAR_01 — SABINA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Apartment entryway bathed in soft orange late-afternoon window glow. Turning sharp suspicious eyes onto the thirty-four-year-old husband in sky-blue check shirt and glasses, the twenty-seven-year-old wife in pastel-lavender salwar kameez gestures toward the twenty-eight-year-old woman in teal-green sari as the husband forces a tight nervous smile and waves dismissively. Medium three-shot, quiet room air, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Riya (sharp questioning Bengali): “মাহমুদ, উনি তোমাকে তুমি করে বলছেন আর ঘরে ঢুকছেন কেন?”
+Mahmud (forced smooth Bengali): “আরে মাথা ঠান্ডা করো, উনি গ্রামের দূরের এক আত্মীয় বোন!”
+Name this output: 003
+
+--------------------------------------------------------------------------------
+CLIP_004 | Act 1 | Sc 01
+REF_IMAGES: CHAR_01 — SABINA.png; CHAR_03 — MAHMUD.png; CHAR_02 — RIYA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bright apartment foyer leading into a grey-beige sofa living room in warm afternoon light. Stepping firmly across the doorway with her brown cloth bag held against her side, the twenty-eight-year-old woman in teal-green sari confronts the thirty-four-year-old man in sky-blue check shirt and glasses who lowers his voice anxiously while the twenty-seven-year-old wife in pastel-lavender narrows her brow. Medium three-shot, tense indoor quiet, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Sabina (bitter incredulous Bengali): “দূরের বোন মানে কী, পাঁচ বছর সংসার করে ভুলে গেলে?”
+Mahmud (hushed urgent Bengali): “চুপ করো, শহরের মানুষের সামনে কথার তালগোল পাকিয়ো না!”
+Name this output: 004
+
+--------------------------------------------------------------------------------
+CLIP_005 | Act 1 | Sc 01
+REF_IMAGES: CHAR_03 — MAHMUD.png; CHAR_01 — SABINA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Corner of the sunlit apartment living room near draped curtains, doorway out of view. Guiding the twenty-eight-year-old woman in teal-green sari gently by the elbow aside, the thirty-four-year-old man in sky-blue check shirt and glasses leans close whispering urgently while she pulls her arm slightly back and glances past his shoulder. Close two-shot, faint clock tick ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mahmud (anxious whispered Bengali): “কানে শোনো, উনি বাড়িওয়ালার মেয়ে; চুপ না থাকলে আমার চাকরি যাবে!”
+Sabina (disbelieving sharp Bengali): “বাড়িওয়ালার মেয়ে হলে তোমার শোবার ঘরের দিকে যাচ্ছে কেন!”
+Name this output: 005
+
+--------------------------------------------------------------------------------
+CLIP_006 | Act 1 | Sc 01
+REF_IMAGES: CHAR_02 — RIYA.png; CHAR_03 — MAHMUD.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Center of the grey-beige sofa living room beside a glass-top wooden table in afternoon daylight. Setting down a steel tea tray cleanly on the table, the twenty-seven-year-old wife in pastel-lavender salwar kameez steps forward folding her arms as the thirty-four-year-old husband in sky-blue check shirt and glasses spreads both hands apologetically. Medium two-shot, light clink of teacups, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Riya (demanding stern Bengali): “ফিসফিস করে কী বলছ মাহমুদ, আমাকে সব পরিষ্কার করে বলো!”
+Mahmud (feigned sympathetic Bengali): “আর বোলো না, গ্রামের ঝামেলা নিয়ে বেচারি বড় বিপদে পড়েছে।”
+Name this output: 006
+
+--------------------------------------------------------------------------------
+CLIP_007 | Act 1 | Sc 01
+REF_IMAGES: CHAR_01 — SABINA.png; CHAR_02 — RIYA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Grey-beige fabric sofa beside large curtained living room window in soft afternoon sun. Hugging her worn brown cloth bag protectively over her teal-green sari while sitting upright on the sofa edge, the twenty-eight-year-old woman speaks firmly as the twenty-seven-year-old woman in pastel-lavender salwar kameez adjusts her dupatta standing opposite with tightened jaws. Medium two-shot, quiet room stillness, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Sabina (firm clear Bengali): “আমি বিপদে আসিনি, তুমিই জরুরি কাগজে সই নিতে ডেকেছিলে!”
+Riya (suspicious probing Bengali): “কোন কাগজের কথা বলছেন উনি, তুমি তো কখনো বলোনি!”
+Name this output: 007
+
+--------------------------------------------------------------------------------
+CLIP_008 | Act 1 | Sc 01
+REF_IMAGES: CHAR_03 — MAHMUD.png; CHAR_02 — RIYA.png; CHAR_04 — RASHID.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Apartment foyer opening toward the living room at 4:40 PM. Heavy footsteps echo as a forty-two-year-old man with a neat dark mustache in dark olive-green collared shirt steps in carrying a plain paper bag of fruit and stops abruptly sensing tension, while the thirty-four-year-old man in sky-blue check shirt perks up and the twenty-seven-year-old woman in pastel-lavender challenges the newcomer coldly. Medium three-shot, faint door latch sound, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mahmud (relieved forced Bengali): “ওই তো রশিদ ভাই এসে গেছেন, এখন সব ঝামেলা মিটবে।”
+Riya (icy sharp Bengali): “রশিদ ভাই, আপনার ভাবিকে একটু চিনিয়ে দেবেন নাকি, উনি কে?”
+Name this output: 008
+
+--------------------------------------------------------------------------------
+CLIP_009 | Act 1 | Sc 02
+REF_IMAGES: CHAR_04 — RASHID.png; CHAR_01 — SABINA.png; CHAR_02 — RIYA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Living room beside the glass center table in late-afternoon sun, fourth figure out of frame. Setting the plain fruit bag on the table, the forty-two-year-old mustached man in olive-green shirt wears an exaggerated welcoming smile facing the twenty-seven-year-old woman in pastel-lavender before the twenty-eight-year-old woman in teal-green sari rises from the sofa protesting sharply. Medium three-shot, quiet room air, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rashid (glib smooth Bengali): “আরে ভাবি রাগ কোরো না, সাবিনা আমার চাচাতো বোন তো!”
+Sabina (shocked indignant Bengali): “কী বললেন ভাইসাব, আমি আপনার কবে থেকে বোন হলাম!”
+Name this output: 009
+
+--------------------------------------------------------------------------------
+CLIP_010 | Act 1 | Sc 02
+REF_IMAGES: CHAR_04 — RASHID.png; CHAR_02 — RIYA.png; CHAR_01 — SABINA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Living room beside sofa in warm 4:45 PM window glow. Stepping closer to the twenty-eight-year-old woman in teal-green sari, the forty-two-year-old mustached man in olive-green shirt furrows his brow in warning as the twenty-seven-year-old wife in pastel-lavender salwar kameez points out the glaring contradiction cleanly. Medium three-shot, taut afternoon stillness, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rashid (pressuring jovial Bengali): “আরে গ্রামে ডাকিস না বলে শহরের বাসায় ভুলে গেলি নাকি!”
+Riya (skeptical sharp Bengali): “নাম ধরে ডাকছেন, অথচ উনি বললেন পাঁচ বছরের সংসার!”
+Name this output: 010
+
+--------------------------------------------------------------------------------
+CLIP_011 | Act 1 | Sc 02
+REF_IMAGES: CHAR_03 — MAHMUD.png; CHAR_02 — RIYA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Threshold between living room and dining doorway in soft late-afternoon light. Walking beside the twenty-seven-year-old wife in pastel-lavender salwar kameez, the thirty-four-year-old husband in sky-blue check shirt and glasses speaks with gentle rehearsed pity, yet she halts and pulls away looking straight into his glasses. Medium two-shot, quiet room air, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mahmud (fabricated gentle Bengali): “ও গ্রামে স্বামী হারিয়ে একটু এলোমেলো কথা বলছে, মেনে নাও।”
+Riya (guarded doubtful Bengali): “তা-ই যদি হয়, আগে আমার কাছে লুকিয়ে রেখেছিলে কেন!”
+Name this output: 011
+
+--------------------------------------------------------------------------------
+CLIP_012 | Act 1 | Sc 02
+REF_IMAGES: CHAR_01 — SABINA.png; CHAR_04 — RASHID.png; CHAR_03 — MAHMUD.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Living room sofa area bathed in late-afternoon light, fourth speaker near kitchen out of view. Overhearing the lie across the room, the twenty-eight-year-old woman in teal-green sari clutches her brown cloth bag with glistening watery eyes while the forty-two-year-old mustached man in olive-green shirt waves a quieting hand beside the nervous thirty-four-year-old man in sky-blue check shirt and glasses. Medium three-shot, hushed tense room, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Sabina (hurt trembling Bengali): “ছি মাহমুদ, নিজের স্ত্রীর নামে এমন মিথ্যা কথা মুখে আনলে!”
+Rashid (dismissive low Bengali): “আরে চুপ থাকো না, দুই দিনের মধ্যে গ্রামে ফিরেই তো যাবে।”
+Name this output: 012
+
+--------------------------------------------------------------------------------
+CLIP_013 | Act 1 | Sc 02
+REF_IMAGES: CHAR_02 — RIYA.png; CHAR_01 — SABINA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dining table corner beside tiled kitchen wall in afternoon light. Glancing down from the twenty-eight-year-old woman’s face to the bulky brown cloth bag held against her teal-green sari, the twenty-seven-year-old woman in pastel-lavender salwar kameez leans slightly closer as the guest holds the bag steady and answers plainly. Medium two-shot, faint spoon clink, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Riya (observant curious Bengali): “আপনি যদি গ্রামের মেহমান হন, ব্যাগে এত ভারী ফাইল কেন?”
+Sabina (plain honest Bengali): “আমার বাবার জমির কাগজ, মাহমুদ কাল ফোনে আনতে বলেছিল!”
+Name this output: 013
+
+--------------------------------------------------------------------------------
+CLIP_014 | Act 1 | Sc 02
+REF_IMAGES: CHAR_03 — MAHMUD.png; CHAR_01 — SABINA.png; CHAR_02 — RIYA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bright living room beside dining archway in fading sunlight. Paling abruptly behind his black-framed glasses in sky-blue check shirt, the thirty-four-year-old husband reaches for the brown cloth bag, only for the twenty-eight-year-old woman in teal-green sari to snatch it back toward her chest while the twenty-seven-year-old wife in pastel-lavender watches closely. Medium three-shot, crisp cloth rustle, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mahmud (panicked smooth Bengali): “ওটা ব্যবসার জরুরি কাগজ রিয়া, আজই কাজটা সারতে হবে।”
+Sabina (steadfast unyielding Bengali): “কাগজ থাক, আগে এই ঘরের আসল পরিচয় আমাকে বলো।”
+Name this output: 014
+
+--------------------------------------------------------------------------------
+CLIP_015 | Act 1 | Sc 02
+REF_IMAGES: CHAR_04 — RASHID.png; CHAR_02 — RIYA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dining corner in warm late-afternoon light, keeping other guests outside framing. Leaning lightly over the dining chair with a coaxing smile, the forty-two-year-old mustached man in dark olive-green shirt speaks smoothly to the twenty-seven-year-old woman in pastel-lavender salwar kameez who nods thoughtfully touching the edge of her navy-black receipt folder tucked under her arm. Medium two-shot, quiet afternoon air, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rashid (cunning polite Bengali): “ভাবি, আগে দেওয়া আট লাখের মূল রসিদ আর ছাড়পত্র কাল দিয়ো তো।”
+Riya (calm trusting Bengali): “হ্যাঁ, গত সপ্তাহে টাকা দিয়েই দিয়েছি, কাল কাগজ সই করব।”
+Name this output: 015
+
+--------------------------------------------------------------------------------
+CLIP_016 | Act 1 | Sc 02
+REF_IMAGES: CHAR_01 — SABINA.png; CHAR_03 — MAHMUD.png; CHAR_02 — RIYA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Living room doorway in warm 5:00 PM golden glow. Furrowing her brow sharply upon hearing the huge sum, the twenty-eight-year-old woman in teal-green sari glances between the twenty-seven-year-old wife holding her navy-black folder and the thirty-four-year-old man in sky-blue check shirt and glasses, who scowls impatiently pointing down the corridor. Medium three-shot, taut domestic quiet, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Sabina (stunned bitter Bengali): “আট লাখ টাকা দিয়ে ফ্ল্যাট নিচ্ছ, আমাকে যে বললে ধারদেনা!”
+Mahmud (irritated clipped Bengali): “তুমি ভেতরের ঘরে যাও তো, মেহমান হয়ে এত প্রশ্ন কেন!”
+Name this output: 016
+
+--------------------------------------------------------------------------------
+CLIP_017 | Act 1 | Sc 03
+REF_IMAGES: CHAR_03 — MAHMUD.png; CHAR_01 — SABINA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Modest guestroom with single blue-sheeted bed, wooden side table, and curtained window at 5:15 PM. Pushing the wooden door nearly shut behind him, the thirty-four-year-old man in sky-blue check shirt and glasses lowers his voice demanding documents while the twenty-eight-year-old woman in teal-green sari grips her brown cloth bag stubbornly refusing. Medium two-shot, muted door click ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mahmud (demanding urgent Bengali): “তোমার বাবার তিন বিঘা জমির বন্ধক দলিলটা এখনই বের করো।”
+Sabina (defiant resolute Bengali): “আগে বলো, ওই মেয়ের সাথে তোমার কী সম্পর্ক, সত্যি বলো!”
+Name this output: 017
+
+--------------------------------------------------------------------------------
+CLIP_018 | Act 1 | Sc 03
+REF_IMAGES: CHAR_03 — MAHMUD.png; CHAR_01 — SABINA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Guestroom interior lit by slanting 5:20 PM golden light through curtains. Pacing impatiently past the wooden side table in sky-blue check shirt and black-framed glasses, the thirty-four-year-old husband gestures stiffly while the twenty-eight-year-old woman in teal-green sari stands motionless with red-rimmed watchful eyes questioning him back. Medium two-shot, quiet footsteps on tiles, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mahmud (bluffing tense Bengali): “উনি আমাদের বড় অংশীদার, সম্মান না দেখালে ব্যবসা ডুবে যাবে!”
+Sabina (cutting sharp Bengali): “অংশীদার হলে তোমার ডাইনিংয়ে ওনার বিয়ের ছবি টাঙানো কেন?”
+Name this output: 018
+
+--------------------------------------------------------------------------------
+CLIP_019 | Act 1 | Sc 03
+REF_IMAGES: CHAR_03 — MAHMUD.png; CHAR_01 — SABINA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Small guestroom beside closed window curtains in dim late-afternoon shadows. Pausing speechless for a beat behind his black-framed glasses, the thirty-four-year-old man tightens his jaw and points firmly toward her brown bag, yet the twenty-eight-year-old woman in teal-green sari lifts her chin calmly refusing intimidation. Close-medium two-shot, quiet heavy air, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mahmud (threatening stern Bengali): “বেশি সন্দেহ কোরো না, সই করে দাও নাহলে গ্রামে ফিরতে হবে!”
+Sabina (steadfast unafraid Bengali): “তাড়িয়ে দেবে দাও, কিন্তু যাচাই না করে সই করব না।”
+Name this output: 019
+
+--------------------------------------------------------------------------------
+CLIP_020 | Act 1 | Sc 03
+REF_IMAGES: CHAR_04 — RASHID.png; CHAR_03 — MAHMUD.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Narrow apartment corridor leading to guestroom door in dimming 5:25 PM light. Pulling the thirty-four-year-old man in sky-blue check shirt and glasses aside by the railing, the forty-two-year-old mustached man in dark olive-green shirt whispers urgently as a faint silhouette in pastel-lavender slips quietly past the distant hallway corner unseen. Medium two-shot, faint corridor echo, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rashid (urgent scheming Bengali): “সাবিনা জেদি মেয়ে, ওর হাত থেকে দলিলটা আজই নিতে হবে।”
+Mahmud (calculating low Bengali): “আর রিয়ার ছাড়পত্রে সই নিলে আট লাখ নিয়ে প্রশ্ন তুলবে না।”
+Name this output: 020
+
+--------------------------------------------------------------------------------
+CLIP_021 | Act 1 | Sc 03
+REF_IMAGES: CHAR_04 — RASHID.png; CHAR_03 — MAHMUD.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Corridor corner near balcony grill in fading twilight shadows. Glancing swiftly back down the empty hallway with knit brows over his neat mustache, the forty-two-year-old man in dark olive-green shirt exhales tensely before the thirty-four-year-old husband in sky-blue check shirt and glasses adjusts his cuffs with smug confidence. Medium two-shot, faint distant evening city hum, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rashid (cautious tense Bengali): “রিয়া যেন কখনো গ্রামের বিয়ের কথা না জানতে পারে বুঝলে!”
+Mahmud (overconfident smug Bengali): “পাঁচ বছর সামলেছি, এই দুই দিনও ঠিকই সামলে নেব।”
+Name this output: 021
+
+--------------------------------------------------------------------------------
+CLIP_022 | Act 1 | Sc 03
+REF_IMAGES: CHAR_01 — SABINA.png; CHAR_02 — RIYA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Quiet guestroom beside the side table at dusk, soft lamp unlit yet. Opening her worn brown cloth bag to touch a folded blank-backed legal paper facing away from camera, the twenty-eight-year-old woman in teal-green sari closes the zipper steadily as the twenty-seven-year-old wife in pastel-lavender knocks lightly and calls from just outside the ajar doorway. Medium two-shot, soft cup rattle, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Sabina (determined low Bengali): “বাবার শেষ জমিটা এত সহজে কারও হাতে তুলে দেব না!”
+Riya (polite probing Bengali): “আপনারা কি চা খাবেন, নাকি ভেতরে কথায় ব্যস্ত?”
+Name this output: 022
+
+--------------------------------------------------------------------------------
+CLIP_023 | Act 1 | Sc 03
+REF_IMAGES: CHAR_02 — RIYA.png; CHAR_03 — MAHMUD.png; CHAR_01 — SABINA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Guestroom doorway illuminated by warm hallway lamp switched on at 5:35 PM. Balancing a steel tray with teacups, the twenty-seven-year-old wife in pastel-lavender salwar kameez pauses at the threshold scanning the grave tense faces of the twenty-eight-year-old guest hugging her brown bag and the thirty-four-year-old husband in sky-blue check shirt and glasses who waves nervously. Medium three-shot, quiet room air, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Riya (suspicious pointed Bengali): “ঘরে ঢুকলেই চুপ হয়ে যান কেন, কী এমন গোপন কথা!”
+Mahmud (hurried evasive Bengali): “কিচ্ছু না রিয়া, ওর জমির ঝামেলাটা মিটিয়ে দিচ্ছিলাম।”
+Name this output: 023
+
+--------------------------------------------------------------------------------
+CLIP_024 | Act 1 | Sc 03
+REF_IMAGES: CHAR_01 — SABINA.png; CHAR_02 — RIYA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Guestroom threshold in warm dusk contrast as evening settles outside. Holding the tray steadily without lowering her gaze, the twenty-seven-year-old wife in pastel-lavender salwar kameez locks eyes directly with the twenty-eight-year-old woman in teal-green sari seated near the side table as silent mutual suspicion deepens between them. Close-medium two-shot, faint evening breeze outside curtains, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Sabina (meaningful quiet Bengali): “দুজনকেই আজ খুব ভীতু লাগছে কেন বলুন তো রিয়া আপা?”
+Riya (guarded reflective Bengali): “সেটাই ভাবছি—এই বাসায় আসলে কার সাথে কী লুকোচুরি চলছে!”
+Name this output: 024
+
+--------------------------------------------------------------------------------
+CLIP_025 | Act 2 | Sc 04
+REF_IMAGES: CHAR_01 — SABINA.png; CHAR_02 — RIYA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Warmly lit four-person wooden dining table beside tiled kitchen entrance at 6:30 PM. Sitting straight in her pastel-lavender salwar kameez organizing blank unlabelled receipt sheets inside her navy-black folder facing away from camera, the twenty-seven-year-old woman looks up as the twenty-eight-year-old woman in teal-green sari approaches pouring water into a glass. Medium two-shot, gentle evening kitchen ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Sabina (cautious curious Bengali): “আপনার হাতের রসিদগুলো কি ফ্ল্যাটে দেওয়া টাকার, নাকি ব্যবসার?”
+Riya (assured calm Bengali): “গত সপ্তাহেই মাহমুদকে আট লাখ দিয়েছি, এগুলো সেই ব্যাংক রসিদ।”
+Name this output: 025
+
+--------------------------------------------------------------------------------
+CLIP_026 | Act 2 | Sc 04
+REF_IMAGES: CHAR_01 — SABINA.png; CHAR_02 — RIYA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Warm dining table corner under ceiling lamp at evening. Pausing with the clear glass of water in hand, the twenty-eight-year-old woman in teal-green sari drops her voice slightly offering quiet caution while the twenty-seven-year-old wife in pastel-lavender closes her navy-black folder briskly with wounded pride. Close-medium two-shot, faint fridge hum, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Sabina (warning gentle Bengali): “এত বড় টাকা হাতে দেওয়ার আগে সব কাগজ দেখেছেন তো?”
+Riya (proud defensive Bengali): “মাহমুদ আমার স্বামী, ওকে অবিশ্বাস করার প্রশ্নই ওঠে না!”
+Name this output: 026
+
+--------------------------------------------------------------------------------
+CLIP_027 | Act 2 | Sc 04
+REF_IMAGES: CHAR_02 — RIYA.png; CHAR_01 — SABINA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Kitchen threshold lit by cool white tube light beside warm dining glow at 6:40 PM. Glancing critically at the simple teal-green cotton sari, the twenty-seven-year-old wife in pastel-lavender salwar kameez turns a brass kettle handle before the twenty-eight-year-old woman sets her water glass down calmly and replies. Medium two-shot, soft hiss of stovetop simmer, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Riya (pointed critical Bengali): “বরং আপনার কথাই মেলে না—বাড়ি চেনেন অথচ আগে আসেননি!”
+Sabina (restrained honest Bengali): “ঢাকায় আমাকে কখনোই আনেনি, শুধু ঈদে গ্রামে দুই দিন যেত।”
+Name this output: 027
+
+--------------------------------------------------------------------------------
+CLIP_028 | Act 2 | Sc 04
+REF_IMAGES: CHAR_02 — RIYA.png; CHAR_01 — SABINA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Tiled kitchen counter in evening lamp light. Switching off the kettle burner cleanly, the twenty-seven-year-old wife in pastel-lavender salwar kameez goes completely still with wide startled eyes as the twenty-eight-year-old woman in teal-green sari leans slightly across the dining threshold speaking firmly. Close-medium two-shot, sudden quiet click of stove knob, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Riya (stunned dawning Bengali): “ঈদে তো মাহমুদ আমাকে বলত চট্টগ্রামে অফিসের জরুরি ট্যুরে গেছে!”
+Sabina (firm emphatic Bengali): “কী বললেন, প্রতি ঈদে আমার গ্রামেই তো ওর ছুটি কাটত!”
+Name this output: 028
+
+--------------------------------------------------------------------------------
+CLIP_029 | Act 2 | Sc 04
+REF_IMAGES: CHAR_03 — MAHMUD.png; CHAR_02 — RIYA.png; CHAR_01 — SABINA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dining archway overlooking the bright kitchen at 6:45 PM. Appearing abruptly at the doorway in sky-blue check formal shirt and glasses clapping cheerfully to break the quiet, the thirty-four-year-old husband tries steering the talk while the twenty-seven-year-old wife in pastel-lavender steps closer gripping her navy-black folder and watches the twenty-eight-year-old guest nearby. Medium three-shot, abrupt indoor shift, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mahmud (overly loud fake Bengali): “আরে গ্রামের মেলা আর চট্টগ্রামের রাস্তার গল্প হচ্ছে নাকি!”
+Riya (ice-cold questioning Bengali): “তুমি না বলেছিলে গত কোরবানির ঈদে কক্সবাজারে মিটিং ছিল?”
+Name this output: 029
+
+--------------------------------------------------------------------------------
+CLIP_030 | Act 2 | Sc 04
+REF_IMAGES: CHAR_03 — MAHMUD.png; CHAR_01 — SABINA.png; CHAR_02 — RIYA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dining table area in bright evening bulb light. Scratching the back of his neck nervously in sky-blue check shirt and glasses while tossing a sharp warning glance toward the twenty-eight-year-old woman in teal-green sari, the thirty-four-year-old man invents an excuse, only for her to contradict him clearly beside the watching twenty-seven-year-old wife in pastel-lavender. Medium three-shot, tense domestic quiet, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mahmud (nervous glib Bengali): “হ্যাঁ, ফেরার পথে রশিদ ভাইয়ের গ্রামে এক ঘণ্টা থেমেছিলাম!”
+Sabina (clear unwavering Bengali): “এক ঘণ্টা না, আপনি পাঁচ দিন আমাদের ঘরেই ছিলেন!”
+Name this output: 030
+
+--------------------------------------------------------------------------------
+CLIP_031 | Act 2 | Sc 04
+REF_IMAGES: CHAR_02 — RIYA.png; CHAR_03 — MAHMUD.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Corridor edge leading away from the wooden dining table at evening. Clamping her jaw tight and tucking the navy-black folder under her arm, the twenty-seven-year-old wife in pastel-lavender salwar kameez turns briskly toward the master bedroom while the thirty-four-year-old husband in sky-blue check shirt and glasses follows two hurried steps gesturing pleadingly. Medium two-shot, hurried sandals on tiles, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Riya (cold resolved Bengali): “তোমাদের গল্প আজ মিলছে না মাহমুদ, আমি ঘরে যাচ্ছি।”
+Mahmud (agitated pleading Bengali): “রিয়া, শোনো তো—পাগলের মতো অকারণে ভুল বুঝো না!”
+Name this output: 031
+
+--------------------------------------------------------------------------------
+CLIP_032 | Act 2 | Sc 04
+REF_IMAGES: CHAR_03 — MAHMUD.png; CHAR_01 — SABINA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dim dining room edge after the wife departs around 7:00 PM. Turning sharply back toward the twenty-eight-year-old woman in teal-green sari, the thirty-four-year-old man in sky-blue check shirt and glasses wags a tense finger under low ceiling light while she lifts her chin calmly beside the chair. Close-medium two-shot, quiet room air, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mahmud (angry hushed Bengali): “রিয়ার আট লাখের ছাড়পত্রটা ভেস্তে গেলে তোমাকেই দোষ দেব!”
+Sabina (calm dignified Bengali): “সত্যি বললে কারও ক্ষতি হয় না, মিথ্যার পায়ের জোর নেই!”
+Name this output: 032
+
+--------------------------------------------------------------------------------
+CLIP_033 | Act 2 | Sc 05
+REF_IMAGES: CHAR_03 — MAHMUD.png; CHAR_02 — RIYA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Master bedroom with wooden wardrobe, neatly made bed, and dressing mirror at 8:15 PM under warm lamp light. Locking her navy-black receipt folder quietly inside the wooden wardrobe, the twenty-seven-year-old woman in pastel-lavender salwar kameez faces the thirty-four-year-old husband in sky-blue check shirt and glasses who spins apartment keys casually beside the dresser. Medium two-shot, soft wardrobe latch sound, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mahmud (persuasive smooth Bengali): “রিয়া, সকাল হলেই ছাড়পত্রে সই আর মূল রসিদ দিয়ে দিয়ো।”
+Riya (sharp questioning Bengali): “আগে আট লাখ টাকা দিলাম, তবু ফ্ল্যাটের মূল কাগজ কোথায়?”
+Name this output: 033
+
+--------------------------------------------------------------------------------
+CLIP_034 | Act 2 | Sc 05
+REF_IMAGES: CHAR_03 — MAHMUD.png; CHAR_02 — RIYA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Warmly lit master bedroom beside cushioned armchair and dressing table at night. Stepping forward in sky-blue check shirt and glasses to place a reassuring hand toward her shoulder, the thirty-four-year-old husband watches the twenty-seven-year-old wife in pastel-lavender sidestep cleanly onto the armchair edge confronting him directly. Medium two-shot, quiet night fan hum, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mahmud (coaxing impatient Bengali): “আরে নিজের ভাইয়ের মতো মানুষ, এত সন্দেহ করলে ব্যবসা চলে!”
+Riya (piercing firm Bengali): “নিজের বোনকে পাঁচ বছর চিনিয়ে দাওনি কেন সেটাই বলো!”
+Name this output: 034
+
+--------------------------------------------------------------------------------
+CLIP_035 | Act 2 | Sc 05
+REF_IMAGES: CHAR_03 — MAHMUD.png; CHAR_02 — RIYA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Master bedroom glass door leading out to dim night balcony at 8:25 PM. Masking an annoyed frown behind his black-framed glasses while picking up a glass of water and slipping a second dark phone from his pocket, the thirty-four-year-old man steps outside onto the balcony as the twenty-seven-year-old wife in pastel-lavender watches through the glass with narrowed resolute eyes. Medium two-shot, soft glass door slide, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mahmud (annoyed muttering Bengali): “মেয়েটা অনেক বেশি প্রশ্ন করছে, আগে ঘুমোতে দাও।”
+Riya (resolved quiet Bengali): “কাল সকালে ওর ব্যাগ আর ফোনটা দেখতেই হবে।”
+Name this output: 035
+
+--------------------------------------------------------------------------------
+CLIP_036 | Act 2 | Sc 05
+REF_IMAGES: CHAR_01 — SABINA.png; CHAR_02 — RIYA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Slightly ajar guestroom doorway looking cleanly down the dim hallway into the lit master bedroom dresser area, a distant wedding photo frame angled out of focus with zero readable faces. Standing silently in her teal-green cotton sari gripping the door edge, the twenty-eight-year-old woman stares toward the distant ornate panjabi visible beside the lamp while inside the twenty-seven-year-old wife in pastel-lavender speaks sorrowfully to herself beside the wardrobe. Medium two-shot via open corridor line, soft night stillness, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Sabina (heartbroken hushed Bengali): “ওই ফ্রেমের পাঞ্জাবি তো আমি নিজে হাতে মাহমুদকে কিনে দিয়েছিলাম!”
+Riya (bitter heavy Bengali): “সব গয়না আর জমানো টাকা তো এই মানুষটার হাতেই!”
+Name this output: 036
+
+--------------------------------------------------------------------------------
+CLIP_037 | Act 2 | Sc 05
+REF_IMAGES: CHAR_01 — SABINA.png; CHAR_03 — MAHMUD.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dim corridor outside guestroom opening toward night balcony edge at 8:30 PM. Pulling an old blank unlabelled red-ribbon file folder carefully from her worn brown cloth bag held against her teal-green sari, the twenty-eight-year-old woman freezes listening as the thirty-four-year-old man in sky-blue check shirt and glasses speaks into a black phone angled away on the dark balcony outside. Medium shot switching subtly toward balcony depth, quiet night street hum, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Sabina (shocked hushed Bengali): “পাঁচ বছর আগে আমাদের বিয়ে, তবে এদের বিয়ে কবে হলো!”
+Mahmud (scheming phone Bengali): “রশিদ ভাই, সকালে সাবিনার দলিলে সই নিয়ে নেব।”
+Name this output: 037
+
+--------------------------------------------------------------------------------
+CLIP_038 | Act 2 | Sc 05
+REF_IMAGES: CHAR_01 — SABINA.png; CHAR_03 — MAHMUD.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Shadowed corridor wall beside balcony doorway at night. Stepping swiftly behind the wall corner with trembling determination, the twenty-eight-year-old woman in teal-green sari presses her folded blank-backed land deed firmly under her arm while outside on the balcony the thirty-four-year-old man in sky-blue check shirt and glasses speaks heartlessly on his dark phone facing away from camera. Medium two-shot across corridor depth, soft cricket hum outside, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Sabina (appalled quiet Bengali): “মানে আমাকে ভুলিয়ে বাবার জমিও বন্ধক রাখতে চায়!”
+Mahmud (callous low Bengali): “সই হয়ে গেলে ওর বাড়ি যাওয়ার ভাড়া দিয়ে দেব।”
+Name this output: 038
+
+--------------------------------------------------------------------------------
+CLIP_039 | Act 2 | Sc 05
+REF_IMAGES: CHAR_02 — RIYA.png; CHAR_03 — MAHMUD.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Narrow apartment corridor bathed in low blue-amber night shadow beside a light switch at 8:35 PM. Walking toward the dining room with an empty water jug, the twenty-seven-year-old wife in pastel-lavender salwar kameez hears footsteps near the balcony and swiftly clicks off the switch hiding beside the doorway as the thirty-four-year-old husband in sky-blue check shirt and glasses murmurs smugly on his dark phone. Medium two-shot, sharp plastic switch click, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Riya (stunned quiet Bengali): “সাবিনা আপাকে ভাড়া দিয়ে তাড়ানোর কথা বলছে কেন!”
+Mahmud (smug confidential Bengali): “একসাথে দুই বউ সামলানো সহজ না, রশিদ ভাই!”
+Name this output: 039
+
+--------------------------------------------------------------------------------
+CLIP_040 | Act 2 | Sc 05
+REF_IMAGES: CHAR_02 — RIYA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dim corridor lit softly by distant warm amber glow behind the twenty-seven-year-old wife at night. Stepping slowly out from the shadowed wall corner in her pastel-lavender salwar kameez, matching dupatta, and thin gold wristwatch, she sets the water jug down quietly and turns directly toward the camera with blazing calm determination, speaking smoothly across the stillness. Close-medium portrait framing, quiet night air, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Riya (intense resolved Bengali): “একসাথে দুই স্ত্রী? সাবিনা আপার সত্যটা আজই জানতে হবে!”
+Riya (engaging earnest Bengali): “দুই স্ত্রীর আসল সত্য জানতে চ্যানেলটি সাবস্ক্রাইব করুন!”
+Name this output: 040
+
+--------------------------------------------------------------------------------
+CLIP_041 | Act 2 | Sc 05
+REF_IMAGES: CHAR_01 — SABINA.png; CHAR_02 — RIYA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Semi-lit corridor between guestroom door and living room at 8:40 PM. Pushing the guestroom door gently open in her teal-green cotton sari clutching her worn brown cloth bag tightly without a single tear, the twenty-eight-year-old woman meets the steady gaze of the twenty-seven-year-old woman in pastel-lavender salwar kameez who beckons earnestly toward the room. Medium two-shot, faint night stillness, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Sabina (intense steady Bengali): “আপনিও জেগে আছেন? ওই ঘরের কথা কি আপনিও শুনেছেন!”
+Riya (firm urgent Bengali): “সব শুনেছি—চলুন, আপনার কাবিন আর আমার কাগজ মিলিয়ে দেখি!”
+Name this output: 041
+
+--------------------------------------------------------------------------------
+CLIP_042 | Act 2 | Sc 05
+REF_IMAGES: CHAR_03 — MAHMUD.png; CHAR_02 — RIYA.png; CHAR_01 — SABINA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Lit living room doorway meeting corridor at 8:45 PM. Hearing the door latch turn, the thirty-four-year-old husband in sky-blue check shirt and glasses pockets his black phone hastily and strides back inside eyeing both women suspiciously, while the twenty-seven-year-old wife in pastel-lavender casually lifts an extra white pillow beside the twenty-eight-year-old guest in teal-green sari. Medium three-shot, quiet footsteps, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mahmud (suspicious abrupt Bengali): “রাত সাড়ে আটটায় দুইজনে দরজায় দাঁড়িয়ে কী কথা বলছ!”
+Riya (composed smooth Bengali): “কিচ্ছু না, সাবিনা আপাকে একটা অতিরিক্ত বালিশ দিচ্ছিলাম।”
+Name this output: 042
+
+--------------------------------------------------------------------------------
+CLIP_043 | Act 2 | Sc 06
+REF_IMAGES: CHAR_02 — RIYA.png; CHAR_01 — SABINA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Quiet living room beside the glass center table under soft warm night ceiling lights at 10:00 PM. Sitting side-by-side on the grey-beige sofa after ensuring the front hallway is empty, the twenty-seven-year-old woman in pastel-lavender salwar kameez leans expectantly as the twenty-eight-year-old woman in teal-green sari pulls a folded blank-backed paper envelope from her worn brown bag facing away from camera. Medium two-shot, quiet rustle of paper, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Riya (firm urgent Bengali): “আপনার ব্যাগটা খুলুন তো, আজ আর কোনো রাখঢাক চাই না।”
+Sabina (solemn steady Bengali): “দেখুন, এই যে আমাদের পাঁচ বছর আগের বিয়ের কাবিননামা!”
+Name this output: 043
+
+--------------------------------------------------------------------------------
+CLIP_044 | Act 2 | Sc 06
+REF_IMAGES: CHAR_02 — RIYA.png; CHAR_01 — SABINA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sofa beside glass center table in warm 10:05 PM living room lighting. Taking the folded blank-backed document gently with visibly trembling fingers, the twenty-seven-year-old wife in pastel-lavender salwar kameez lowers the paper slightly as her eyes widen in breathless shock beside the twenty-eight-year-old woman in teal-green sari who nods heavily with quiet grief. Close-medium two-shot, quiet night fan hum, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Riya (breathless shattered Bengali): “পাঁচ বছর আগের তারিখ? আমার তো বিয়ে হয়েছে মাত্র তিন বছর!”
+Sabina (sorrowful clear Bengali): “তিন বছর! তার মানে আমার সংসার থাকতেই তোমাকে বিয়ে করেছে!”
+Name this output: 044
+
+--------------------------------------------------------------------------------
+CLIP_045 | Act 2 | Sc 06
+REF_IMAGES: CHAR_02 — RIYA.png; CHAR_01 — SABINA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Living room sofa corner under night ceiling light at 10:15 PM. Returning swiftly clutching her navy-black receipt folder, the twenty-seven-year-old woman in pastel-lavender drops down beside the twenty-eight-year-old woman in teal-green sari and pulls out blank-backed unlabelled documents angled away from camera as both women compare silently in quiet outrage. Medium two-shot, brisk paper rustle, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Riya (devastated bitter Bengali): “দেখুন, আমার কাবিনে লেখা আমিই নাকি ওর প্রথম স্ত্রী!”
+Sabina (disgusted sharp Bengali): “আর আমাকে বলেছে, ঢাকায় ও একাই মেসে থাকে, কোনো বাসা নেই!”
+Name this output: 045
+
+--------------------------------------------------------------------------------
+CLIP_046 | Act 2 | Sc 06
+REF_IMAGES: CHAR_02 — RIYA.png; CHAR_01 — SABINA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Softly lit grey-beige sofa beside draped curtains at night. Sitting shoulder-to-shoulder without rivalry, the twenty-seven-year-old woman in pastel-lavender salwar kameez places a calm reassuring hand over the twenty-eight-year-old woman’s brown cloth bag as shared righteous anger unites them both. Close-medium two-shot, quiet room stillness, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Riya (earnest allied Bengali): “সাবিনা আপা, আপনার জমির কাগজ কি ও সত্যি সই করাতে চায়?”
+Sabina (firm clear Bengali): “হ্যাঁ, বাবার তিন বিঘা জমি বন্ধক রেখে নাকি ব্যবসা বাড়াবে!”
+Name this output: 046
+
+--------------------------------------------------------------------------------
+CLIP_047 | Act 2 | Sc 06
+REF_IMAGES: CHAR_02 — RIYA.png; CHAR_01 — SABINA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Living room sofa in warm 10:25 PM light. Opening her navy-black folder to spread blank unlabelled bank receipt slips face-down onto her lap away from camera, the twenty-seven-year-old woman in pastel-lavender speaks with choked heavy emotion while the twenty-eight-year-old woman in teal-green sari grips her wrist firmly in warning. Close-medium two-shot, hushed indoor quiet, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Riya (heavy pained Bengali): “গত সপ্তাহেই জমানো আট লাখ দিয়েছি, কাল মূল রসিদও নিয়ে নেবে!”
+Sabina (fierce protective Bengali): “খবরদার, কোনো রসিদ বা ছাড়পত্রে সই ওদের হাতে দেবেন না!”
+Name this output: 047
+
+--------------------------------------------------------------------------------
+CLIP_048 | Act 2 | Sc 06
+REF_IMAGES: CHAR_01 — SABINA.png; CHAR_02 — RIYA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Living room center table under overhead warm lamp at night. Sliding the glass-top pen smoothly away from her blank-backed land deed facing away from camera, the twenty-eight-year-old woman in teal-green sari lifts steady dry eyes toward the twenty-seven-year-old woman in pastel-lavender salwar kameez who nods sharply in full agreement. Medium two-shot, quiet click of pen on glass, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Sabina (steel-firm Bengali): “আমিও বাবার জমির দলিলে একটা আঁচড়ও সই করব না!”
+Riya (cool strategic Bengali): “শুধু না বললে হবে না, ওদের মুখোশ একেবারে খুলে দিতে হবে।”
+Name this output: 048
+
+--------------------------------------------------------------------------------
+CLIP_049 | Act 2 | Sc 06
+REF_IMAGES: CHAR_02 — RIYA.png; CHAR_01 — SABINA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Living room beside main entry corridor at 10:35 PM. Hearing a faint elevator bell chime outside, the twenty-seven-year-old woman in pastel-lavender swiftly slips her navy-black folder beneath a sofa cushion while the twenty-eight-year-old woman in teal-green sari zips her brown cloth bag shut and moves quickly to the opposite chair feigning distance. Medium two-shot, faint elevator ding and hurried movement, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Riya (urgent whispered Bengali): “মাহমুদ আর রশিদ ভাই আসছে, এখন ঝগড়ার ভান করে থাকুন!”
+Sabina (composed steady Bengali): “ঠিক আছে, কেউ যেন আমাদের বন্ধুত্ব একটুও টের না পায়।”
+Name this output: 049
+
+--------------------------------------------------------------------------------
+CLIP_050 | Act 2 | Sc 06
+REF_IMAGES: CHAR_03 — MAHMUD.png; CHAR_02 — RIYA.png; CHAR_01 — SABINA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Lit living room as the front door latches at 10:40 PM. Stepping inside in sky-blue check formal shirt and glasses, the thirty-four-year-old husband surveys the twenty-seven-year-old wife sitting sulkily facing away in pastel-lavender and the twenty-eight-year-old guest in teal-green sari staring stiffly toward the wall, feeling thoroughly relieved. Medium three-shot, quiet room air, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mahmud (relaxed patronizing Bengali): “এখনো মুখ গোমড়া করে বসে আছ? রাত তো অনেক হলো।”
+Riya (cold aloof Bengali): “আপনার বোন বাড়ি ফিরলে তবেই ঘরে শান্তি ফিরবে!”
+Name this output: 050
+
+--------------------------------------------------------------------------------
+CLIP_051 | Act 2 | Sc 06
+REF_IMAGES: CHAR_04 — RASHID.png; CHAR_01 — SABINA.png; CHAR_02 — RIYA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Living room doorway at 10:45 PM. Smiling smugly beneath his neat mustache in dark olive-green collared shirt, the forty-two-year-old man rubs his hands lightly imagining easy victory, while the twenty-eight-year-old woman in teal-green sari clasps her brown bag replying with subtle double meaning near the silent twenty-seven-year-old wife in pastel-lavender. Medium three-shot, soft ceiling fan whirr, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rashid (smug satisfied Bengali): “যাক বাবা, সকালে কাজটা মিটলেই সাবিনা গ্রামে চলে যাবে।”
+Sabina (poised cryptic Bengali): “কাজ না মিটলে তো আর ফিরে যাওয়ার উপায় নেই ভাইসাব!”
+Name this output: 051
+
+--------------------------------------------------------------------------------
+CLIP_052 | Act 2 | Sc 06
+REF_IMAGES: CHAR_02 — RIYA.png; CHAR_01 — SABINA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dimly lit apartment corridor as ceiling lights switch off around 10:55 PM. Meeting briefly in the warm glow of the kitchen nightlight, the twenty-seven-year-old woman in pastel-lavender salwar kameez clasps the twenty-eight-year-old woman’s hand over her teal-green sari in silent unbreakable alliance. Close-medium two-shot, deep quiet night stillness, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Riya (quiet firm Bengali): “সকালেই ওরা আমাদের সর্বস্ব নিতে আসবে, আপনি প্রস্তুত তো আপা?”
+Sabina (steady fearless Bengali): “তৈরি আছি বোন, কাল সকালের সূর্য ওদের আসল চেহারা দেখাবে!”
+Name this output: 052
+
+--------------------------------------------------------------------------------
+CLIP_053 | Act 3 | Sc 07
+REF_IMAGES: CHAR_02 — RIYA.png; CHAR_01 — SABINA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Softly lit guestroom with single blue-sheeted bed and small side table lamp glowing at 11:15 PM. Tiptoeing quietly inside in her pastel-lavender salwar kameez carrying a small blank closed notebook and pen, the twenty-seven-year-old woman sits beside the twenty-eight-year-old woman in teal-green sari who waits calmly awake near her brown bag. Medium two-shot, muted night silence, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Riya (cautious whispered Bengali): “সাবিনা আপা, শুধু কাবিন দেখালে ওরা কাগজ নকল বলে উড়িয়ে দেবে!”
+Sabina (thoughtful earnest Bengali): “তাহলে এমন কী প্রমাণ আছে যা ওরা অস্বীকার করতে পারবে না?”
+Name this output: 053
+
+--------------------------------------------------------------------------------
+CLIP_054 | Act 3 | Sc 07
+REF_IMAGES: CHAR_02 — RIYA.png; CHAR_01 — SABINA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Guestroom table under warm bedside lamp at 11:20 PM. Checking her blank-backed navy folder slips alongside her black smartphone angled strictly away from camera, the twenty-seven-year-old woman in pastel-lavender salwar kameez aligns her notes while the twenty-eight-year-old woman in teal-green sari opens her old red-ribbon envelope steadily. Medium two-shot, soft pen stroke sound, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Riya (methodical low Bengali): “আমার আট লাখ টাকার ব্যাংক রসিদ আর ওদের পাঠানো মেসেজ আছে।”
+Sabina (confident calm Bengali): “আর আমার কাছে আছে আমাদের গ্রামের চেয়ারম্যানের সই করা বিয়ের প্রমাণ!”
+Name this output: 054
+
+--------------------------------------------------------------------------------
+CLIP_055 | Act 3 | Sc 07
+REF_IMAGES: CHAR_02 — RIYA.png; CHAR_01 — SABINA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dim corridor corner leading onto the shadowed top stairwell railing at 11:25 PM, faint amber bulb rising from the lower landing. Hearing muffled chuckles below, the twenty-seven-year-old woman in pastel-lavender salwar kameez taps her black smartphone angled away from camera to start voice recording immediately and motions silently to the twenty-eight-year-old woman in teal-green sari to crouch behind the railing. Medium two-shot, faint distant stairwell murmur, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Riya (hushed urgent Bengali): “ভয়েস রেকর্ডার অন করেছি, নিচের বারান্দায় ওরা কী বলছে শুনুন!”
+Sabina (quiet alert Bengali): “চলুন, নিঃশব্দে সিঁড়ির আড়াল থেকে ওদের প্রতিটি কথা রেকর্ড করি।”
+Name this output: 055
+
+--------------------------------------------------------------------------------
+CLIP_056 | Act 3 | Sc 07
+REF_IMAGES: CHAR_04 — RASHID.png; CHAR_03 — MAHMUD.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dim lower stairwell landing under a warm yellow corridor bulb at 11:30 PM as the dark edge of a phone held quietly above remains slightly visible near top stair rails. Leaning smugly against the wall in his dark olive-green collared shirt under his mustache, the forty-two-year-old man whispers gleefully while the thirty-four-year-old man in sky-blue check shirt and glasses smirks rubbing his chin cleanly. Medium two-shot from slightly elevated angle, crisp night corridor echo, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rashid (greedy triumphant Bengali): “সাবিনার জমির বন্ধক সই নিলে বিশ লাখ, আর রিয়ার আট লাখ হাতেই!”
+Mahmud (cunning self-satisfied Bengali): “রিয়ার ছাড়পত্রে সই নিলেই পুরো টাকায় নতুন ব্যবসা গড়ে তুলব।”
+Name this output: 056
+
+--------------------------------------------------------------------------------
+CLIP_057 | Act 3 | Sc 07
+REF_IMAGES: CHAR_01 — SABINA.png; CHAR_02 — RIYA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Shadowed upper stairwell railing in soft blue-amber night glow at 11:35 PM. Holding her black smartphone steady over the railing edge with screen angled strictly downward, the twenty-seven-year-old woman in pastel-lavender freezes with blazing cold rage while the twenty-eight-year-old woman in teal-green sari covers her mouth with one trembling hand in bitter disbelief. Close-medium two-shot, faint distant stairwell murmur, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Sabina (heartbroken shaken Bengali): “শুধু জমি না, আমাকে আজীবনের মতো গ্রামে ফেলে রাখতে চায়!”
+Riya (fierce disgusted Bengali): “নিজের স্ত্রীদের সম্পদ নিয়ে কেমন নিষ্ঠুর ব্যবসা চালাচ্ছে দেখুন!”
+Name this output: 057
+
+--------------------------------------------------------------------------------
+CLIP_058 | Act 3 | Sc 07
+REF_IMAGES: CHAR_04 — RASHID.png; CHAR_03 — MAHMUD.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Lower landing under yellow bulb light at 11:40 PM. Glancing carelessly at his dark phone back angled away from camera and clapping the thirty-four-year-old man firmly on the back, the forty-two-year-old mustached man in olive-green shirt laughs softly while the husband in sky-blue check shirt and glasses grins broadly, oblivious to being recorded above. Medium two-shot, low echo of corridor chuckle, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rashid (arrogant cheerful Bengali): “সব টাকা পকেটে নিয়েই দুজনে খুলনার নতুন প্রজেক্টে চলে যাব।”
+Mahmud (cold relieved Bengali): “তখন গ্রাম আর ঢাকা—দুই দিকের ঝামেলাই একদম শেষ!”
+Name this output: 058
+
+--------------------------------------------------------------------------------
+CLIP_059 | Act 3 | Sc 07
+REF_IMAGES: CHAR_02 — RIYA.png; CHAR_01 — SABINA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Upper stairwell landing beside the open guestroom doorway at 11:45 PM. As faint ascending steps sound below, the twenty-seven-year-old woman in pastel-lavender swiftly taps save on her dark phone back angled away and slips it smoothly into her pocket, turning to the twenty-eight-year-old woman in teal-green sari whose grief turns completely to iron resolve. Close-medium two-shot, muffled downstairs steps, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Riya (triumphant hushed Bengali): “সব কথা রেকর্ডিংয়ে সেভ হলো আপা, একটা শব্দও বাদ যায়নি!”
+Sabina (bitter disgusted Bengali): “এই মানুষটাকে আমি পাঁচ বছর নিজের দেবতা ভেবেছি, ধিক!”
+Name this output: 059
+
+--------------------------------------------------------------------------------
+CLIP_060 | Act 3 | Sc 07
+REF_IMAGES: CHAR_04 — RASHID.png; CHAR_03 — MAHMUD.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Apartment upstairs landing corridor at 11:50 PM as the guestroom door closes silently down the hall. Walking calmly up the top step in dark olive-green shirt, the forty-two-year-old mustached man yawns slightly beside the thirty-four-year-old husband in sky-blue check shirt and glasses who nods confidently checking his wristwatch for morning. Medium two-shot, quiet night corridor steps, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rashid (complacent sleepy Bengali): “চলো ঘুমোই, কাল সকাল সাড়ে নয়টায় দুজনের সই নিয়ে নেব।”
+Mahmud (eager certain Bengali): “সকাল সাড়ে নয়টা—কলম আর ছাড়পত্র যেন টেবিলেই রেডি থাকে।”
+Name this output: 060
