@@ -203,7 +203,7 @@ REF_IMAGES: CHAR_01 — RAFI.png; CHAR_02 — MIM.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
-Realistic live-action cinematic drama, 16:9. Sun-dappled wooden park bench at eleven-thirty-five AM. Pressing one palm hard against his forehead in sky-blue formal shirt as seven years of agonizing puzzle pieces slam cleanly into place, the thirty-year-old man exhales shakily while the twenty-seven-year-old woman in olive-peach salwar kameez nods sadly. Close-medium two-shot, gentle wind through branches, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Realistic live-action cinematic drama, 16:9. Sun-dappled wooden park bench at eleven-thirty-five AM. Pressing one palm hard against his forehead in sky-blue formal shirt as seven years of agonizing puzzle pieces lock cleanly into place, the thirty-year-old man exhales shakily while the twenty-seven-year-old woman in olive-peach salwar kameez nods sadly. Close-medium two-shot, gentle wind through branches, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
 Rafi (stunned realizing Bengali): “সেজন্যই চিঠিতে ভাইয়ের অফিসের ডায়েরির কাগজ ছিল, হাতের লেখা কাঁপা ছিল!”
 Mim (wounded quiet Bengali): “আমি লিখতে চাইনি, উনি পিছন দরজা খুলে গাড়ি রেডি করে রেখেছিলেন।”
@@ -554,7 +554,7 @@ VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds,
 Realistic live-action cinematic drama, 16:9. Cream sofa corner in the quiet neighboring parlor at five-oh-five PM. Setting his briefcase down firmly and sitting opposite her with cool guarded attention in grey-check shirt, the thirty-four-year-old husband listens closely as the twenty-seven-year-old wife in olive-peach salwar kameez clasps trembling hands beginning steadily. Close-medium two-shot, heavy indoor quiet, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
 Arif (serious direct Bengali): “ঠিক আছে, কাল রাতেও বলেছিলে বলবে, আজ আর কোনো কিছু লুকাবে না।”
-Mim (truthful earnest Bengali): “হ্যাঁ, আর কোনো অতীত লুকিয়ে রাখতে চাই না আরিফ।”
+Mim (truthful earnest Bengali): “হ্যাঁ, আমি আর কোনো অতীত লুকিয়ে রাখতে চাই না আরিফ।”
 Name this output: 226
 
 --------------------------------------------------------------------------------

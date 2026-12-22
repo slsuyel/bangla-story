@@ -371,7 +371,7 @@ REF_IMAGES: CHAR_03 — KAMAL.png; CHAR_01 — RAFI.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
-Realistic live-action cinematic drama, 16:9. Living room table corner at nine AM. Clenching his hands tightly staring hungrily at the blank-backed red-ribbon land deed lying cleanly on the table in dark olive-black collared shirt, the thirty-eight-year-old man pressures hard as the thirty-year-old man in cream-white shirt drops a shrewd quiet condition. Medium two-shot, crisp room tension, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Realistic live-action cinematic drama, 16:9. Living room table corner at nine AM. Clenching his hands tightly staring hungrily at the blank-backed red-ribbon land deed resting cleanly on the table in dark olive-black collared shirt, the thirty-eight-year-old man pressures hard as the thirty-year-old man in cream-white shirt drops a shrewd quiet condition. Medium two-shot, crisp room tension, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
 Kamal (greedy insistent Bengali): “আমার ভয় নেই, শুধু এই কাগজটা আগে সই করে দে।”
 Rafi (shrewd composed Bengali): “দশটার পর নির্দোষ প্রমাণ হলে দলিলে সই করে দেব।”
@@ -410,7 +410,7 @@ VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds,
 Realistic live-action cinematic drama, 16:9. Front entryway corridor of Rafi’s home at nine-fifteen AM. Grabbing his keys swiftly off the entryway shelf in dark olive-black collared shirt with frantic plotting eyes, the thirty-eight-year-old mustached man slips hurriedly out the front door planning one last ambush by the neighboring gate. Medium shot, brisk door latch click, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
 Kamal (agitated hasty Bengali): “আরিফ ছুটি নিয়েছে নাকি? গেটের বাইরে গিয়ে একবার দেখে আসি।”
-Kamal (menacing desperate Bengali): “শেষবার মিমকে ভয় দেখাব যেন ভুলেও এখানে পা না আসে।”
+Kamal (menacing desperate Bengali): “শেষবার মিমকে ভয় দেখাব যেন ভুলেও এখানে না আসে।”
 Name this output: 274
 
 --------------------------------------------------------------------------------

@@ -179,7 +179,7 @@ REF_IMAGES: CHAR_01 — RAFI.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
-Realistic live-action cinematic drama, 16:9. Dim second-floor corridor outside a closed wooden bedroom/study door at six-fifty-five PM. Pausing sharply mid-stride in his slate-blue formal shirt upon catching muffled raised voices vibrating faintly from behind the closed wooden door, the thirty-year-old man leans cautiously closer listening intently. Close-medium shot, muted muffled speech behind door, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Realistic live-action cinematic drama, 16:9. Dim second-floor corridor outside a closed wooden private study door at six-fifty-five PM. Pausing sharply mid-stride in his slate-blue formal shirt upon catching muffled raised voices vibrating faintly from behind the closed wooden door, the thirty-year-old man leans cautiously closer listening intently. Close-medium shot, muted muffled speech behind door, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
 Rafi (alert suspicious Bengali): “ভাই সন্ধ্যা থেকেই ঘরের দরজা বন্ধ করে এত জোরে কার সাথে কথা বলছে!”
 Rafi (intense quiet Bengali): “একটু শুনে দেখি তো, আবার কোন নতুন ফন্দি আঁটছে!”

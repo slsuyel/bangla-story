@@ -659,7 +659,7 @@ REF_IMAGES: CHAR_01 — RAFI.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
-Realistic live-action cinematic drama, 16:9. Study window framing deep indigo evening sky at five-fifty PM as first streetlamps blink alive below. Resting one hand quietly on the wooden sill in grey-beige shirt gazing peacefully into the twilight horizon, the twenty-three-year-old man poses a haunting reflective thought. Close-medium silhouette-lit portrait, tranquil evening air, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Realistic live-action cinematic drama, 16:9. Study window framing deep indigo evening sky at five-fifty PM as first streetlamps blink alive below. Resting one hand quietly on the wooden sill in grey-beige shirt gazing peacefully into the twilight horizon, the twenty-three-year-old man poses a haunting reflective thought. Close-medium twilight-lit portrait, tranquil evening air, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
 Rafi (reflective deep Bengali): “একজন মানুষের নীরব অপেক্ষা কি সত্যিই কখনো মূল্য পায়?”
 Rafi (haunting quiet Bengali): “নাকি এই অজানা সত্য চিরকাল ঘরের অন্ধকারেই চাপা থাকবে!”
