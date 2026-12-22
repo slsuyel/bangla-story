@@ -1,0 +1,5 @@
+# Video assets & archives (too large for git)
+videos/
+**/videos/
+*.mp4
+*.zip
