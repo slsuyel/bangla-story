@@ -1,0 +1,726 @@
+﻿================================================================================
+STAGE 5: VIDEO GENERATION PROMPTS — BRISTY STORYTELLING BATCH 6 (CLIPS 301–360)
+================================================================================
+Story: বিয়ের রাতে বউ পালাল, ৭ বছর পর ফিরে এল অন্যের বউ হয়ে — তারপর যা হলো
+Model: Google Flow (Omni 1.2 Flash) | 360p | 10s | 16:9
+Strict Locks: 5 Refs Total (Max 3 REF_IMAGES/Clip) | Zero Text | 27+ Cast | Exact Bangla Lines
+
+--------------------------------------------------------------------------------
+CLIP_301 | Act 5 | Sc 31
+REF_IMAGES: CHAR_01 — RAFI.png; CHAR_04 — ARIF.png; CHAR_03 — KAMAL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit living room glass center table at ten-fifteen AM. Aligning the blank-backed yellow wedding-night note cleanly beside the handwritten office slip facing away from camera in crisp cream-white formal shirt while the thirty-four-year-old man in white-and-slate shirt presses evenly forward, both lock unwavering eyes onto the silent thirty-eight-year-old mustached brother in dark olive-black shirt. Close-medium three-shot, tense household silence, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafi (piercing certain Bengali): “দুটি কাগজের ধরন আর ডায়েরির মার্জিন একদম হুবহু মিলে যাচ্ছে ভাই!”
+Arif (firm direct Bengali): “এখনো বলবেন বিয়ের রাতে আপনি ঘরে গিয়ে মিমকে ভয় দেখাননি?”
+Name this output: 301
+
+--------------------------------------------------------------------------------
+CLIP_302 | Act 5 | Sc 31
+REF_IMAGES: CHAR_02 — MIM.png; CHAR_01 — RAFI.png; CHAR_03 — KAMAL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bright morning parlor beside the glass table as cold sweat beads across the elder brother’s brow at ten-sixteen AM. Speaking boldly side-by-side—the twenty-seven-year-old woman in clean sky-blue cotton sari pointing steadily to the proof and the thirty-year-old man in cream-white shirt standing resolute—both confront the crumbling thirty-eight-year-old man in olive-black shirt. Medium three-shot, charged room quiet, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mim (firm fearless Bengali): “বলেছিলেন রাফি আরেকজনকে ভালোবাসে, আমি থাকলে জীবন নষ্ট হবে!”
+Rafi (grieved bitter Bengali): “আমার নামে মিথ্যে বলে ভাই আমার সাত বছর নষ্ট করলে!”
+Name this output: 302
+
+--------------------------------------------------------------------------------
+CLIP_303 | Act 5 | Sc 31
+REF_IMAGES: CHAR_03 — KAMAL.png; CHAR_02 — MIM.png; CHAR_05 — AMENA BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Living room seating area at ten-seventeen AM. Backing two hasty steps gesturing wildly toward the fifty-eight-year-old mother sitting shocked in her white cotton sari with head covering and thin eyeglasses trying desperately to shout conspiracy, the thirty-eight-year-old man in olive-black shirt stops cold as the twenty-seven-year-old woman in sky-blue sari counters calmly. Medium three-shot, sharp indoor echo, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamal (desperate shouting Bengali): “তোমরা তিনজনে মিলে আমার বিরুদ্ধে ষড়যন্ত্র করছ, মা দেখো এদের নাটক!”
+Mim (cool poised Bengali): “নাটক নয় কামাল ভাই, গতকাল সকালেও তো আপনি রাস্তায় হুমকি দিয়েছেন!”
+Name this output: 303
+
+--------------------------------------------------------------------------------
+CLIP_304 | Act 5 | Sc 31
+REF_IMAGES: CHAR_02 — MIM.png; CHAR_01 — RAFI.png; CHAR_04 — ARIF.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Center of the sunlit living room at ten-eighteen AM. Lifting her dark smartphone angled strictly away from camera calmly in her sky-blue sari receiving a firm approving nod from the thirty-four-year-old husband in white-and-slate shirt, the twenty-seven-year-old woman prepares speaker playback as the thirty-year-old man in cream-white shirt nods resolutely. Close-medium three-shot, quiet room stillness, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mim (firm unwavering Bengali): “সবাই শুনুক গতকাল সকালে আপনি কী বলেছিলেন আমাকে!”
+Rafi (decisive resolute Bengali): “চালাও মিম, আজ এই ঘরের কোনো দেয়াল সত্য আটকাবে না।”
+Name this output: 304
+
+--------------------------------------------------------------------------------
+CLIP_305 | Act 5 | Sc 31
+REF_IMAGES: CHAR_03 — KAMAL.png; CHAR_04 — ARIF.png; CHAR_02 — MIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Living room sofa area at ten-nineteen AM. Staring wide-eyed in terror at the black phone angled safely away from camera in the twenty-seven-year-old woman’s hand over her sky-blue sari, the thirty-eight-year-old man in olive-black shirt blurts a panicked objection only for the thirty-four-year-old man in white-and-slate shirt to silence him coldly. Close-medium three-shot, tight breathless silence, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamal (panicked loud Bengali): “থামো! তোমাদের ফোন-ফাইল আমি মানি না, এসব সাজানো!”
+Arif (icy stern Bengali): “চুপ করে শুনুন ভাই, নিজের গলার আওয়াজ তো অন্তত চিনবেন!”
+Name this output: 305
+
+--------------------------------------------------------------------------------
+CLIP_306 | Act 6 | Sc 32
+REF_IMAGES: CHAR_03 — KAMAL.png; CHAR_02 — MIM.png; CHAR_04 — ARIF.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dead-silent sunlit living room at ten-twenty AM. Tapping play cleanly on her dark smartphone held strictly screen-away from camera in sky-blue cotton sari, the twenty-seven-year-old woman lets the exact recorded voice from yesterday morning echo crisp and unmistakable through the parlor as the thirty-eight-year-old man in olive-black shirt freezes chalk-white beside the watchful thirty-four-year-old husband in white-and-slate shirt. Close-medium three-shot, crystal speakerphone recording playback, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamal (recorded menacing Bengali): “মনে নেই বিয়ের রাতে কী বলেছিলাম? মুখ খুললে দুটো সংসারই ভাঙবে!”
+Mim (triumphant stern Bengali): “শুনলেন সবাই? বিয়ের রাতে কী বলেছিলেন, নিজের মুখেই স্বীকার করেছেন উনি!”
+Name this output: 306
+
+--------------------------------------------------------------------------------
+CLIP_307 | Act 6 | Sc 32
+REF_IMAGES: CHAR_01 — RAFI.png; CHAR_04 — ARIF.png; CHAR_03 — KAMAL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Living room seating area at ten-twenty-two AM. Lowering his face helplessly turning aside in his olive-black shirt as metal keys slip lightly from his trembling grip onto the carpet, the thirty-eight-year-old brother cannot meet the blazing righteous eyes of the thirty-year-old man in cream-white shirt and thirty-four-year-old man in white-and-slate shirt. Medium three-shot, sharp jingle of dropped keys, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafi (thunderous grieved Bengali): “সাত বছর ধরে যার মাথায় পাথর বেঁধে রেখেছিলে, আজ সেই সত্য বেরোল!”
+Arif (cold condemning Bengali): “এমনকি কালও আপনি মিমের সংসার ভেঙে দেওয়ার হুমকি দিয়েছেন!”
+Name this output: 307
+
+--------------------------------------------------------------------------------
+CLIP_308 | Act 6 | Sc 32
+REF_IMAGES: CHAR_02 — MIM.png; CHAR_01 — RAFI.png; CHAR_03 — KAMAL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Glass coffee table in morning light at ten-twenty-four AM. Clicking off the phone playback smoothly and standing straight beside the twenty-seven-year-old woman’s folder in sky-blue sari, both she and the thirty-year-old man in cream-white shirt lay bare the exact financial greed cleanly before the shrinking thirty-eight-year-old man in olive-black shirt. Medium three-shot, tense room quiet, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mim (clear exposing Bengali): “কারণ ছিল বাবার জমি, রাফির নামে গেলে ভাগ পেতেন না!”
+Rafi (bitter sharp Bengali): “সেজন্যই আমাকে নতুন বিয়ে আর জমি বেচার চাপ দিচ্ছিলে!”
+Name this output: 308
+
+--------------------------------------------------------------------------------
+CLIP_309 | Act 6 | Sc 32
+REF_IMAGES: CHAR_01 — RAFI.png; CHAR_04 — ARIF.png; CHAR_03 — KAMAL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Living room sofa corner at ten-twenty-six AM. Sinking numbly back into the armchair staring at the floor in olive-black collared shirt, the thirty-eight-year-old man says nothing as the thirty-year-old host in cream-white shirt drops yesterday’s blank-backed sale contract neatly beside the thirty-four-year-old man in white-and-slate shirt. Medium three-shot, crisp paper drop, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafi (unyielding direct Bengali): “এই যে গতকাল অফিসে আনা নতুন বিক্রি-চুক্তি, তাও তো আমি সই করিনি!”
+Arif (disgusted calm Bengali): “নিজের রক্তের ভাইয়ের সংসার বিক্রি করে টাকা কামাতে চেয়েছিলেন!”
+Name this output: 309
+
+--------------------------------------------------------------------------------
+CLIP_310 | Act 6 | Sc 32
+REF_IMAGES: CHAR_05 — AMENA BEGUM.png; CHAR_01 — RAFI.png; CHAR_03 — KAMAL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Cushioned chair beside the living room curtains at ten-twenty-eight AM. Raising the white cotton edge of her sari pallu to her tear-wet cheek beneath her head covering and thin eyeglasses trembling in deep maternal heartbreak, the fifty-eight-year-old mother weeps facing her guilty thirty-eight-year-old elder son in olive-black shirt while her thirty-year-old son in cream-white shirt comforts her gently. Close-medium three-shot, soft weeping quiet, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Ma (heartbroken crying Bengali): “বড় ছেলে হয়ে নিজের ভাইয়ের এত বড় সর্বনাশ করলি কামাল!”
+Rafi (tender comforting Bengali): “মা কেঁদো না, আজ অন্তত তোমার ছেলে আর মিম কলঙ্কমুক্ত হলো।”
+Name this output: 310
+
+--------------------------------------------------------------------------------
+CLIP_311 | Act 6 | Sc 32
+REF_IMAGES: CHAR_02 — MIM.png; CHAR_05 — AMENA BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Armchair corner beside parted sunlit curtains at ten-thirty AM. Hurrying forward in her sky-blue cotton sari crouching respectfully beside the armchair to clasp the elder woman’s hands lovingly, the twenty-seven-year-old woman seeks forgiveness gently while the fifty-eight-year-old mother in white sari with head covering and thin eyeglasses strokes her hair through tears. Close-medium two-shot, deeply moving maternal reconciliation, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mim (humble tearful Bengali): “মা, আপনার মান বাঁচাতেই ঘর ছেড়েছিলাম, আমাকে ক্ষমা করবেন।”
+Ma (remorseful weeping Bengali): “তোর দোষ ছিল না মা, না বুঝে তোকে কষ্ট দিলাম!”
+Name this output: 311
+
+--------------------------------------------------------------------------------
+CLIP_312 | Act 6 | Sc 32
+REF_IMAGES: CHAR_04 — ARIF.png; CHAR_01 — RAFI.png; CHAR_02 — MIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit center of the living room at ten-thirty-two AM. Standing tall with bright proud dignity beside the twenty-seven-year-old woman in clean sky-blue cotton sari, the thirty-four-year-old clean-shaven husband in white-and-slate collared shirt shares clean vindication with the thirty-year-old host standing steadily in crisp cream-white formal shirt. Medium three-shot, uplifted warm morning air, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Arif (proud resolute Bengali): “আজ থেকে পাড়ায় কেউ মিমের দিকে আঙুল তুলতে পারবে না।”
+Rafi (solemn relieved Bengali): “মিমের সব অপবাদ আজ এই ঘর থেকেই চিরতরে মুছে গেল।”
+Name this output: 312
+
+--------------------------------------------------------------------------------
+CLIP_313 | Act 6 | Sc 32
+REF_IMAGES: CHAR_03 — KAMAL.png; CHAR_01 — RAFI.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Living room doorway threshold at ten-thirty-five AM. Rising shakily off the chair folding both palms together begging desperately in dark olive-black shirt, the thirty-eight-year-old mustached man tries reaching toward his younger brother’s arm, only for the thirty-year-old man in cream-white shirt to step calmly back pointing firmly toward the real victims. Medium two-shot, quiet heavy room, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamal (broken pleading Bengali): “লোভের কারণেই ভুল হয়ে গেছিল রাফি, আমাকে ক্ষমা কর ভাই!”
+Rafi (stern unyielding Bengali): “আমাকে নয়, সাত বছর মা আর মিমকে যে কষ্ট দিয়েছ ক্ষমা চাও!”
+Name this output: 313
+
+--------------------------------------------------------------------------------
+CLIP_314 | Act 6 | Sc 32
+REF_IMAGES: CHAR_04 — ARIF.png; CHAR_02 — MIM.png; CHAR_03 — KAMAL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Living room corner beside glass center table at ten-thirty-eight AM. Dropping his gaze completely in crushed defeat in dark olive-black collared shirt before the calm dignified thirty-four-year-old man in white-and-slate shirt and twenty-seven-year-old woman in sky-blue sari, the thirty-eight-year-old brother hears composed measured grace without weakness. Medium three-shot, quiet solemn stillness, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Arif (firm dignified Bengali): “ক্ষমা চাওয়ার আগে অন্যায়ের পথ ছাড়তে হয় কামাল ভাই।”
+Mim (composed gracious Bengali): “ক্ষমা করলাম, কিন্তু এই মিথ্যার দাগ আর ফিরে আসবে না।”
+Name this output: 314
+
+--------------------------------------------------------------------------------
+CLIP_315 | Act 6 | Sc 32
+REF_IMAGES: CHAR_01 — RAFI.png; CHAR_03 — KAMAL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Apartment foyer opening toward the sunlit main door at ten-forty AM. Extending one steady calm arm pointing cleanly toward the open front exit in crisp cream-white formal shirt without anger or shouting, the thirty-year-old brother draws an uncrossable line as the defeated thirty-eight-year-old man in dark olive-black shirt hangs his head preparing to leave. Medium two-shot, silent respectful justice, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafi (steady decisive Bengali): “আমাদের ব্যবসার হিসাব আলাদা হবে, ঘরে কোনো লোভ চলবে না।”
+Kamal (defeated broken Bengali): “যাচ্ছি রাফি, নিজের ভুলের বোঝা নিয়েই আজ সরে দাঁড়াচ্ছি।”
+Name this output: 315
+
+--------------------------------------------------------------------------------
+CLIP_316 | Act 6 | Sc 33
+REF_IMAGES: CHAR_03 — KAMAL.png; CHAR_01 — RAFI.png; CHAR_04 — ARIF.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bright living room and main doorway at ten-forty-two AM climax peak. Walking slowly out the wooden door with bowed shoulders in dark olive-black collared shirt, the thirty-eight-year-old elder brother disappears cleanly down the stairs as the thirty-year-old host in cream-white shirt turns back quietly beside the respectful thirty-four-year-old husband in white-and-slate shirt. Medium wide three-shot, crisp door click closing, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafi (relieved quiet Bengali): “অবশেষে সাত বছরের সব ধাঁধার পর্দা আজ নেমে গেল।”
+Arif (courteous calm Bengali): “রাফি ভাই, এবার আমাদের ফেরার সময় হয়েছে, মিমের মন হালকা হলো।”
+Name this output: 316
+
+--------------------------------------------------------------------------------
+CLIP_317 | Act 6 | Sc 33
+REF_IMAGES: CHAR_02 — MIM.png; CHAR_01 — RAFI.png; CHAR_04 — ARIF.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit living room center beside the glass table holding the folded crimson bridal saree at ten-forty-five AM climax. Pausing as she rises beside her thirty-four-year-old husband in white-and-slate shirt looking sadly at the red keepsake saree in her clean sky-blue cotton sari, the twenty-seven-year-old woman speaks tenderly while the thirty-year-old man in cream-white shirt smiles gently with moist eyes. Close-medium three-shot, deeply moving stillness, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mim (moved apologetic Bengali): “তোমার সাতটি বছর আমার কারণে নষ্ট হলো, কীভাবে ঋণ শোধ করব!”
+Rafi (warm serene Bengali): “তুমি অপরাধ করোনি, আমারও বাঁচার শক্তি আজ ফিরে এল।”
+Name this output: 317
+
+--------------------------------------------------------------------------------
+CLIP_318 | Act 6 | Sc 33
+REF_IMAGES: CHAR_01 — RAFI.png; CHAR_02 — MIM.png; CHAR_04 — ARIF.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Morning-lit living room center in peak emotional clarity at ten-forty-eight AM. Holding back glistening tears behind a serene noble smile in his crisp cream-white formal shirt bowing respectfully slightly before the twenty-seven-year-old woman in sky-blue sari and thirty-four-year-old husband in white-and-slate shirt, the thirty-year-old man delivers his unforgettable honorable farewell. Close-medium three-shot, reverent quiet hush, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafi (noble heartfelt Bengali): “তুমি এখন আরিফের স্ত্রী, আমি তোমার সম্মান নষ্ট করব না।”
+Mim (deeply moved reverent Bengali): “এমন মহৎ মন সবার হয় না রাফি, আল্লাহ তোমাকে অনেক সুখে রাখুন।”
+Name this output: 318
+
+--------------------------------------------------------------------------------
+CLIP_319 | Act 6 | Sc 33
+REF_IMAGES: CHAR_04 — ARIF.png; CHAR_01 — RAFI.png; CHAR_02 — MIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit living room near doorway at ten-fifty AM. Stepping forward in his white-and-slate formal shirt clasping the thirty-year-old host’s hand firmly in deep masculine gratitude beside the quietly smiling twenty-seven-year-old woman in sky-blue sari, the thirty-four-year-old husband pledges lifelong respect as the host replies graciously. Medium three-shot, warm morning room air, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Arif (deeply grateful Bengali): “রাফি ভাই, আপনার এই উদারতা আমি কোনোদিন ভুলব না জীবনে।”
+Rafi (sincere brotherly Bengali): “মিম অনেক কষ্ট সয়েছে আরিফ ভাই, ওকে সারাজীবন এভাবেই সম্মানে রাখবেন।”
+Name this output: 319
+
+--------------------------------------------------------------------------------
+CLIP_320 | Act 6 | Sc 33
+REF_IMAGES: CHAR_02 — MIM.png; CHAR_01 — RAFI.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Glass coffee table corner at ten-fifty-two AM. Gesturing peacefully toward the blank-backed red-ribbon property folder in her sky-blue cotton sari renouncing every claim gracefully, the twenty-seven-year-old woman pauses as the thirty-year-old man in cream-white shirt gently places one palm over the file with a decisive bright gleam in his eyes. Close-medium two-shot, quiet room air, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mim (selfless calm Bengali): “বাবার দেওয়া ওই জমিটা নিয়েও আমার কোনো দাবি নেই রাফি!”
+Rafi (decisive warm Bengali): “ওই জমিতে মায়ের দোয়া আছে, আজই একটা সিদ্ধান্ত নিচ্ছি।”
+Name this output: 320
+
+--------------------------------------------------------------------------------
+CLIP_321 | Act 6 | Sc 33
+REF_IMAGES: CHAR_01 — RAFI.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Living room center beside the glass coffee table at ten-fifty-four AM. Lifting the blank-backed red-ribbon property deed folder cleanly in both hands wearing crisp cream-white formal shirt looking proudly toward his mother’s chair off-frame, the thirty-year-old man speaks with radiant finality. Close-medium portrait shot, crisp paper rustle, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafi (firm purposeful Bengali): “এই জমিটা নিয়েই বড় ভাই এত অশান্তি আর ফাঁদ পেতেছিল।”
+Rafi (decisive noble Bengali): “আজ থেকে এই জমির মালিক আর আমি বা ভাই নই!”
+Name this output: 321
+
+--------------------------------------------------------------------------------
+CLIP_322 | Act 6 | Sc 33
+REF_IMAGES: CHAR_04 — ARIF.png; CHAR_01 — RAFI.png; CHAR_02 — MIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bright living room beside the table at ten-fifty-six AM. Glancing puzzled beside his twenty-seven-year-old wife in clean sky-blue cotton sari, the thirty-four-year-old husband in white-and-slate shirt asks curiously before the thirty-year-old man in cream-white shirt announces his noble selfless transfer cleanly. Medium three-shot, uplifted morning silence, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Arif (curious surprised Bengali): “মানে কী রাফি ভাই, জমিটা তবে কার নামে করতে চাইছেন?”
+Rafi (loving proud Bengali): “জমিটা আমি মায়ের নামে লিখে দেব, মায়ের সম্মানই আমার সব।”
+Name this output: 322
+
+--------------------------------------------------------------------------------
+CLIP_323 | Act 6 | Sc 33
+REF_IMAGES: CHAR_05 — AMENA BEGUM.png; CHAR_01 — RAFI.png; CHAR_02 — MIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Cushioned chair corner beside parted sunlit curtains at ten-fifty-eight AM. Overflowing softly with proud loving tears beneath her thin eyeglasses and white cotton sari with head covering, the fifty-eight-year-old mother reaches gently toward her thirty-year-old son kneeling briefly in cream-white shirt while the twenty-seven-year-old woman in sky-blue sari smiles warmly through wet lashes nearby. Close-medium three-shot, deeply tender quiet, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Ma (moved loving Bengali): “আমার জন্য কেন বাবা, তোর নিজের ভবিষ্যৎ তো পড়ে আছে!”
+Rafi (devoted smiling Bengali): “তুমি সুস্থ হয়ে হাসলেই আমার ভবিষ্যৎ গড়ে উঠবে মা।”
+Name this output: 323
+
+--------------------------------------------------------------------------------
+CLIP_324 | Act 6 | Sc 33
+REF_IMAGES: CHAR_01 — RAFI.png; CHAR_02 — MIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Center table in warm morning sunlight at eleven AM. Gently folding the seven-year-old crimson bridal saree neatly back inside a clean cloth bag in his cream-white formal shirt putting yesterday’s pain gracefully to rest, the thirty-year-old man shares one final serene look of peaceful closure with the twenty-seven-year-old woman in sky-blue cotton sari. Medium two-shot, quiet peaceful air, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafi (serene resolved Bengali): “অতীতের ব্যথা নয়, এখন থেকে শুধু সত্য আর শান্তিই মনে রাখব আমি।”
+Mim (warm parting Bengali): “বিদায় রাফি, মায়ের খেয়াল রেখো, সবসময় ভালো থেকো।”
+Name this output: 324
+
+--------------------------------------------------------------------------------
+CLIP_325 | Act 6 | Sc 33
+REF_IMAGES: CHAR_04 — ARIF.png; CHAR_02 — MIM.png; CHAR_05 — AMENA BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit living room near front entryway at eleven-oh-five AM. Walking respectfully past the cushioned armchair to accept silent blessings from the fifty-eight-year-old mother nodding warmly in her white sari with head covering and thin eyeglasses, the thirty-four-year-old man in white-and-slate shirt and twenty-seven-year-old wife in sky-blue sari prepare to step into bright peace. Medium three-shot, bright peaceful morning light, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Arif (warm respectful Bengali): “আসি মা, আমরা পাশের বাড়িতেই আছি, যেকোনো প্রয়োজনে ডাকবেন।”
+Mim (affectionate sincere Bengali): “মা, সময় পেলে একদিন আমাদের বাসায় অবশ্যই আসবেন কিন্তু।”
+Name this output: 325
+
+--------------------------------------------------------------------------------
+CLIP_326 | Act 6 | Sc 33
+REF_IMAGES: CHAR_01 — RAFI.png; CHAR_04 — ARIF.png; CHAR_02 — MIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bright wooden doorway framing sunlit morning porch steps at eleven-ten AM. Standing tall and serene on the threshold in his crisp cream-white formal shirt offering an unburdened warm smile, the thirty-year-old man watches the thirty-four-year-old husband in white-and-slate shirt and twenty-seven-year-old woman in sky-blue sari walk down the sunlit steps together in pure dignity. Medium three-shot, birdsong outside, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafi (gracious peaceful Bengali): “ভালো থেকো মিম, নতুন জীবন যেন চিরদিন সম্মানের আলোয় ভরে থাকে।”
+Arif (grateful sincere Bengali): “ধন্যবাদ রাফি ভাই, আমাদের বন্ধুত্ব আজীবন অটুট থাকবে।”
+Name this output: 326
+
+--------------------------------------------------------------------------------
+CLIP_327 | Act 6 | Sc 33
+REF_IMAGES: CHAR_01 — RAFI.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Quiet sunlit apartment foyer beside the gently closed front wooden door at eleven-fifteen AM. Leaning softly back for two peaceful seconds in his crisp cream-white formal shirt as one single gleaming tear of pure dignified relief traces his cheek beside a quiet serene smile, the thirty-year-old man whispers deep inner peace. Close-medium portrait shot, crisp door latch stillness, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafi (profound peaceful Bengali): “ভালোবাসা মানেই সবসময় পাওয়া নয়, প্রিয় মানুষের সম্মান বাঁচানোও ভালোবাসা!”
+Rafi (serene victorious Bengali): “আজ সাত বছর পর আমার নিজের কাছেই নিজেকে জয়ী মনে হচ্ছে।”
+Name this output: 327
+
+--------------------------------------------------------------------------------
+CLIP_328 | Act 6 | Sc 34
+REF_IMAGES: CHAR_01 — RAFI.png; CHAR_05 — AMENA BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Warm afternoon sunlight filling Rafi’s quiet living room coffee table at four PM. Sitting respectfully beside his fifty-eight-year-old mother in her white cotton sari with head covering and thin eyeglasses holding crisp blank-backed unlabelled legal transfer sheets angled strictly away from camera and a sleek pen, the thirty-year-old son in cream-white formal shirt speaks gently. Medium two-shot, quiet afternoon stillness, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafi (dutiful gentle Bengali): “মা, তোমার নামে জমির হস্তান্তর কাগজগুলো সব তৈরি করে এনেছি।”
+Ma (moved proud Bengali): “কামালটা এত বড় ভুল করে গেল, তবু তোর ওপর ভরসা আমার অটল।”
+Name this output: 328
+
+--------------------------------------------------------------------------------
+CLIP_329 | Act 6 | Sc 34
+REF_IMAGES: CHAR_01 — RAFI.png; CHAR_05 — AMENA BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit coffee table corner at four-ten PM. Signing smoothly on the back-angled sheet and placing the crisp blank folder warmly into the palms of his fifty-eight-year-old mother in her white cotton sari with head covering and thin eyeglasses, the thirty-year-old son in cream-white formal shirt receives a tender tearful maternal blessing. Close-medium two-shot, soft paper slide sound, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafi (devoted serene Bengali): “এই জমির আয় তোমার চিকিৎসা আর দাতব্য কাজে লাগবে মা।”
+Ma (blessing tender Bengali): “আল্লাহ তোকে বড় করুক বাবা, এবার নতুন সংসার শুরু কর।”
+Name this output: 329
+
+--------------------------------------------------------------------------------
+CLIP_330 | Act 6 | Sc 34
+REF_IMAGES: CHAR_01 — RAFI.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Tall living room window thrown wide open into glowing golden four-twenty PM late-afternoon sunbeams. Drawing back the heavy curtains in his crisp cream-white formal shirt letting fresh breeze and brilliant golden light wash cleanly over his relieved smiling face, the thirty-year-old man breathes deeply embracing a clean new start. Medium shot, pleasant golden afternoon breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafi (relieved bright Bengali): “সাত বছর পর আজ প্রথমবার মনে হচ্ছে এই ঘরের বাতাসটা হালকা লাগছে।”
+Rafi (hopeful resolute Bengali): “এবার আমিও নিজের জীবনে নতুন করে শুরু করতে প্রস্তুত মা।”
+Name this output: 330
+
+--------------------------------------------------------------------------------
+CLIP_331 | Act 6 | Sc 34
+REF_IMAGES: CHAR_01 — RAFI.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bright tidy living room sideboard beside crystal water pitcher at four-thirty PM. Pouring a clean glass of water peacefully in his cream-white formal shirt wiping invisible dust off the cleared glass center table, the thirty-year-old man reflects calmly on hard-won dignity over greed. Medium shot, crisp water pour, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafi (serene reflective Bengali): “মিথ্যে অপবাদ মুছে গেছে, এটাই আমার জীবনের সবচেয়ে বড় প্রাপ্তি।”
+Rafi (earnest moral Bengali): “আর ভাইয়ের মতো কেউ যেন লোভে পড়ে সম্পর্ক নষ্ট না করে।”
+Name this output: 331
+
+--------------------------------------------------------------------------------
+CLIP_332 | Act 6 | Sc 34
+REF_IMAGES: CHAR_01 — RAFI.png; CHAR_04 — ARIF.png; CHAR_02 — MIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Living room window framing the sunlit neighboring iron gate across the yard at four-forty PM. Smiling softly from his open window in crisp cream-white shirt as across the bright lane the thirty-four-year-old neighbor in white-and-slate shirt and twenty-seven-year-old wife in sky-blue sari return cheerfully from shopping carrying groceries together, the thirty-year-old man radiates pure selfless peace. Medium three-shot across bright window depth, cheerful distant street birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafi (selfless warm Bengali): “ওরা দুজন সুখে থাকলে আমার সাত বছরের ত্যাগ সার্থক হবে।”
+Rafi (noble wise Bengali): “সত্যিকারের মর্যাদা কখনো কারও ঘর ভাঙে না, বরং গড়ে দেয়।”
+Name this output: 332
+
+--------------------------------------------------------------------------------
+CLIP_333 | Act 6 | Sc 34
+REF_IMAGES: CHAR_01 — RAFI.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Tidy upstairs study desk bathed in warm golden five PM sunlight. Opening a fresh unlabelled desk planner facing away from camera with a clean pen in his cream-white formal shirt, the thirty-year-old man writes purposefully with renewed ambition and bright eyes. Close-medium shot, crisp pen glide, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafi (energetic forward Bengali): “কাল থেকেই অফিসের কাজ আরও বড় পরিসরে এগিয়ে নিয়ে যাব আমি।”
+Rafi (optimistic strong Bengali): “অতীত আর পিছু টানবে না, সামনে এখন শুধুই নতুন পথ।”
+Name this output: 333
+
+--------------------------------------------------------------------------------
+CLIP_334 | Act 6 | Sc 34
+REF_IMAGES: CHAR_01 — RAFI.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Open second-floor apartment balcony glowing with warm orange-gold five-thirty PM dusk clouds. Holding a steaming porcelain mug of tea in his cream-white formal shirt gazing peacefully across the serene skyline, the thirty-year-old man inhales deep tranquil stillness. Medium portrait shot, soft twilight breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafi (peaceful relieved Bengali): “যে ঝড় সাত বছর ধরে চলছিল, আজ সেই ঝড় পুরোপুরি থেমে গেল।”
+Rafi (grateful serene Bengali): “মনে কোনো ক্ষোভ নেই, আছে শুধু গভীর শান্তি আর কৃতজ্ঞতা।”
+Name this output: 334
+
+--------------------------------------------------------------------------------
+CLIP_335 | Act 6 | Sc 34
+REF_IMAGES: CHAR_01 — RAFI.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Apartment hallway glancing past an empty dimly lit shut doorway across from the warm lit parlor at six PM. Pausing thoughtfully in crisp cream-white formal shirt looking briefly at the quiet empty room left behind by his estranged brother before turning toward warm family light, the thirty-year-old man speaks calmly. Medium shot, quiet evening stillness, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafi (sober thoughtful Bengali): “মানুষ লোভে পড়ে যা হারায়, কোনো টাকা দিয়েই তা কেনা যায় না।”
+Rafi (firm wise Bengali): “সৎ থাকলে সময় যতই লাগুক, সম্মান ঠিকই ফিরে আসে।”
+Name this output: 335
+
+--------------------------------------------------------------------------------
+CLIP_336 | Act 6 | Sc 34
+REF_IMAGES: CHAR_01 — RAFI.png; CHAR_05 — AMENA BEGUM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Warm evening living room beside the cushioned chair and side table at six-fifteen PM. Arranging blank white medicine strips and a clear glass cleanly beside his fifty-eight-year-old mother seated comfortably smiling in her white cotton sari with head covering and thin eyeglasses, the thirty-year-old son in cream-white shirt shares gentle lighthearted warmth. Medium two-shot, cozy evening family air, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafi (caring affectionate Bengali): “তোমার শরীরটা এবার ভালো হয়ে উঠবে মা, সব দুশ্চিন্তা তো শেষ।”
+Ma (relieved smiling Bengali): “হ্যাঁ বাবা, তোর মুখে হাসি দেখেই আমার অর্ধেক অসুখ সেরে গেছে।”
+Name this output: 336
+
+--------------------------------------------------------------------------------
+CLIP_337 | Act 6 | Sc 34
+REF_IMAGES: CHAR_01 — RAFI.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Warmly lit living room sofa under peaceful evening lamp glow at six-thirty PM. Settling calmly back onto the sofa opening a plain blank-covered book angled away from camera in crisp cream-white formal shirt, the thirty-year-old man radiates quiet grounded peace. Medium shot, gentle ticking wall clock, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafi (serene grounded Bengali): “জীবন আমাদের অনেক কঠিন পরীক্ষা নেয়, কিন্তু ধৈর্যই জেতায়।”
+Rafi (dutiful calm Bengali): “এখন থেকে প্রতিটি দিন নিজের মা আর কাজের সম্মানের জন্য।”
+Name this output: 337
+
+--------------------------------------------------------------------------------
+CLIP_338 | Act 6 | Sc 34
+REF_IMAGES: CHAR_01 — RAFI.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Peaceful apartment balcony looking into soft blue-gold evening twilight at six-forty-five PM. Leaning relaxed against the balcony railing in his crisp cream-white formal shirt smiling softly into the gentle dusk horizon, the thirty-year-old man welcomes tomorrow with an unburdened soul. Close-medium portrait shot, tranquil evening crickets, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafi (peaceful glad Bengali): “সত্যের আলোয় পুরোনো সব অন্ধকার মুছে যাওয়ায় মনটা ভরে গেল।”
+Rafi (optimistic gentle Bengali): “আগামীর সকাল আমার জন্য নিশ্চয়ই সুন্দর কিছু নিয়ে আসবে।”
+Name this output: 338
+
+--------------------------------------------------------------------------------
+CLIP_339 | Act 6 | Sc 35
+REF_IMAGES: CHAR_02 — MIM.png; CHAR_04 — ARIF.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bright morning veranda adorned with blooming potted marigolds and tidy cane chairs at nine AM one week later. Carrying two warm porcelain teacups onto the sunny veranda wearing a radiant soft golden-peach cotton sari, the twenty-seven-year-old woman smiles effortlessly beside her thirty-four-year-old clean-shaven husband in a relaxed cream cotton casual shirt. Medium two-shot, bright cheerful morning birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mim (bright happy Bengali): “এক সপ্তাহ হলো, পাড়ার মানুষ এখন আমাকে কত সম্মানে ডাকে!”
+Arif (warm smiling Bengali): “সত্য সামনে এলে দৃষ্টিও বদলে যায়, এটাই তো স্বাভাবিক।”
+Name this output: 339
+
+--------------------------------------------------------------------------------
+CLIP_340 | Act 6 | Sc 35
+REF_IMAGES: CHAR_04 — ARIF.png; CHAR_02 — MIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunny open veranda beside potted flowering plants at nine-oh-five AM. Taking his warm cup calmly in relaxed cream casual shirt with genuine quiet joy over her lifted burden, the thirty-four-year-old man smiles tenderly as the twenty-seven-year-old wife in soft golden-peach cotton sari beams back gratefully. Close-medium two-shot, gentle sunlit morning breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Arif (affectionate happy Bengali): “তোমার ভেতরের ভার সরে যাওয়াতেই আমি সবচেয়ে খুশি।”
+Mim (grateful warm Bengali): “তোমার মতো উদার স্বামী না পেলে মাথা তুলে দাঁড়াতে পারতাম না।”
+Name this output: 340
+
+--------------------------------------------------------------------------------
+CLIP_341 | Act 6 | Sc 35
+REF_IMAGES: CHAR_02 — MIM.png; CHAR_04 — ARIF.png; CHAR_01 — RAFI.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunny second-floor veranda overlooking the quiet tree-lined lane below at nine-ten AM. Glancing pleasantly down together—the twenty-seven-year-old woman in soft golden-peach cotton sari and thirty-four-year-old man in relaxed cream casual shirt—as down along the bright lane the thirty-year-old neighbor in a serene pastel mint-green casual collared shirt steps cheerfully toward his car. Medium three-shot with lane depth, bright morning sunlight, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mim (glad warm Bengali): “দেখো আরিফ, রাফিও এখন কত প্রাণবন্ত হয়ে নিজের কাজে বেরোচ্ছে।”
+Arif (respectful smiling Bengali): “হ্যাঁ, উনি মায়ের নামে জমিটা লিখে দিয়ে দারুণ উদারতার পরিচয় দিয়েছেন।”
+Name this output: 341
+
+--------------------------------------------------------------------------------
+CLIP_342 | Act 6 | Sc 35
+REF_IMAGES: CHAR_04 — ARIF.png; CHAR_02 — MIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit veranda tea table with sliced fresh fruit on a ceramic plate at nine-fifteen AM. Sliding the plate kindly beside her cup in relaxed cream casual shirt praising pure human integrity, the thirty-four-year-old man listens gently as the twenty-seven-year-old woman in golden-peach cotton sari nods calmly. Close-medium two-shot, pleasant morning air, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Arif (admiring sincere Bengali): “এমন মানুষ খুব কম আছে যারা অন্যের সংসারের সম্মান বড় দেখে।”
+Mim (reflective calm Bengali): “রাফি স্বার্থপর ছিল না, সেদিন চক্রান্তের শিকার হয়েছিলাম আমরা।”
+Name this output: 342
+
+--------------------------------------------------------------------------------
+CLIP_343 | Act 6 | Sc 35
+REF_IMAGES: CHAR_02 — MIM.png; CHAR_04 — ARIF.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bright airy veranda beside cane chairs at nine-twenty AM. Wiping happy emotional mist from her smiling eyes in golden-peach cotton sari sharing joyful family news, the twenty-seven-year-old woman brightens as the thirty-four-year-old husband in relaxed cream shirt plans their long-overdue family visit cheerfully. Close-medium two-shot, cheerful birdsong outside, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mim (joyful emotional Bengali): “গতকাল আব্বু-আম্মুর সাথেও ফোনে সব ভুল বোঝাবুঝি মিটে গেছে আরিফ।”
+Arif (warm delighted Bengali): “শুনে বুকটা ভরে গেল মিম, সামনের ছুটিতে আমরা তোমার বাবার বাড়ি যাব।”
+Name this output: 343
+
+--------------------------------------------------------------------------------
+CLIP_344 | Act 6 | Sc 35
+REF_IMAGES: CHAR_02 — MIM.png; CHAR_04 — ARIF.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunny veranda blooming with potted flowers at nine-twenty-five AM. Nodding serenely with a bright unclouded smile in golden-peach cotton sari, the twenty-seven-year-old woman looks over gratefully at her thirty-four-year-old husband in relaxed cream shirt who lifts his cup gently in shared gratitude. Close-medium two-shot, serene morning warmth, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mim (blessed joyful Bengali): “মনে হচ্ছে সাত বছর পর আজ আমি সত্যিকারের নতুন জীবন পেলাম।”
+Arif (grateful sincere Bengali): “আল্লাহ যেন আমাদের এই শান্তি আর বিশ্বাস সারাজীবন অটুট রাখেন।”
+Name this output: 344
+
+--------------------------------------------------------------------------------
+CLIP_345 | Act 6 | Sc 35
+REF_IMAGES: CHAR_04 — ARIF.png; CHAR_02 — MIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Neighboring apartment front doorway in bright nine-thirty AM morning sun. Slinging his slim leather work bag cleanly over his relaxed cream cotton shirt smiling fondly before stepping out, the thirty-four-year-old husband chats warmly with the twenty-seven-year-old woman standing happily by the door in her golden-peach sari. Medium two-shot, pleasant household morning, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Arif (warm cheerful Bengali): “অফিসে যাচ্ছি মিম, বিকেলে ফিরে রাফি ভাইদের বাসায় মিষ্টি দিয়ে আসব।”
+Mim (enthusiastic sweet Bengali): “অবশ্যই এনো, আমিও খালাম্মার জন্য ঘরে বানানো পিঠা করে রাখব।”
+Name this output: 345
+
+--------------------------------------------------------------------------------
+CLIP_346 | Act 6 | Sc 35
+REF_IMAGES: CHAR_02 — MIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit open veranda bathed in radiant golden morning sunbeams at nine-thirty-five AM. Stepping happily out alone to the sunny railing in her soft golden-peach cotton sari lifting her face to warm bright rays, the twenty-seven-year-old woman speaks serenely of truth’s endurance. Close-medium portrait shot, gentle sunlit breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mim (serene wise Bengali): “নির্দোষ মানুষের কষ্ট যতই দীর্ঘ হোক, বিচারের দিন ঠিকই আসে।”
+Mim (uplifted hopeful Bengali): “আর যে মানুষ সম্মান রক্ষা করে, সৃষ্টিকর্তা তাকে আরও সম্মান দেন।”
+Name this output: 346
+
+--------------------------------------------------------------------------------
+CLIP_347 | Act 6 | Sc 35
+REF_IMAGES: CHAR_02 — MIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Potted veranda garden sparkling under clear morning sunshine at nine-forty AM. Pouring water gently from a small watering pot onto vibrant green marigolds in her golden-peach cotton sari smiling gracefully, the twenty-seven-year-old woman voices an empowering message cleanly. Medium shot, gentle water trickle and bird chirps, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mim (inspiring firm Bengali): “কোনো মেয়েই যেন লোভী আত্মীয়ের ভয়ে চুপ করে অপবাদ না সয়।”
+Mim (bright empowering Bengali): “সত্যের সাহস থাকলে প্রতিটি জীবনই নতুন করে আলো পায়।”
+Name this output: 347
+
+--------------------------------------------------------------------------------
+CLIP_348 | Act 6 | Sc 35
+REF_IMAGES: CHAR_04 — ARIF.png; CHAR_01 — RAFI.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Clean sunlit paved street between both neighboring iron gates at nine-forty-five AM. Stepping smoothly out through his gate in relaxed cream casual shirt with leather work bag, the thirty-four-year-old man exchanges warm cheerful morning greetings with the thirty-year-old man stepping cleanly beside his gate in serene pastel mint-green collared shirt. Medium two-shot, bright neighborhood morning, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Arif (cheerful warm Bengali): “শুভ সকাল রাফি ভাই, মা কেমন আছেন এখন?”
+Rafi (happy grateful Bengali): “আলহামদুলিল্লাহ আরিফ ভাই, মা এখন অনেক ভালো, আপনাদের কথা বলছিলেন।”
+Name this output: 348
+
+--------------------------------------------------------------------------------
+CLIP_349 | Act 6 | Sc 35
+REF_IMAGES: CHAR_04 — ARIF.png; CHAR_01 — RAFI.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit residential sidewalk outside both neighboring houses at nine-fifty AM. Standing comfortably like true lifelong brothers in relaxed cream shirt and pastel mint-green casual shirt smiling brightly without a shadow of past awkwardness, both neighbors confirm afternoon tea warmly. Close-medium two-shot, light morning street breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Arif (cordial friendly Bengali): “বিকেলে আমরা দুজন আসব খালাম্মাকে দেখতে, অফিসে ভালো থাকবেন।”
+Rafi (welcoming warm Bengali): “অবশ্যই আসবেন ভাই, আপনাদের জন্য বাসার দরজা সবসময় খোলা।”
+Name this output: 349
+
+--------------------------------------------------------------------------------
+CLIP_350 | Act 6 | Sc 35
+REF_IMAGES: CHAR_01 — RAFI.png; CHAR_04 — ARIF.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bright sunlit tree-lined residential street splitting gracefully toward the main avenue at nine-fifty-five AM. Turning amicably with easy parting waves as the thirty-year-old man in pastel mint-green shirt heads cleanly one way and the thirty-four-year-old man in relaxed cream shirt heads the other, both smile serenely under golden morning light. Medium wide tracking two-shot, pleasant street morning ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafi (noble serene Bengali): “সত্যিকারের মানুষ অন্যের সুখ দেখে কখনো কষ্ট পায় না, বরং খুশি হয়।”
+Arif (thoughtful warm Bengali): “পারস্পরিক শ্রদ্ধা আর বিশ্বাসই একটি সুন্দর সমাজ গড়ে তোলে।”
+Name this output: 350
+
+--------------------------------------------------------------------------------
+CLIP_351 | Act 6 | Sc 36
+REF_IMAGES: CHAR_01 — RAFI.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Rafi’s sunny rooftop terrace bordered by blooming clay flower pots in warm five PM golden afternoon light one week later. Standing peacefully by the terrace parapet wall in his pastel mint-green casual collared shirt bathed in warm golden sunshine, the thirty-year-old man smiles deeply content over unobstructed open air. Medium wide shot, gentle golden evening breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafi (joyful liberated Bengali): “সাত বছর পর নিজের বাড়ির ছাদটা আজ প্রথম এত সুন্দর লাগছে!”
+Rafi (peaceful relieved Bengali): “কোনো ভার নেই, কোনো মিথ্যের ছায়া নেই চারপাশে।”
+Name this output: 351
+
+--------------------------------------------------------------------------------
+CLIP_352 | Act 6 | Sc 36
+REF_IMAGES: CHAR_04 — ARIF.png; CHAR_01 — RAFI.png; CHAR_02 — MIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Twin sunlit adjacent rooftop terraces divided by the low concrete wall bathed in five-oh-five PM golden glow. Holding a covered ceramic bowl of homemade sweet payesh across the waist-high parapet, the thirty-four-year-old man in relaxed cream shirt and twenty-seven-year-old woman in golden-peach cotton sari smile warmly calling over to the thirty-year-old man in pastel mint-green shirt who welcomes them joyfully. Medium three-shot, cheerful afternoon breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Arif (cheerful neighborly Bengali): “রাফি ভাই, আমরা খালাম্মার জন্য পায়েস নিয়ে নিচে যাচ্ছি কিন্তু।”
+Rafi (welcoming glad Bengali): “আসুন ভাই, মা বারান্দায় বসে আপনাদের অপেক্ষাই করছেন।”
+Name this output: 352
+
+--------------------------------------------------------------------------------
+CLIP_353 | Act 6 | Sc 36
+REF_IMAGES: CHAR_05 — AMENA BEGUM.png; CHAR_02 — MIM.png; CHAR_01 — RAFI.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bright golden-lit family living room veranda at five-fifteen PM. Seated cheerfully in her white cotton sari with head covering and thin eyeglasses smiling warmly upon receiving the covered bowl from the twenty-seven-year-old woman in golden-peach cotton sari beside her beaming thirty-year-old son in pastel mint-green shirt, the fifty-eight-year-old mother radiates deep maternal peace. Medium three-shot, cozy festive family warmth, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Ma (loving joyful Bengali): “আমার ঘরের দুটো মানুষের মতোই তোমরা দুজন সবসময় সুখী থাকো।”
+Mim (grateful respectful Bengali): “আপনার দোয়া থাকলে আর কোনো ভয় নেই মা, ভালো থাকবেন।”
+Name this output: 353
+
+--------------------------------------------------------------------------------
+CLIP_354 | Act 6 | Sc 36
+REF_IMAGES: CHAR_01 — RAFI.png; CHAR_04 — ARIF.png; CHAR_02 — MIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit living room veranda tea table bathed in warm golden five-twenty-five PM sunbeams. Pouring warm cups graciously in pastel mint-green shirt for the thirty-four-year-old neighbor in relaxed cream shirt and twenty-seven-year-old wife in radiant golden-peach cotton sari, the thirty-year-old host shares peaceful honor and camaraderie with all three smiling gently. Medium three-shot, light porcelain clink, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafi (serene dignified Bengali): “পুরোনো কষ্ট ভুলে আজ আমরা সবাই নিজের সম্মানের জায়গায় দাঁড়িয়েছি।”
+Arif (sincere appreciative Bengali): “আপনার মতো সৎ মানুষের পাশে থাকতে পেরে আমরা সত্যিই গর্বিত রাফি ভাই।”
+Name this output: 354
+
+--------------------------------------------------------------------------------
+CLIP_355 | Act 6 | Sc 36
+REF_IMAGES: CHAR_02 — MIM.png; CHAR_01 — RAFI.png; CHAR_04 — ARIF.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Cozy sunlit veranda tea corner at five-thirty-five PM. Serving sweet treats cheerfully onto small porcelain plates in her golden-peach cotton sari beside her relaxed cream-shirted husband and the calm pastel mint-green-shirted host, the twenty-seven-year-old woman reflects serenely as both men nod in quiet wisdom. Medium three-shot, pleasant afternoon breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mim (calm reflective Bengali): “নিজের জীবনের গল্প থেকে বুঝলাম, সত্য কখনো চাপা থাকে না।”
+Rafi (wise resolute Bengali): “আর লোভী মানুষ যতই চালাকি করুক, একদিন নিজেই ধরা পড়ে।”
+Name this output: 355
+
+--------------------------------------------------------------------------------
+CLIP_356 | Act 6 | Sc 36
+REF_IMAGES: CHAR_04 — ARIF.png; CHAR_02 — MIM.png; CHAR_01 — RAFI.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Golden sunbeams pouring through large open veranda arches onto the peaceful gathering at five-forty PM. Sitting calmly together sharing warm tea—the thirty-four-year-old husband in relaxed cream shirt, twenty-seven-year-old wife in golden-peach cotton sari, and thirty-year-old host in pastel mint-green shirt—all carry dignified radiant peace. Medium wide three-shot, gentle afternoon stillness, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Arif (earnest inspiring Bengali): “প্রতিটি পরিবারে বিশ্বাস থাকলে কোনো চক্রান্তই ঘর ভাঙতে পারে না।”
+Mim (brave hopeful Bengali): “ভয় পেয়ে পালিয়ে নয়, সাহস করে সত্যের পাশে দাঁড়ানোই আসল পথ।”
+Name this output: 356
+
+--------------------------------------------------------------------------------
+CLIP_357 | Act 6 | Sc 36
+REF_IMAGES: CHAR_01 — RAFI.png; CHAR_04 — ARIF.png; CHAR_02 — MIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Wide sunlit rooftop and open veranda garden lifting slowly toward a luminous golden late-afternoon sky at five-forty-five PM. Stepping out onto the bright veranda garden together—the thirty-year-old man in pastel mint-green shirt alongside the thirty-four-year-old man in cream shirt and twenty-seven-year-old woman in golden-peach sari—the camera rises smoothly pulling back cleanly over lush rooftop greenery. Slow rising crane wide shot, tranquil sky birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafi (noble heartfelt Bengali): “অন্যের সংসারের সম্মান বাঁচানোই একজন মানুষের আসল পরিচয়।”
+Arif (serene clear Bengali): “সময় সব ক্ষত সারিয়ে দেয়, যদি মানুষের নিয়ত পরিষ্কার থাকে।”
+Name this output: 357
+
+--------------------------------------------------------------------------------
+CLIP_358 | Act 6 | Sc 36
+REF_IMAGES: CHAR_02 — MIM.png; CHAR_01 — RAFI.png; CHAR_04 — ARIF.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Two sunlit rooftops blooming with bright green potted plants beneath golden late-afternoon rays at five-fifty PM. Standing serenely amidst golden sunbeams—the twenty-seven-year-old woman in soft golden-peach cotton sari, thirty-year-old man in pastel mint-green casual shirt, and thirty-four-year-old man in relaxed cream casual shirt—all look peacefully toward the radiant horizon. Medium-wide three-shot, gentle golden breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mim (radiant peaceful Bengali): “সাত বছর আগে অন্ধকার ছিল, আজ আমার চারপাশে শুধু আলোর রোদ।”
+Rafi (warm dignified Bengali): “প্রতিটি মানুষের জীবনে সত্য আর সম্মানের জয় হোক।”
+Name this output: 358
+
+--------------------------------------------------------------------------------
+CLIP_359 | Act 6 | Sc 36
+REF_IMAGES: CHAR_01 — RAFI.png; CHAR_02 — MIM.png; CHAR_04 — ARIF.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Warm sunset glow illuminating the open peaceful balcony overlooking the quiet neighborhood at five-fifty-five PM. Turning warmly toward the camera with serene welcoming smiles—the thirty-year-old man in pastel mint-green casual shirt, twenty-seven-year-old woman in golden-peach cotton sari, and thirty-four-year-old man in cream shirt—they greet viewers graciously. Medium three-shot facing camera warmly, soft evening birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafi (warm gracious Bengali): “ভালোবাসা ও ত্যাগের এই গল্পটি আপনার কেমন লাগল কমেন্টে অবশ্যই জানাবেন।”
+Mim (warm smiling Bengali): “ভিডিওটি ভালো লাগলে একটি লাইক দিয়ে প্রিয়জনদের সাথে শেয়ার করবেন।”
+Name this output: 359
+
+--------------------------------------------------------------------------------
+CLIP_360 | Act 6 | Sc 36
+REF_IMAGES: CHAR_04 — ARIF.png; CHAR_01 — RAFI.png; CHAR_02 — MIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Glowing golden sunset sky warming the serene veranda and rooftop greenery at six PM closing beat. Smiling peacefully side-by-side waving gently toward the lens before slow warm golden fade—the thirty-four-year-old man in relaxed cream casual shirt, thirty-year-old man in pastel mint-green casual shirt, and twenty-seven-year-old woman in golden-peach cotton sari—close an unforgettable dignified story. Steady wide closing three-shot, peaceful evening stillness, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Arif (warm inviting Bengali): “এমন আরও হৃদয়ছোঁয়া পারিবারিক গল্প দেখতে চ্যানেলটি সাবস্ক্রাইব করে পাশে থাকুন।”
+Rafi (gracious warm Bengali): “সবাই ভালো থাকবেন, সুস্থ থাকবেন, পরের গল্পে আবার দেখা হবে।”
+Name this output: 360
