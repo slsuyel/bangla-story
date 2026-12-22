@@ -1,4 +1,4 @@
-================================================================================
+﻿================================================================================
 STAGE 5: VIDEO GENERATION PROMPTS — STORY 04 BATCH 1 (CLIPS 001–060)
 ================================================================================
 Story: দুই স্ত্রী মুখোমুখি, শত্রুতা না করে একসাথে প্রতারক স্বামীর মুখোশ খুলল
@@ -107,7 +107,7 @@ REF_IMAGES: CHAR_04 — RASHID.png; CHAR_01 — SABINA.png; CHAR_02 — RIYA.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
-Realistic live-action cinematic drama, 16:9. Living room beside the glass center table in late-afternoon sun, fourth figure out of frame. Setting the plain fruit bag on the table, the forty-two-year-old mustached man in olive-green shirt wears an exaggerated welcoming smile facing the twenty-seven-year-old woman in pastel-lavender before the twenty-eight-year-old woman in teal-green sari rises from the sofa protesting sharply. Medium three-shot, quiet room air, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Realistic live-action cinematic drama, 16:9. Living room beside the glass center table in late-afternoon sun. Setting the plain fruit bag on the table, the forty-two-year-old mustached man in olive-green shirt wears an exaggerated welcoming smile facing the twenty-seven-year-old woman in pastel-lavender before the twenty-eight-year-old woman in teal-green sari rises from the sofa protesting sharply. Medium three-shot, quiet room air, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
 Rashid (glib smooth Bengali): “আরে ভাবি রাগ কোরো না, সাবিনা আমার চাচাতো বোন তো!”
 Sabina (shocked indignant Bengali): “কী বললেন ভাইসাব, আমি আপনার কবে থেকে বোন হলাম!”
@@ -143,7 +143,7 @@ REF_IMAGES: CHAR_01 — SABINA.png; CHAR_04 — RASHID.png; CHAR_03 — MAHMUD.p
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
-Realistic live-action cinematic drama, 16:9. Living room sofa area bathed in late-afternoon light, fourth speaker near kitchen out of view. Overhearing the lie across the room, the twenty-eight-year-old woman in teal-green sari clutches her brown cloth bag with glistening watery eyes while the forty-two-year-old mustached man in olive-green shirt waves a quieting hand beside the nervous thirty-four-year-old man in sky-blue check shirt and glasses. Medium three-shot, hushed tense room, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Realistic live-action cinematic drama, 16:9. Living room sofa area bathed in late-afternoon light. Overhearing the lie across the room, the twenty-eight-year-old woman in teal-green sari clutches her brown cloth bag with glistening watery eyes while the forty-two-year-old mustached man in olive-green shirt waves a quieting hand beside the nervous thirty-four-year-old man in sky-blue check shirt and glasses. Medium three-shot, hushed tense room, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
 Sabina (hurt trembling Bengali): “ছি মাহমুদ, নিজের স্ত্রীর নামে এমন মিথ্যা কথা মুখে আনলে!”
 Rashid (dismissive low Bengali): “আরে চুপ থাকো না, দুই দিনের মধ্যে গ্রামে ফিরেই তো যাবে।”
@@ -179,7 +179,7 @@ REF_IMAGES: CHAR_04 — RASHID.png; CHAR_02 — RIYA.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
-Realistic live-action cinematic drama, 16:9. Dining corner in warm late-afternoon light, keeping other guests outside framing. Leaning lightly over the dining chair with a coaxing smile, the forty-two-year-old mustached man in dark olive-green shirt speaks smoothly to the twenty-seven-year-old woman in pastel-lavender salwar kameez who nods thoughtfully touching the edge of her navy-black receipt folder tucked under her arm. Medium two-shot, quiet afternoon air, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Realistic live-action cinematic drama, 16:9. Dining corner in warm late-afternoon light. Leaning lightly over the dining chair with a coaxing smile, the forty-two-year-old mustached man in dark olive-green shirt speaks smoothly to the twenty-seven-year-old woman in pastel-lavender salwar kameez who nods thoughtfully touching the edge of her navy-black receipt folder tucked under her arm. Medium two-shot, quiet afternoon air, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
 Rashid (cunning polite Bengali): “ভাবি, আগে দেওয়া আট লাখের মূল রসিদ আর ছাড়পত্র কাল দিয়ো তো।”
 Riya (calm trusting Bengali): “হ্যাঁ, গত সপ্তাহে টাকা দিয়েই দিয়েছি, কাল কাগজ সই করব।”
@@ -239,7 +239,7 @@ REF_IMAGES: CHAR_04 — RASHID.png; CHAR_03 — MAHMUD.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
-Realistic live-action cinematic drama, 16:9. Narrow apartment corridor leading to guestroom door in dimming 5:25 PM light. Pulling the thirty-four-year-old man in sky-blue check shirt and glasses aside by the railing, the forty-two-year-old mustached man in dark olive-green shirt whispers urgently as a faint silhouette in pastel-lavender slips quietly past the distant hallway corner unseen. Medium two-shot, faint corridor echo, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Realistic live-action cinematic drama, 16:9. Narrow apartment corridor leading to guestroom door in dimming 5:25 PM light. Pulling the thirty-four-year-old man in sky-blue check shirt and glasses aside by the railing, the forty-two-year-old mustached man in dark olive-green shirt whispers urgently glancing cautiously down the silent hallway. Medium two-shot, faint corridor echo, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
 Rashid (urgent scheming Bengali): “সাবিনা জেদি মেয়ে, ওর হাত থেকে দলিলটা আজই নিতে হবে।”
 Mahmud (calculating low Bengali): “আর রিয়ার ছাড়পত্রে সই নিলে আট লাখ নিয়ে প্রশ্ন তুলবে না।”
@@ -431,7 +431,7 @@ REF_IMAGES: CHAR_01 — SABINA.png; CHAR_02 — RIYA.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
-Realistic live-action cinematic drama, 16:9. Slightly ajar guestroom doorway looking cleanly down the dim hallway into the lit master bedroom dresser area, a distant wedding photo frame angled out of focus with zero readable faces. Standing silently in her teal-green cotton sari gripping the door edge, the twenty-eight-year-old woman stares toward the distant ornate panjabi visible beside the lamp while inside the twenty-seven-year-old wife in pastel-lavender speaks sorrowfully to herself beside the wardrobe. Medium two-shot via open corridor line, soft night stillness, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Realistic live-action cinematic drama, 16:9. Inside the softly lit master bedroom beside the wooden wardrobe and dresser at 8:28 PM, a blurred angled wedding frame on the dresser showing no readable faces or details. Stepping quietly just inside the bedroom doorway in her teal-green cotton sari, the twenty-eight-year-old woman stares shocked at the embroidered panjabi draped beside the dresser lamp while across the same bedroom the twenty-seven-year-old wife in pastel-lavender salwar kameez stands beside the wooden wardrobe speaking sorrowfully with her back partly turned. Medium two-shot inside one bedroom, quiet night stillness, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
 Sabina (heartbroken hushed Bengali): “ওই ফ্রেমের পাঞ্জাবি তো আমি নিজে হাতে মাহমুদকে কিনে দিয়েছিলাম!”
 Riya (bitter heavy Bengali): “সব গয়না আর জমানো টাকা তো এই মানুষটার হাতেই!”
