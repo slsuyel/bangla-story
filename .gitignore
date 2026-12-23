@@ -9,3 +9,5 @@ videos/
 *.webm
 *.avi
 *.zip
+config.bat
+node_modules
