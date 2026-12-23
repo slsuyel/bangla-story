@@ -1,0 +1,726 @@
+================================================================================
+STAGE 5: VIDEO GENERATION PROMPTS — STORY 05 BATCH 2 (CLIPS 061–120)
+================================================================================
+Story: বিচ্ছেদের ২০ বছর পর হাসপাতালের ওয়ার্ডে দেখা বাবা-মায়ের—বাবার চিকিৎসার বেনামি টাকা কে পাঠাচ্ছিল?
+Model: Google Flow (Omni 1.2 Flash) | 360p | 10s | 16:9
+Strict Locks: Max 4 Permanent Refs Storywide | Max 3 REF_IMAGES/Clip | Zero Text | 25+ Cast
+
+--------------------------------------------------------------------------------
+CLIP_061 | Act 3 | Sc 08
+REF_IMAGES: CHAR_02 — FARIDA.png; CHAR_03 — NAIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Quiet sunlit hospital corridor near the cabin wall at nine-twenty AM. Handing the stainless-steel tiffin carrier gently to her twenty-five-year-old son in light olive-beige cotton shirt and dark trousers in her deep sea-green sari with thin golden border and navy cloth bag, the forty-nine-year-old mother steps back gracefully only for her son to insist she remain close. Medium two-shot, subtle metal tiffin clink, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Farida (gentle modest Bengali): “নাঈম, তুই ভেতরে গিয়ে ওনাকে খাইয়ে দে, আমি নিচে থাকছি।”
+Naim (determined reassuring Bengali): “কোথাও যাবে না মা, আজ বাবার কাছ থেকেই চিঠির কথা জানব।”
+Name this output: 061
+
+--------------------------------------------------------------------------------
+CLIP_062 | Act 3 | Sc 08
+REF_IMAGES: CHAR_04 — RUBINA.png; CHAR_03 — NAIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Hospital private cabin closed door at nine-twenty-five AM. Stepping briskly in front of the wooden door spreading one hand defensively in her deep copper-brown wide-bordered sari and gold glasses holding her black handbag, the fifty-two-year-old woman attempts to block entry while the twenty-five-year-old man in light olive-beige shirt stands squarely undeterred holding the steel tiffin carrier. Medium two-shot, tense hallway silence, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rubina (panicked loud Bengali): “ভেতরে যাওয়া যাবে না, এখন ডাক্তারের ভিজিটের সময় হয়ে গেছে!”
+Naim (calm unyielding Bengali): “রাস্তা ছাড়ুন ফুফু, বাবার ছেলে হিসেবেই আমি ভেতরে ঢুকছি।”
+Name this output: 062
+
+--------------------------------------------------------------------------------
+CLIP_063 | Act 3 | Sc 08
+REF_IMAGES: CHAR_04 — RUBINA.png; CHAR_03 — NAIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bright cabin threshold as the wooden door stands cracked slightly open at nine-thirty AM. Stepping half aside reluctantly while slipping out an unintended anxious warning in her copper-brown sari and gold-rimmed glasses, the fifty-two-year-old aunt immediately catches the twenty-five-year-old man in light olive-beige shirt smiling thinly with sharp suspicion. Medium two-shot, quiet corridor murmur, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rubina (anxious suspicious Bengali): “যা, কিন্তু বাবার বাড়ির আলমারিতে গিয়ে কিছু খুঁজতে যাস না!”
+Naim (knowing sharp Bengali): “আলমারিতে কী আছে ফুফু? আপনিই তো রাস্তা দেখিয়ে দিলেন!”
+Name this output: 063
+
+--------------------------------------------------------------------------------
+CLIP_064 | Act 3 | Sc 08
+REF_IMAGES: CHAR_02 — FARIDA.png; CHAR_03 — NAIM.png; CHAR_04 — RUBINA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Hospital hallway extending toward the far elevator bank at nine-thirty-five AM. Opening the cabin door in light olive-beige shirt, the twenty-five-year-old man looks calmly back with the forty-nine-year-old mother in deep sea-green sari watching the fifty-two-year-old aunt in copper-brown sari hurrying swiftly down the hall pressing the elevator button in sudden panic. Medium wide three-shot, rapid footsteps retreating, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Farida (startled observant Bengali): “নাঈম, তোর ফুফু এত ব্যস্ত হয়ে কোথায় ছুটলেন বল তো!”
+Naim (urgent decisive Bengali): “উনি প্রমাণ সরাতে বাবার বাড়ি ছুটছেন, আমি ভেতরে দেখে আসছি!”
+Name this output: 064
+
+--------------------------------------------------------------------------------
+CLIP_065 | Act 3 | Sc 09
+REF_IMAGES: CHAR_01 — MAHBUB.png; CHAR_03 — NAIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit cream-walled private hospital cabin at ten AM. Setting the shiny steel tiffin carrier neatly onto the wooden side table beside the padded armchair in his light olive-beige cotton shirt, the twenty-five-year-old son stands directly before the fifty-five-year-old father seated in light slate-grey shirt, folded grey shawl, and light-tinted glasses. Medium two-shot, soft tiffin latch click, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mahbub (surprised warm Bengali): “নাঈম, আবার এসেছিস? তোর হাতে ওই গরম টিফিন কোথা থেকে এল?”
+Naim (soft direct Bengali): “মা রান্না করে এনেছেন আপনার জন্য, বাইরে বসে আছেন।”
+Name this output: 065
+
+--------------------------------------------------------------------------------
+CLIP_066 | Act 3 | Sc 09
+REF_IMAGES: CHAR_01 — MAHBUB.png; CHAR_03 — NAIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Hospital cabin window area bathed in crisp ten-oh-five AM sunlight. Pulling off his light-tinted glasses abruptly with wide astounded eyes in slate-grey cotton shirt, the fifty-five-year-old father trembles at the news of his ex-wife’s cooking while the twenty-five-year-old man in light olive-beige shirt drops a stunning truth about the old letters. Close-medium two-shot, quiet room stillness, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mahbub (stunned aching Bengali): “ফরিদা এনেছে! যে আমাকে চিঠি দিয়ে ছাড়ল, সে কেন আসবে?”
+Naim (serious revealing Bengali): “বাবা, কাল রাতে মা বলেছেন উনি আপনার চিঠি পেয়েছিলেন!”
+Name this output: 066
+
+--------------------------------------------------------------------------------
+CLIP_067 | Act 3 | Sc 09
+REF_IMAGES: CHAR_01 — MAHBUB.png; CHAR_03 — NAIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Hospital armchair beside sheer white window curtains at ten-ten AM. Gripping both padded wooden armrests rigidly with disbelief etched across his weathered face in slate-grey cotton shirt, the fifty-five-year-old man denies ever writing that letter just before his twenty-five-year-old son in light olive-beige shirt reveals who paid the anonymous medical fund. Medium two-shot, hushed dramatic silence, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mahbub (shocked truthful Bengali): “কী বলছিস! আমি জীবনে ফরিদাকে তাড়ানোর চিঠি লিখিনি নাঈম!”
+Naim (moved honest Bengali): “বেনামি ১ লাখও কেউ দেয়নি, মা সোনার বালা বেচে দিয়েছেন!”
+Name this output: 067
+
+--------------------------------------------------------------------------------
+CLIP_068 | Act 3 | Sc 09
+REF_IMAGES: CHAR_01 — MAHBUB.png; CHAR_03 — NAIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit private cabin armchair corner at ten-fifteen AM. Letting quiet tears roll freely down his cheeks holding his glasses in one trembling hand in slate-grey cotton shirt, the fifty-five-year-old father whispers in shattered remorse while the twenty-five-year-old son in olive-beige shirt leans closer connecting the forged deception cleanly. Close-medium two-shot, soft emotional breath, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mahbub (heartbroken weeping Bengali): “গয়না বেচে আমাকে বাঁচাল, আর আমি বিশ বছর ওকে ভুল বুঝলাম!”
+Naim (solemn firm Bengali): “ভুল বোঝা নয় বাবা, কেউ দুটো আলাদা চিঠি বানিয়েছিল।”
+Name this output: 068
+
+--------------------------------------------------------------------------------
+CLIP_069 | Act 3 | Sc 09
+REF_IMAGES: CHAR_01 — MAHBUB.png; CHAR_03 — NAIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Private hospital cabin interior at ten-twenty AM. Pushing upright from the cushioned armchair in sudden alarm clutching his grey cotton shawl in slate-grey shirt, the fifty-five-year-old father recalls where his old letter sits locked at home as the twenty-five-year-old man in light olive-beige shirt links Rubina’s hasty departure instantly. Medium two-shot, crisp chair shift, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mahbub (alarmed urgent Bengali): “আমার চিঠিটা বাড়ির কাঠের আলমারিতে আছে, কিন্তু রুবিনা ওদিকে গেল!”
+Naim (tense alert Bengali): “ফুফু তো একটু আগেই করিডোর থেকে তাড়াহুড়ো করে বেরিয়ে গেলেন!”
+Name this output: 069
+
+--------------------------------------------------------------------------------
+CLIP_070 | Act 3 | Sc 09
+REF_IMAGES: CHAR_01 — MAHBUB.png; CHAR_03 — NAIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Wooden armchair and side table bathed in clear daylight at ten-twenty-five AM. Reaching smoothly beneath a neatly folded cotton cushion beside him to pull out an old brass cupboard key and pressing it earnestly into his son’s palm in slate-grey shirt, the fifty-five-year-old man sends the twenty-five-year-old man in olive-beige shirt rushing off immediately. Close-medium two-shot, faint brass key jingle, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mahbub (urgent trembling Bengali): “এক্ষুনি বাড়ি যা, এই চাবিতে বড় আলমারির ওপরের ড্রয়ার খোল!”
+Naim (reassuring swift Bengali): “চিন্তা করবেন না বাবা, মায়ের টিফিন খেয়ে নিন, আমি যাচ্ছি।”
+Name this output: 070
+
+--------------------------------------------------------------------------------
+CLIP_071 | Act 3 | Sc 09
+REF_IMAGES: CHAR_03 — NAIM.png; CHAR_01 — MAHBUB.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Open doorway of the sunlit hospital cabin at ten-thirty AM. Gripping the brass key firmly inside his hand in light olive-beige cotton shirt pausing briefly as the fifty-five-year-old father in slate-grey shirt raises a cautionary hand from his armchair, the twenty-five-year-old son vows fearlessly to bring back the truth. Medium two-shot, quiet room tone, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mahbub (earnest cautious Bengali): “সাবধানে যাস নাঈম, রুবিনা যেন কোনোভাবেই ওই ফাইলটা সরাতে না পারে।”
+Naim (fearless resolved Bengali): “বিশ বছরের হিসাব আজ আমি নিজের হাতেই বের করে ছাড়ব বাবা।”
+Name this output: 071
+
+--------------------------------------------------------------------------------
+CLIP_072 | Act 3 | Sc 09
+REF_IMAGES: CHAR_01 — MAHBUB.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Quiet sunlit hospital cabin right after the doorway shuts smoothly at ten-thirty-five AM. Resting both hands tenderly atop the warm stainless-steel tiffin carrier on the side table and dabbing wet cheeks gently in his light slate-grey cotton shirt without his glasses, the fifty-five-year-old man whispers softly in grateful prayer. Close portrait shot, quiet indoor stillness, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mahbub (soft tearful Bengali): “ফরিদা, বিশ বছর পরও তোমার রান্নার ঘ্রাণ ঘরে এল আজ!”
+Mahbub (humble prayerful Bengali): “হে আল্লাহ, শেষ বয়সের সব অন্ধকার এবার আলো করে দাও।”
+Name this output: 072
+
+--------------------------------------------------------------------------------
+CLIP_073 | Act 3 | Sc 10
+REF_IMAGES: CHAR_04 — RUBINA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Quiet study corner inside Mahbub’s modest old home beside an open tall wooden cupboard under bright one PM afternoon window rays. Rummaging frantically through stacked old unlabelled papers inside the cupboard in her deep copper-brown wide-bordered sari and gold-rimmed glasses with her black leather handbag nearby, the fifty-two-year-old woman mutters nervously searching for an envelope. Close-medium shot, crisp paper rustle, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rubina (frantic hurried Bengali): “কই গেল নীল খামটা, আজ ওই ফাইলটা সরাতেই হবে আমাকে!”
+Rubina (fearful muttering Bengali): “লেখা ধরে ফেললে আমার এত বছরের খেলা শেষ হয়ে যাবে!”
+Name this output: 073
+
+--------------------------------------------------------------------------------
+CLIP_074 | Act 3 | Sc 10
+REF_IMAGES: CHAR_03 — NAIM.png; CHAR_04 — RUBINA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Study doorway opening directly toward the tall wooden cupboard at one-oh-five PM. Pushing the wooden room door wide open holding the brass key in his light olive-beige shirt, the twenty-five-year-old man catches the fifty-two-year-old aunt in copper-brown sari freezing guiltily beside the open cupboard inventing a hasty lie. Medium two-shot, firm wooden door creak, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Naim (sharp accusing Bengali): “ফুফু, বাবার অনুমতি ছাড়া এই আলমারি ঘাঁটছেন কেন আপনি!”
+Rubina (flustered lying Bengali): “আরে নাঈম তুই! তোর বাবার চিকিৎসার কাগজ খুঁজছিলাম রে।”
+Name this output: 074
+
+--------------------------------------------------------------------------------
+CLIP_075 | Act 3 | Sc 10
+REF_IMAGES: CHAR_04 — RUBINA.png; CHAR_03 — NAIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Tall wooden cupboard inside the sunlit afternoon room at one-ten PM. Slipping a faded plain blue unlabelled envelope swiftly behind the drape of her copper-brown sari edge with darting guilty eyes behind gold glasses, the fifty-two-year-old woman tries to brush past, only for the twenty-five-year-old man in light olive-beige shirt to spot it instantly. Medium two-shot, rustle of cotton sari, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Naim (commanding stern Bengali): “আঁচলের নিচে কী লুকাচ্ছেন ফুফু, নীল খামটা আমাকে দিন!”
+Rubina (defensive snappy Bengali): “কিছুই না, পুরোনো অপ্রয়োজনীয় কাগজ, তোর দেখার দরকার নেই এটা।”
+Name this output: 075
+
+--------------------------------------------------------------------------------
+CLIP_076 | Act 3 | Sc 10
+REF_IMAGES: CHAR_03 — NAIM.png; CHAR_04 — RUBINA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Wooden cupboard corner illuminated by afternoon daylight at one-fifteen PM. Stepping calmly closer in his light olive-beige cotton shirt and pulling the unlabelled plain blue envelope and folder cleanly from her hand without rough force, the twenty-five-year-old nephew holds them safely out of reach while the fifty-two-year-old aunt in copper-brown sari fumes angrily. Medium two-shot, crisp paper pull, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Naim (cool determined Bengali): “অপ্রয়োজনীয় হলে এত গোপনে পালাচ্ছিলেন কেন, আমাকে দেখতে দিন।”
+Rubina (indignant angry Bengali): “বেয়াদবি করিস না নাঈম, আমি ফুফু, জিনিসটা ফেরত দে বলছি!”
+Name this output: 076
+
+--------------------------------------------------------------------------------
+CLIP_077 | Act 3 | Sc 10
+REF_IMAGES: CHAR_03 — NAIM.png; CHAR_04 — RUBINA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Study table beside the bookshelf at one-twenty PM. Turning over the blank-backed aged sheet from the blue envelope angled away from camera with triumphant cold focus in his light olive-beige shirt, the twenty-five-year-old man declares his discovery while the fifty-two-year-old woman in copper-brown sari spits bitter blame against his mother. Medium two-shot, quiet house stillness, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Naim (triumphant stern Bengali): “পাওয়া গেছে! এই চিঠির কথা মা আজই আমাকে বলছিলেন!”
+Rubina (spiteful bitter Bengali): “তোর মা কি সাধু? ওই চিঠি দিয়ে মা নিজেই ভেঙেছিল!”
+Name this output: 077
+
+--------------------------------------------------------------------------------
+CLIP_078 | Act 3 | Sc 10
+REF_IMAGES: CHAR_04 — RUBINA.png; CHAR_03 — NAIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Side shelf next to the open wooden cupboard at one-twenty-five PM. Reaching hurriedly for a plain red household ledger notebook beside the cupboard to shove it inside her black handbag in her copper-brown sari, the fifty-two-year-old aunt freezes as the twenty-five-year-old man in olive-beige shirt stops the notebook firmly. Medium two-shot, crisp cloth bag zip noise, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Naim (alert sharp Bengali): “লাল খাতাটাও ছাড়ুন ফুফু, ওতে আপনার হাতের লেখা আছে!”
+Rubina (defensive flustered Bengali): “আমার খাতা আমি নিচ্ছি, তোর আপত্তি করার কী আছে!”
+Name this output: 078
+
+--------------------------------------------------------------------------------
+CLIP_079 | Act 3 | Sc 10
+REF_IMAGES: CHAR_03 — NAIM.png; CHAR_04 — RUBINA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Room doorway framed by sunlit walls at one-thirty PM. Holding the blank closed red ledger notebook and plain blue envelope tucked tightly against his chest in his light olive-beige cotton shirt, the twenty-five-year-old young man pivots toward the door unmoved by the angry threats of the fifty-two-year-old woman in copper-brown sari. Medium two-shot, steady footsteps, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Naim (resolute unyielding Bengali): “লেখা না মিলিয়ে একটা কাগজও নিতে দেব না আপনাকে।”
+Rubina (furious ominous Bengali): “বড়দের অপমান করছিস নাঈম, এর ফল তোর ভালো হবে না!”
+Name this output: 079
+
+--------------------------------------------------------------------------------
+CLIP_080 | Act 3 | Sc 10
+REF_IMAGES: CHAR_03 — NAIM.png; CHAR_04 — RUBINA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Old study room as the wooden door closes crisply at one-thirty-five PM. Delivering one sharp parting look before stepping cleanly out in his light olive-beige shirt, the twenty-five-year-old man leaves the fifty-two-year-old aunt in copper-brown sari sinking anxiously into a wooden chair pressing her temples beneath gold-rimmed glasses. Medium two-shot, door latch click, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Naim (firm calm Bengali): “সত্যিটা কার সামনে কেমন হয়, আজ বিকেলেই হাসপাতালে দেখা যাবে।”
+Rubina (panicked muttered Bengali): “ছেলেটা তো দুই চিঠিই হাতে পেয়ে গেল, এখন আমি কী উপায় করি!”
+Name this output: 080
+
+--------------------------------------------------------------------------------
+CLIP_081 | Act 3 | Sc 11
+REF_IMAGES: CHAR_03 — NAIM.png; CHAR_02 — FARIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Wooden table beside the black sewing machine in Farida’s sunlit home at two-thirty PM. Laying two aged folded sheets face-down angled completely away from camera beside a closed red ledger in his olive-beige shirt, the twenty-five-year-old man invites the forty-nine-year-old mother in deep sea-green sari to inspect them closely in astonished realization. Close-medium two-shot, quiet house clock tick, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Naim (earnest eager Bengali): “মা, বাবার চিঠি আর তোমার রাখা চিঠি, দুটোই সামনে দেখো।”
+Farida (stunned amazed Bengali): “একি নাঈম, দুটো চিঠির কাগজ আর কলমের কালি তো একই!”
+Name this output: 081
+
+--------------------------------------------------------------------------------
+CLIP_082 | Act 3 | Sc 11
+REF_IMAGES: CHAR_03 — NAIM.png; CHAR_02 — FARIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Tabletop inside the quiet afternoon living room at two-thirty-five PM. Opening the red ledger with blank back facing the camera alongside the two aged pages in his light olive-beige shirt, the twenty-five-year-old man points excitedly at the matched strokes while the forty-nine-year-old mother in sea-green sari gasps in stunned horror. Close-medium two-shot, crisp page turn, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Naim (excited shocked Bengali): “দেখো মা, তিন জায়গাতেই অক্ষরের নিচে বাঁকা দাগ একদম এক!”
+Farida (horrified incredulous Bengali): “মানে! এই দুটো চিঠিই কি রুবিনা আপা নিজে লিখেছিলেন?”
+Name this output: 082
+
+--------------------------------------------------------------------------------
+CLIP_083 | Act 3 | Sc 11
+REF_IMAGES: CHAR_02 — FARIDA.png; CHAR_03 — NAIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit sewing room beside the table at two-forty PM. Pressing trembling fingers slowly to her parted lips in shattered comprehension wearing her deep sea-green sari with thin gold border, the forty-nine-year-old woman realizes the full cruel trick while the twenty-five-year-old son in olive-beige shirt speaks coldly of the greedy motive. Medium two-shot, quiet afternoon breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Farida (shattered grieving Bengali): “আমাকে লিখলেন মাহবুব চান না, মাহবুবকে লিখলেন আমি পালিয়েছি!”
+Naim (indignant sharp Bengali): “সব করেছেন গ্রামের ভিটা আর বাবার টাকা ছেলের নামে নিতে!”
+Name this output: 083
+
+--------------------------------------------------------------------------------
+CLIP_084 | Act 3 | Sc 11
+REF_IMAGES: CHAR_03 — NAIM.png; CHAR_02 — FARIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Living room table bathed in warm afternoon daylight at two-forty-five PM. Lifting a crisp unlabelled white bank-draft envelope off the table in his light olive-beige shirt and presenting it warmly to the forty-nine-year-old mother in deep sea-green sari, the twenty-five-year-old son brings a misty look of proud surprise to her eyes. Close-medium two-shot, soft paper envelope slide, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Naim (earnest generous Bengali): “মা, আমার জমানো ৫০ হাজার আর তোমার মিলে বাকি ৮০ হাজার জোগাড়।”
+Farida (moved touched Bengali): “তুই সত্যিই বাবার বাকি চিকিৎসার দায়িত্ব নিচ্ছিস নাঈম?”
+Name this output: 084
+
+--------------------------------------------------------------------------------
+CLIP_085 | Act 3 | Sc 11
+REF_IMAGES: CHAR_03 — NAIM.png; CHAR_02 — FARIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Modest sunlit home interior beside the sewing machine at two-fifty PM. Clenching one fist steadily and looking straight ahead toward the camera with poised heartfelt conviction in his light olive-beige cotton shirt, the twenty-five-year-old man speaks warmly as the forty-nine-year-old mother in sea-green sari stands fiercely resolute beside him. Medium two-shot, quiet room stillness, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Naim (resolute warm Bengali): “মিথ্যা একদিন ভাঙেই, শেষ দেখতে লাইক ও সাবস্ক্রাইব করে পাশে থাকুন।”
+Farida (steadfast courageous Bengali): “চল বাবা, বিকেলেই হাসপাতালে গিয়ে ফুফুর সব নাটক শেষ করি।”
+Name this output: 085
+
+--------------------------------------------------------------------------------
+CLIP_086 | Act 3 | Sc 11
+REF_IMAGES: CHAR_02 — FARIDA.png; CHAR_03 — NAIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Home front doorway beside the wooden cupboard at two-fifty-five PM. Tucking the plain blue envelope, red ledger, and white bank-draft envelope neatly inside her navy cloth shoulder bag in her deep sea-green sari, the forty-nine-year-old mother stands tall with quiet courage as the twenty-five-year-old son in olive-beige shirt nods firmly. Medium two-shot, neat bag zipper zip, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Farida (dignified brave Bengali): “বিশ বছর মুখ বুজে সয়েছি, আজ আর কোনো অন্যায়ের সামনে চুপ থাকব না।”
+Naim (supportive resolute Bengali): “মা, আজ তুমিও আমার সাথে বাবার কেবিনে সরাসরি ঢুকবে।”
+Name this output: 086
+
+--------------------------------------------------------------------------------
+CLIP_087 | Act 3 | Sc 11
+REF_IMAGES: CHAR_03 — NAIM.png; CHAR_02 — FARIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Quiet sunlit hallway near Farida’s front door at three PM. Pausing warmly and placing one gentle respectful hand upon his mother’s shoulder in his light olive-beige cotton shirt, the twenty-five-year-old son speaks in deep gratitude while the forty-nine-year-old mother in deep sea-green sari smiles tenderly through damp eyes. Close-medium two-shot, warm afternoon stillness, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Naim (reverent tender Bengali): “আজ বুঝলাম, তুমি কত বড় মন নিয়ে বেঁচে ছিলে মা।”
+Farida (serene wise Bengali): “সত্য জয়ী হলে সব পুরোনো কষ্ট সার্থক হয়ে যায় রে।”
+Name this output: 087
+
+--------------------------------------------------------------------------------
+CLIP_088 | Act 3 | Sc 11
+REF_IMAGES: CHAR_02 — FARIDA.png; CHAR_03 — NAIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Front threshold as the indoor ceiling light clicks off cleanly into bright afternoon outdoor glare at three-oh-five PM. Stepping out side by side with unified purpose—the forty-nine-year-old mother in deep sea-green cotton sari with navy bag and the twenty-five-year-old son in olive-beige shirt—both walk determinedly toward justice. Medium two-shot, crisp light switch click, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Farida (urgent calm Bengali): “চল, তোর বাবা একা ওয়ার্ডে বসে আছেন, দেরি করা ঠিক হবে না।”
+Naim (decisive steady Bengali): “আজ হাসপাতালের ঘরেই বিশ বছরের সব হিসাব চুকিয়ে দেব মা।”
+Name this output: 088
+
+--------------------------------------------------------------------------------
+CLIP_089 | Act 4 | Sc 12
+REF_IMAGES: CHAR_04 — RUBINA.png; CHAR_02 — FARIDA.png; CHAR_03 — NAIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Quiet pale-green hospital corridor outside Mahbub’s private cabin at four-thirty PM. Tucking an unlit dark phone quickly into her handbag and stepping forward blocking the hall in her deep copper-brown sari and gold glasses, the fifty-two-year-old aunt snarls angrily as the forty-nine-year-old mother in sea-green sari and twenty-five-year-old son in olive-beige shirt meet her calmly. Medium three-shot, corridor echo, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rubina (hostile aggressive Bengali): “তোদের লজ্জা নেই ফরিদা, আবার নাটক করতে হাসপাতালে এলি!”
+Farida (composed fearless Bengali): “নাটক কে করেছে তা আজ ভাইয়ের সামনেই পরিষ্কার হবে আপা।”
+Name this output: 089
+
+--------------------------------------------------------------------------------
+CLIP_090 | Act 4 | Sc 12
+REF_IMAGES: CHAR_04 — RUBINA.png; CHAR_03 — NAIM.png; CHAR_02 — FARIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Hospital corridor bathed in late-afternoon window glow at four-thirty-five PM. Raising a warning finger sharply toward the forty-nine-year-old mother in deep sea-green sari while shouting loudly in her copper-brown sari and gold glasses, the fifty-two-year-old aunt gets sharply cut off by the twenty-five-year-old son in light olive-beige shirt stepping squarely between them. Medium three-shot, quiet hallway tension, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rubina (furious domineering Bengali): “ওই ভিটায় তোর অধিকার নেই, চুপচাপ সরে যা বলছি!”
+Naim (firm authoritative Bengali): “চিৎকার করে চুরি ঢাকা যাবে না, কেবিনের দরজা খুলুন ফুফু।”
+Name this output: 090
+
+--------------------------------------------------------------------------------
+CLIP_091 | Act 4 | Sc 12
+REF_IMAGES: CHAR_04 — RUBINA.png; CHAR_02 — FARIDA.png; CHAR_03 — NAIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Corridor beside the private cabin door at four-forty PM. Glancing nervously at the plain white envelope inside the twenty-five-year-old son’s hand in olive-beige shirt and dabbing perspiration softly in her copper-brown sari, the fifty-two-year-old aunt protests weakly until the forty-nine-year-old woman in sea-green sari answers with stinging truth. Medium three-shot, muted hall air, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rubina (sweating panicked Bengali): “তোর বাবার শরীর খারাপ, এখন ভেতরে গিয়ে ঝগড়া বাধাস না।”
+Farida (piercing dignified Bengali): “বিশ বছর আগে সংসার ভাঙার সময় ভাইয়ের কষ্ট দেখেননি কেন?”
+Name this output: 091
+
+--------------------------------------------------------------------------------
+CLIP_092 | Act 4 | Sc 12
+REF_IMAGES: CHAR_03 — NAIM.png; CHAR_04 — RUBINA.png; CHAR_02 — FARIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Closed door handle of the private hospital cabin at four-forty-five PM. Stepping smoothly past the fifty-two-year-old woman leaning against the wall in copper-brown sari and gripping the cabin door handle firmly in his olive-beige shirt beside the calm forty-nine-year-old mother in sea-green sari, the twenty-five-year-old son reveals the completed bank payment leaving his aunt stunned. Medium three-shot, crisp door handle turn, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Naim (calm triumphant Bengali): “বাবার বাকি ৮০ হাজার টাকা জমা দিয়েই ভেতরে যাচ্ছি ফুফু।”
+Rubina (shocked stammering Bengali): “তোরা টাকা দিয়েছিস মানে? এত টাকা পেলি কোথা থেকে!”
+Name this output: 092
+
+--------------------------------------------------------------------------------
+CLIP_093 | Act 4 | Sc 12
+REF_IMAGES: CHAR_02 — FARIDA.png; CHAR_03 — NAIM.png; CHAR_04 — RUBINA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Open threshold of the sunlit private cabin at four-forty-five PM. Answering with quiet unshakeable pride holding her worn navy cloth bag in deep sea-green cotton sari while the twenty-five-year-old son in olive-beige shirt gestures respectfully toward the cabin, the forty-nine-year-old mother watches the fifty-two-year-old aunt in copper-brown sari tighten her jaw bitterly. Medium three-shot, soft room breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Farida (dignified calm Bengali): “সৎ পথে রোজগার করলে কারো ভিটা হাতাতে হয় না আপা।”
+Naim (resolute steady Bengali): “ভেতরে চলুন ফুফু, আজ আপনার সামনেই চিঠির হিসাব হবে।”
+Name this output: 093
+
+--------------------------------------------------------------------------------
+CLIP_094 | Act 4 | Sc 12
+REF_IMAGES: CHAR_04 — RUBINA.png; CHAR_02 — FARIDA.png; CHAR_03 — NAIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Interior entryway of the softly lit cabin at four-fifty PM. Stepping reluctantly inside with a dark scowl behind gold-rimmed glasses in her copper-brown sari predicting her brother’s loyalty, the fifty-two-year-old aunt walks beside the forty-nine-year-old mother in sea-green sari and twenty-five-year-old son in olive-beige shirt who replies softly with serene conviction. Medium three-shot, quiet footsteps, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rubina (defiant bitter Bengali): “দেখা যাক মাহবুব কার কথা মানে, বোন নাকি অচেনা বউ!”
+Farida (serene resolute Bengali): “সত্যের সামনে কোনো মিথ্যাই বেশিক্ষণ দাঁড়াতে পারে না আপা।”
+Name this output: 094
+
+--------------------------------------------------------------------------------
+CLIP_095 | Act 4 | Sc 13
+REF_IMAGES: CHAR_01 — MAHBUB.png; CHAR_02 — FARIDA.png; CHAR_03 — NAIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Cream-walled hospital cabin bathed in warm golden late-afternoon light at four-fifty PM. Lifting his head immediately from the padded wooden armchair in light slate-grey cotton shirt, folded shawl, and light-tinted glasses seeing both his forty-nine-year-old ex-wife in deep sea-green sari and twenty-five-year-old son in olive-beige shirt enter holding papers, the fifty-five-year-old man sits upright in breathless hope. Medium three-shot, tense quiet cabin, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mahbub (anxious eager Bengali): “ফরিদা, নাঈম! তোমরা সবাই এসেছ, চিঠির উত্তর মিলল কি?”
+Naim (serious steady Bengali): “হ্যাঁ বাবা, দুটো চিঠি আর আসল লেখকের খাতাও এনেছি আজ।”
+Name this output: 095
+
+--------------------------------------------------------------------------------
+CLIP_096 | Act 4 | Sc 13
+REF_IMAGES: CHAR_04 — RUBINA.png; CHAR_01 — MAHBUB.png; CHAR_03 — NAIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Side table inside the softly glowing hospital cabin at four-fifty-five PM. Pacing restlessly near the door shouting frantic false accusations in her copper-brown sari and gold glasses while the twenty-five-year-old man in olive-beige shirt places the unlabelled closed red ledger and two blank-backed papers cleanly on the table, the fifty-two-year-old aunt is silenced sharply by the fifty-five-year-old father in slate-grey shirt. Medium three-shot, soft paper thud, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rubina (panicked loud Bengali): “ভাই, এদের কথায় কান দিস না, এরা বাড়ির দলিল চাইতে এসেছে!”
+Mahbub (stern firm Bengali): “চুপ কর আপা, আজ আমি নাঈমের সব প্রমাণ শুনতে চাই।”
+Name this output: 096
+
+--------------------------------------------------------------------------------
+CLIP_097 | Act 4 | Sc 13
+REF_IMAGES: CHAR_03 — NAIM.png; CHAR_01 — MAHBUB.png; CHAR_04 — RUBINA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Side table beside the cushioned cabin armchair in warm golden afternoon light at five PM. Holding the two blank-backed aged sheets angled away from camera right beside the red ledger in his olive-beige shirt explaining the matched pen strokes clearly, the twenty-five-year-old son stuns the fifty-five-year-old man in slate-grey shirt as the fifty-two-year-old aunt in copper-brown sari tenses rigidly by the doorway. Medium three-shot, intense cabin silence, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Naim (firm clear Bengali): “দেখুন বাবা, দুই চিঠির লেখাই ফুফুর খাতার সাথে হুবহু এক!”
+Mahbub (shocked stunned Bengali): “কী বলছিস! মানে আমি আর ফরিদা কেউই চিঠি লিখিনি?”
+Name this output: 097
+
+--------------------------------------------------------------------------------
+CLIP_098 | Act 4 | Sc 13
+REF_IMAGES: CHAR_02 — FARIDA.png; CHAR_04 — RUBINA.png; CHAR_01 — MAHBUB.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit cream cabin interior beside the sheer curtained window at five-oh-five PM. Confronting the fifty-two-year-old aunt squarely with twenty years of trembling heartbreak in her deep sea-green sari as the fifty-five-year-old man in slate-grey shirt watches his sister’s evasion sharply, the forty-nine-year-old mother demands why she destroyed their marriage while the aunt in copper-brown sari looks away evasively. Medium three-shot, heavy indoor stillness, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Farida (trembling pained Bengali): “বলেছিলেন মাহবুব আমাকে চান না, কেন করলেন এমন আপা!”
+Rubina (evasive irritable Bengali): “ওসব বাজে কথা রাখ, আমি অত পুরোনো লেখা মনে রাখিনি।”
+Name this output: 098
+
+--------------------------------------------------------------------------------
+CLIP_099 | Act 4 | Sc 13
+REF_IMAGES: CHAR_03 — NAIM.png; CHAR_01 — MAHBUB.png; CHAR_04 — RUBINA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Armchair and side table in warm five-ten PM golden sunlight. Presenting the blank-backed red ledger page angled away from camera in his light olive-beige shirt before his father, the twenty-five-year-old man reveals how his mother sold her gold bangles, causing the fifty-five-year-old father in slate-grey shirt to remove his tinted glasses and round fiercely on the fifty-two-year-old woman in copper-brown sari. Medium three-shot, crisp page flip, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Naim (earnest intense Bengali): “শুধু তাই নয় বাবা, মা বালা বেচে ১ লাখ দিয়েছেন।”
+Mahbub (outraged heartbroken Bengali): “ফরিদা গয়না বেচে বাঁচাল, আর তুই বললি ও লোভী!”
+Name this output: 099
+
+--------------------------------------------------------------------------------
+CLIP_100 | Act 4 | Sc 13
+REF_IMAGES: CHAR_04 — RUBINA.png; CHAR_01 — MAHBUB.png; CHAR_02 — FARIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Private hospital cabin bathed in dramatic golden late-day contrast at five-fifteen PM. Snapping in cornered arrogance and shouting her twenty-year greedy confession aloud in her copper-brown sari and gold glasses, the fifty-two-year-old aunt triggers an agonized thunderous cry of betrayal from the fifty-five-year-old man in slate-grey shirt while the forty-nine-year-old mother in sea-green sari stands frozen in silent tears. Medium three-shot, trembling room stillness, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rubina (arrogant furious Bengali): “হ্যাঁ, আমিই লিখেছি! ফরিদা থাকলে বাড়ি-জমির ভাগ আমি পেতাম না!”
+Mahbub (shattered outraged Bengali): “ছি আপা! সামান্য সম্পত্তির জন্য আমার বিশটা বছর শেষ করলি!”
+Name this output: 100
+
+--------------------------------------------------------------------------------
+CLIP_101 | Act 4 | Sc 13
+REF_IMAGES: CHAR_03 — NAIM.png; CHAR_04 — RUBINA.png; CHAR_02 — FARIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Quiet cabin corner near the wooden chair at five-twenty PM. Stepping boldly forward between the weeping forty-nine-year-old mother seated quietly in her deep sea-green sari and the shameless fifty-two-year-old aunt in copper-brown sari and gold glasses, the twenty-five-year-old son in olive-beige shirt condemns the twenty years of ruin with fierce quiet dignity. Medium three-shot, quiet sobbing, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Naim (righteous angry Bengali): “আপনি বাবার চোখ, সংসার আর আমার শৈশব, সব নষ্ট করেছেন!”
+Rubina (unrepentant cold Bengali): “যা বলেছি সত্যি বলেছি, কিন্তু তবু আমার কোনো আফসোস নেই।”
+Name this output: 101
+
+--------------------------------------------------------------------------------
+CLIP_102 | Act 4 | Sc 13
+REF_IMAGES: CHAR_01 — MAHBUB.png; CHAR_04 — RUBINA.png; CHAR_03 — NAIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit cabin doorway as deep golden evening light falls across the floor at five-twenty-five PM. Setting his light-tinted glasses down firmly on the side table and pointing steadily toward the open door in his slate-grey cotton shirt, the fifty-five-year-old father banishes his sister forever while the fifty-two-year-old woman in copper-brown sari snatches her handbag turning out under the watchful gaze of the twenty-five-year-old son in olive-beige shirt. Medium three-shot, sharp door click, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mahbub (commanding thundering Bengali): “আজ থেকে আমার কোনো বোন নেই, এক্ষুনি বেরিয়ে যা তুই!”
+Rubina (spiteful exiting Bengali): “দেখব কে পাশে থাকে শেষ বয়সে, চললাম আমি এখান থেকে!”
+Name this output: 102
+
+--------------------------------------------------------------------------------
+CLIP_103 | Act 4 | Sc 14
+REF_IMAGES: CHAR_03 — NAIM.png; CHAR_01 — MAHBUB.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Peaceful silent cabin after the doorway shuts at five-thirty PM. Stepping promptly beside the cushioned armchair placing a gentle calming hand over his father’s arm in his olive-beige shirt, the twenty-five-year-old son consoles the fifty-five-year-old father sinking heavily back in slate-grey cotton shirt and shawl filled with bitter twenty-year regret. Close-medium two-shot, quiet indoor breathing, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Naim (caring gentle Bengali): “উত্তেজিত হবেন না বাবা, আপনার চোখের বিশ্রাম খুব জরুরি এখন।”
+Mahbub (regretful heavy Bengali): “বোনের কথায় স্ত্রী আর ছেলেকে বিশ বছর ছাড়া থাকলাম রে!”
+Name this output: 103
+
+--------------------------------------------------------------------------------
+CLIP_104 | Act 4 | Sc 14
+REF_IMAGES: CHAR_02 — FARIDA.png; CHAR_01 — MAHBUB.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Side table beside Mahbub’s armchair in warm five-thirty-five PM window glow. Walking quietly up to the table opening the shiny steel tiffin carrier softly in her deep sea-green sari with thin gold border, the forty-nine-year-old mother urges him gently to eat while the fifty-five-year-old man in slate-grey cotton shirt bows his head in humble shame. Medium two-shot, soft steel lid lift, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Farida (compassionate soft Bengali): “যা গেছে ফিরবে না, এখন তাড়াতাড়ি খেয়ে সুস্থ হয়ে উঠুন।”
+Mahbub (ashamed choked Bengali): “কোন মুখে তোমার খাবার খাব আর কীভাবে ক্ষমা চাইব ফরিদা!”
+Name this output: 104
+
+--------------------------------------------------------------------------------
+CLIP_105 | Act 4 | Sc 14
+REF_IMAGES: CHAR_01 — MAHBUB.png; CHAR_02 — FARIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Warmly lit hospital armchair corner at five-forty PM. Pressing both palms together with a deeply bowed head asking forgiveness in his slate-grey cotton shirt, the fifty-five-year-old man feels the forty-nine-year-old woman in deep sea-green sari softly clasp his joined hands lowering them gently with forgiving tears in her gentle eyes. Close-medium two-shot, quiet emotional stillness, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mahbub (humble pleading Bengali): “না জেনে বিশ বছর তোমাকে কষ্ট দিয়েছি, মাফ করে দাও।”
+Farida (forgiving tender Bengali): “আপনি নিজেও প্রতারণার শিকার ছিলেন, এতে আপনার দোষ নেই।”
+Name this output: 105
+
+--------------------------------------------------------------------------------
+CLIP_106 | Act 4 | Sc 14
+REF_IMAGES: CHAR_03 — NAIM.png; CHAR_01 — MAHBUB.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Cushioned cabin armchair in mellow late-afternoon light at five-forty-five PM. Stepping affectionately closer resting a warm steady palm atop his father’s shoulder in his light olive-beige shirt, the twenty-five-year-old son apologizes softly before the fifty-five-year-old father in slate-grey cotton shirt reaches up holding his son’s hand tightly in deep healing relief. Close-medium two-shot, quiet room air, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Naim (remorseful respectful Bengali): “ক্ষমা আমার চাওয়া উচিত, না জেনে আপনার প্রতি ঘৃণা পুষেছি।”
+Mahbub (loving comforting Bengali): “না বাবা, তোর দোষ নেই, মিথ্যা চিঠি শুনেই তুই ভেবেছিলি।”
+Name this output: 106
+
+--------------------------------------------------------------------------------
+CLIP_107 | Act 4 | Sc 14
+REF_IMAGES: CHAR_02 — FARIDA.png; CHAR_01 — MAHBUB.png; CHAR_03 — NAIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit cream cabin interior beside the sheer white curtains at five-fifty PM. Wiping happy tears from her cheek with a soft relieved smile in her deep sea-green sari pointing gently toward her twenty-five-year-old son in olive-beige shirt, the forty-nine-year-old mother brings a deeply moved look of gratitude to the fifty-five-year-old father seated in slate-grey shirt. Medium three-shot, gentle indoor quiet, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Farida (proud warm Bengali): “বাকি ৮০ হাজার নাঈম ওর জমানো টাকা থেকে জমা করেছে।”
+Mahbub (overwhelmed grateful Bengali): “ছেলে আর স্ত্রী মিলে জীবন বাঁচাল, এর চেয়ে বড় পাওয়া নেই!”
+Name this output: 107
+
+--------------------------------------------------------------------------------
+CLIP_108 | Act 4 | Sc 14
+REF_IMAGES: CHAR_03 — NAIM.png; CHAR_01 — MAHBUB.png; CHAR_02 — FARIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Side table inside the softly lit hospital cabin at five-fifty-five PM. Handing a clear glass of water smoothly to his father with a bright affectionate smile in his olive-beige shirt, the twenty-five-year-old son speaks cheerfully of heading home tomorrow while the fifty-five-year-old man in slate-grey shirt looks hopefully toward the forty-nine-year-old mother in sea-green sari. Medium three-shot, soft glass clink, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Naim (hopeful warm Bengali): “কাল শেষ চিকিৎসা হবে, তারপর আপনাকে সোজা বাড়ি নিয়ে যাব।”
+Mahbub (hopeful gentle Bengali): “ফরিদা, তুমি কি আর কখনো আমার পুরোনো বাড়িতে ফিরবে না?”
+Name this output: 108
+
+--------------------------------------------------------------------------------
+CLIP_109 | Act 4 | Sc 14
+REF_IMAGES: CHAR_02 — FARIDA.png; CHAR_03 — NAIM.png; CHAR_01 — MAHBUB.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Warm early evening light streaming softly across the private hospital cabin at six PM. Looking warmly at her twenty-five-year-old son in light olive-beige shirt who squeezes her hand lovingly, the forty-nine-year-old mother in deep sea-green sari nods peacefully in serene acceptance as the fifty-five-year-old father in slate-grey shirt beams through damp eyes. Medium three-shot, calm evening stillness, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Farida (graceful loving Bengali): “যেখানে ছেলে আর আপনার সম্মান, সেখান থেকে যাবই বা কোথায়!”
+Naim (joyful uniting Bengali): “বিশ বছর পর আবার তিনজন মিলে একসাথে শুরু করব বাবা।”
+Name this output: 109
+
+--------------------------------------------------------------------------------
+CLIP_110 | Act 4 | Sc 14
+REF_IMAGES: CHAR_01 — MAHBUB.png; CHAR_02 — FARIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Cushioned cabin armchair beside the side table at six-oh-five PM. Wiping joyful tears gently before resting back comfortably in his slate-grey cotton shirt, the fifty-five-year-old father watches tenderly as the forty-nine-year-old woman in deep sea-green cotton sari spoons warm homemade rice softly into a small bowl holding it toward him. Close-medium two-shot, soft spoon touch on steel, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mahbub (soft joyful Bengali): “এই দিনটার আশায় বিশ বছর একলা ঘরে কাটিয়েছি ফরিদা।”
+Farida (caring gentle Bengali): “পুরোনো কষ্ট ভুলে যান, এখন শুধু সুস্থ হয়ে ওঠার দিকে মন দিন।”
+Name this output: 110
+
+--------------------------------------------------------------------------------
+CLIP_111 | Act 4 | Sc 14
+REF_IMAGES: CHAR_03 — NAIM.png; CHAR_01 — MAHBUB.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Tidy wooden side table inside the hospital cabin at six-ten PM. Tucking the plain unlabelled white envelope smoothly into his pocket without holding any phone in his olive-beige shirt and straightening the table neatly, the twenty-five-year-old son smiles warmly while the fifty-five-year-old father in slate-grey cotton shirt glows with deep inner peace. Medium two-shot, quiet room air, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Naim (reassuring cheerful Bengali): “কাউন্টার থেকে সব কাগজ সেরেছি, কোনো চিন্তা রাখবেন না আর।”
+Mahbub (peaceful grateful Bengali): “ঘরে নতুন আলো ফিরে এল তোমাদের হাত ধরেই রে বাবা।”
+Name this output: 111
+
+--------------------------------------------------------------------------------
+CLIP_112 | Act 4 | Sc 14
+REF_IMAGES: CHAR_02 — FARIDA.png; CHAR_03 — NAIM.png; CHAR_01 — MAHBUB.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Golden sunset light filling the quiet hospital cabin softly through sheer white curtains at six-fifteen PM. Sitting warmly beside the armchair in her deep sea-green sari encouraging her recovering husband in slate-grey cotton shirt while the twenty-five-year-old son in olive-beige shirt stands smiling beside them both, all three share complete family peace. Medium three-shot, quiet dusk stillness, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Farida (warm serene Bengali): “তাড়াতাড়ি খেয়ে নিন, কাল সকাল থেকেই সুস্থ জীবনের শুরু।”
+Naim (content happy Bengali): “মা, আজ প্রথমবার মনে হচ্ছে আমাদের সংসারটা আবার পূর্ণ হলো।”
+Name this output: 112
+
+--------------------------------------------------------------------------------
+CLIP_113 | Act 4 | Sc 15
+REF_IMAGES: CHAR_01 — MAHBUB.png; CHAR_02 — FARIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit residential home balcony porch two weeks later at nine-thirty AM framed by green potted plants and a small wooden tea table. Sitting comfortably in a crisp cream-white cotton panjabi wearing ordinary thin clear-lens eyeglasses smiling brightly at the forty-nine-year-old mother in a bright maroon-gold bordered cotton sari, the fifty-five-year-old father enjoys clear healed vision. Medium two-shot, morning birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mahbub (joyful clear Bengali): “বিশ বছর পর নিজের চোখে তোমাদের স্পষ্ট দেখতে পাচ্ছি ফরিদা!”
+Farida (caring teasing Bengali): “তাড়াহুড়ো করবেন না, ডাক্তার কিন্তু রোদের ভেতর সাবধানে থাকতে বলেছেন।”
+Name this output: 113
+
+--------------------------------------------------------------------------------
+CLIP_114 | Act 4 | Sc 15
+REF_IMAGES: CHAR_03 — NAIM.png; CHAR_01 — MAHBUB.png; CHAR_02 — FARIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bright morning balcony porch bathed in warm golden sunbeams at nine-thirty-five AM. Stepping happily out onto the porch carrying a wooden tea tray wearing a crisp white-and-sky-blue check formal office shirt, black trousers, and shoulder backpack, the twenty-five-year-old man greets his father in cream-white panjabi and clear glasses beside the smiling mother in maroon-gold sari. Medium three-shot, faint porcelain teacup rattle, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Naim (cheerful affectionate Bengali): “মা, বাবার চা একটু কম মিষ্টি দিও, দোয়া কোরো বাবা।”
+Mahbub (proud blessing Bengali): “আমার দোয়া সবসময় সাথেই আছে, মন দিয়ে সৎভাবে কাজ কর।”
+Name this output: 114
+
+--------------------------------------------------------------------------------
+CLIP_115 | Act 4 | Sc 15
+REF_IMAGES: CHAR_02 — FARIDA.png; CHAR_03 — NAIM.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Green-potted sunlit veranda corner at nine-forty AM. Reaching gently upward to smooth the collar of her son’s crisp white-and-sky-blue check office shirt with glowing maternal pride in her bright maroon-gold bordered sari, the forty-nine-year-old mother smiles warmly as the twenty-five-year-old young man looks at his reunited parents in deep joy. Medium two-shot, gentle morning leaf rustle, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Farida (warm proud Bengali): “তোর অফিসে কোনো চিন্তা নেই, বাড়ির সব খেয়াল আমিই রাখছি এখন।”
+Naim (happy heartfelt Bengali): “তোমাদের দুজনকে একসাথে হাসতে দেখাই আমার জীবনের সবচেয়ে বড় প্রাপ্তি মা।”
+Name this output: 115
+
+--------------------------------------------------------------------------------
+CLIP_116 | Act 4 | Sc 15
+REF_IMAGES: CHAR_01 — MAHBUB.png; CHAR_02 — FARIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Small wooden tea table on the sunny balcony porch at nine-forty-five AM. Sliding an open neat velvet jewelry case holding two fresh gleaming plain gold bangles gently across the table in his cream-white panjabi and clear thin glasses, the fifty-five-year-old husband surprises the forty-nine-year-old woman in maroon-gold cotton sari into soft modest emotion. Close-medium two-shot, cheerful morning breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mahbub (affectionate tender Bengali): “নাঈমের বোনাস আর আমার পেনশনে তোমার বালা ফিরিয়ে আনলাম।”
+Farida (humble grateful Bengali): “গয়নার দরকার ছিল না, আপনাদের সুস্থ থাকাই আমার গয়না।”
+Name this output: 116
+
+--------------------------------------------------------------------------------
+CLIP_117 | Act 4 | Sc 15
+REF_IMAGES: CHAR_03 — NAIM.png; CHAR_02 — FARIDA.png; CHAR_01 — MAHBUB.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit balcony tea corner at nine-fifty AM. Gently helping slide the two simple gold bangles back onto his mother’s wrists in her bright maroon-gold sari while wearing his crisp white-and-sky-blue check office shirt, the twenty-five-year-old son beams joyfully beside the fifty-five-year-old father in cream-white panjabi and clear glasses nodding serenely. Medium three-shot, faint metallic chime of bangles, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Naim (loving playful Bengali): “মায়ের ত্যাগের কাছে এসব কিছুই না, তবু আমাদের ছোট্ট উপহার।”
+Mahbub (wise serene Bengali): “মিথ্যার জাল যত বড়ই হোক, সত্য আর ভালোবাসা শেষ পর্যন্ত জিতেই যায়।”
+Name this output: 117
+
+--------------------------------------------------------------------------------
+CLIP_118 | Act 4 | Sc 15
+REF_IMAGES: CHAR_02 — FARIDA.png; CHAR_01 — MAHBUB.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Morning sunlight streaming warmly onto two rattan porch chairs at nine-fifty-five AM. Passing a warm teacup cheerfully to her husband wearing her bright maroon-gold bordered sari and new gold bangles before sitting peacefully beside him, the forty-nine-year-old wife smiles softly as the fifty-five-year-old husband in cream-white panjabi and clear glasses raises his cup warmly. Medium two-shot, gentle morning breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Farida (peaceful heartfelt Bengali): “বিশ বছরের বিচ্ছেদ আমাদের আলাদা করলেও মন থেকে কখনো দূর করতে পারেনি।”
+Mahbub (devoted sincere Bengali): “বাকি জীবনটা সম্মানের সাথে তোমার পাশে থেকেই কাটাতে চাই ফরিদা।”
+Name this output: 118
+
+--------------------------------------------------------------------------------
+CLIP_119 | Act 4 | Sc 15
+REF_IMAGES: CHAR_03 — NAIM.png; CHAR_01 — MAHBUB.png; CHAR_02 — FARIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit balcony doorway opening toward the front courtyard at nine-fifty-five AM. Adjusting his black shoulder backpack over his white-and-sky-blue check formal office shirt and offering a bright cheerful wave goodbye to his smiling fifty-five-year-old father in cream-white panjabi and forty-nine-year-old mother in maroon-gold sari, the twenty-five-year-old son heads off happily to work. Medium three-shot, crisp morning bird chirps, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Naim (happy energetic Bengali): “আসছি মা, আসছি বাবা, সন্ধ্যায় একসাথে বাজার করতে যাব।”
+Mahbub (warm fond Bengali): “সাবধানে যাস বাবা, আমরা তোর অপেক্ষায় থাকব।”
+Name this output: 119
+
+--------------------------------------------------------------------------------
+CLIP_120 | Act 4 | Sc 15
+REF_IMAGES: CHAR_02 — FARIDA.png; CHAR_01 — MAHBUB.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Peaceful sunlit balcony framed by lush green potted plants in warm golden morning glow at ten AM. Sitting happily side by side in calm dignified serenity with teacups—the forty-nine-year-old mother in maroon-gold cotton sari and gold bangles beside the fifty-five-year-old father in cream-white panjabi and thin clear glasses looking warmly forward—both share a tranquil smile. Medium closing two-shot, soft morning breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Farida (warm reflective Bengali): “একটা সত্য শুধু দুটো মানুষ নয়, পুরো সংসারই বাঁচায়।”
+Mahbub (grateful inviting Bengali): “গল্পটি ভালো লাগলে লাইক ও সাবস্ক্রাইব করে সাথেই থাকবেন।”
+Name this output: 120

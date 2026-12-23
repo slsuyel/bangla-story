@@ -1,5 +1,11 @@
 # Video assets & archives (too large for git)
+video/
 videos/
+**/video/
 **/videos/
 *.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
 *.zip
