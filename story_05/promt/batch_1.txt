@@ -554,7 +554,7 @@ VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds,
 Realistic live-action cinematic drama, 16:9. Dimming hospital cabin interior with golden rays fading at five-twenty-five PM. Catching herself instantly after a brief startled blink behind gold-rimmed glasses in plum-purple sari, the fifty-two-year-old woman scolds sharply while the fifty-five-year-old father in slate-grey shirt and tinted glasses speaks gently of seeing his ex-wife earlier. Close-medium two-shot, quiet room tone, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
 Rubina (flustered sharp Bengali): “এতদিন পর খটকা কিসের? ও তো হাতে লেখা চিঠি রেখে পালিয়েছিল!”
-Mahbub (soft sympathetic Bengali): “সকালে বাইরে ওকে দেখে মনে হলো ও ভীষণ কষ্টে আছে।”
+Mahbub (soft sympathetic Bengali): “সকালে বাইরে ওর গলা শুনে মনে হলো ও ভীষণ কষ্টে আছে।”
 Name this output: 046
 
 --------------------------------------------------------------------------------

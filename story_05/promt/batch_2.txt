@@ -205,7 +205,7 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Study table beside the bookshelf at one-twenty PM. Turning over the blank-backed aged sheet from the blue envelope angled away from camera with triumphant cold focus in his light olive-beige shirt, the twenty-five-year-old man declares his discovery while the fifty-two-year-old woman in copper-brown sari spits bitter blame against his mother. Medium two-shot, quiet house stillness, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Naim (triumphant stern Bengali): “পাওয়া গেছে! এই চিঠির কথা মা আজই আমাকে বলছিলেন!”
+Naim (triumphant stern Bengali): “পাওয়া গেছে! এই চিঠির কথা মা কাল রাতেই আমাকে বলছিলেন!”
 Rubina (spiteful bitter Bengali): “তোর মা কি সাধু? ওই চিঠি দিয়ে মা নিজেই ভেঙেছিল!”
 Name this output: 077
 
@@ -242,7 +242,7 @@ VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds,
 Realistic live-action cinematic drama, 16:9. Old study room as the wooden door closes crisply at one-thirty-five PM. Delivering one sharp parting look before stepping cleanly out in his light olive-beige shirt, the twenty-five-year-old man leaves the fifty-two-year-old aunt in copper-brown sari sinking anxiously into a wooden chair pressing her temples beneath gold-rimmed glasses. Medium two-shot, door latch click, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
 Naim (firm calm Bengali): “সত্যিটা কার সামনে কেমন হয়, আজ বিকেলেই হাসপাতালে দেখা যাবে।”
-Rubina (panicked muttered Bengali): “ছেলেটা তো দুই চিঠিই হাতে পেয়ে গেল, এখন আমি কী উপায় করি!”
+Rubina (panicked muttered Bengali): “ছেলেটা তো চিঠি আর খাতা দুটোই হাতে পেয়ে গেল, এখন আমি কী উপায় করি!”
 Name this output: 080
 
 --------------------------------------------------------------------------------
@@ -289,7 +289,7 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Living room table bathed in warm afternoon daylight at two-forty-five PM. Lifting a crisp unlabelled white bank-draft envelope off the table in his light olive-beige shirt and presenting it warmly to the forty-nine-year-old mother in deep sea-green sari, the twenty-five-year-old son brings a misty look of proud surprise to her eyes. Close-medium two-shot, soft paper envelope slide, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Naim (earnest generous Bengali): “মা, আমার জমানো ৫০ হাজার আর তোমার মিলে বাকি ৮০ হাজার জোগাড়।”
+Naim (earnest generous Bengali): “মা, আমার জমানো ৫০ হাজার আর অফিসের অগ্রিম ৩০ হাজার মিলে বাকি ৮০ হাজার জোগাড়।”
 Farida (moved touched Bengali): “তুই সত্যিই বাবার বাকি চিকিৎসার দায়িত্ব নিচ্ছিস নাঈম?”
 Name this output: 084
 
@@ -565,7 +565,7 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Sunlit cream cabin interior beside the sheer white curtains at five-fifty PM. Wiping happy tears from her cheek with a soft relieved smile in her deep sea-green sari pointing gently toward her twenty-five-year-old son in olive-beige shirt, the forty-nine-year-old mother brings a deeply moved look of gratitude to the fifty-five-year-old father seated in slate-grey shirt. Medium three-shot, gentle indoor quiet, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Farida (proud warm Bengali): “বাকি ৮০ হাজার নাঈম ওর জমানো টাকা থেকে জমা করেছে।”
+Farida (proud warm Bengali): “বাকি ৮০ হাজার নাঈম নিজেই জোগাড় করে জমা করেছে।”
 Mahbub (overwhelmed grateful Bengali): “ছেলে আর স্ত্রী মিলে জীবন বাঁচাল, এর চেয়ে বড় পাওয়া নেই!”
 Name this output: 107
 
