@@ -1,4 +1,4 @@
-﻿================================================================================
+================================================================================
 STAGE 5: VIDEO GENERATION PROMPTS — BRISTY STORYTELLING BATCH 5 (CLIPS 241–300)
 ================================================================================
 Story: মায়ের নামে ৩ লাখ টাকা লোন তুলে ছেলে পালাল—কিস্তির দিন সবার সামনে অপমানের পর শেষ চালটা কী হলো!
@@ -181,7 +181,7 @@ PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
 Realistic live-action cinematic drama, 16:9. Living room floor at ten-twenty-two AM. Pulling out his unlit smartphone with visibly shaking fingers while holding its screen turned cleanly away from camera, a twenty-eight-year-old clean-shaven Bangladeshi man with neatly styled dark hair wearing a charcoal-gray blazer over a crisp white formal shirt, dark trousers and wristwatch dials the bank under a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp cream-khaki formal collared shirt, dark trousers and black wristwatch strict watch. Medium two-shot, quiet dialing clicks, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Sohel (forced resigned Bengali): “হ্যালো, আমার দেওয়া এক লাখ বিশের চেক ফ্রিজ আবেদন বাতিল করুন!”
+Sohel (resigned quiet Bengali): “হ্যালো, আমার দেওয়া এক লাখ বিশের চেক ফ্রিজ আবেদন বাতিল করুন!”
 Jabbar (strict watching Bengali): “আর বলুন এক্ষুনি আমাদের অফিসের অ্যাকাউন্টে টাকাটা ক্লিয়ার করতে!”
 Name this output: 255
 
@@ -191,9 +191,9 @@ REF_IMAGES: CHAR_02 — SOHEL.png; CHAR_03 — MITHILA.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
-Realistic live-action cinematic drama, 16:9. Same bright living room at ten-twenty-four AM. Speaking in a trembling forced voice into the unlit phone turned away while a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, long black hair in a half-up clip, tiny subtle nose stud, wearing a elegant dark navy-blue cotton salwar kameez with cream dupatta watches sharply, a twenty-eight-year-old clean-shaven Bangladeshi man with neatly styled dark hair wearing a charcoal-gray blazer over a crisp white formal shirt, dark trousers and wristwatch authorizes the instant bank release. Medium two-shot, nervous shaky voice, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Realistic live-action cinematic drama, 16:9. Same bright living room at ten-twenty-four AM. Speaking in a quiet hesitant voice into the unlit phone turned away while a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, long black hair in a half-up clip, tiny subtle nose stud, wearing a elegant dark navy-blue cotton salwar kameez with cream dupatta watches sharply, a twenty-eight-year-old clean-shaven Bangladeshi man with neatly styled dark hair wearing a charcoal-gray blazer over a crisp white formal shirt, dark trousers and wristwatch authorizes the instant bank release. Medium two-shot, nervous shaky voice, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
 Dialogue:
-Sohel (trembling forced Bengali): “হ্যাঁ, এক্ষুনি টাকাটা ক্লিয়ার করে দিন, কোনো আপত্তি নেই আমার!”
+Sohel (hesitant subdued Bengali): “হ্যাঁ, এক্ষুনি টাকাটা ক্লিয়ার করে দিন, কোনো আপত্তি নেই আমার!”
 Mithila (watchful waiting Bengali): “ভাই, আপনার ব্রাঞ্চ থেকে মেসেজ আসতে কতক্ষণ লাগবে এবার?”
 Name this output: 256
 
