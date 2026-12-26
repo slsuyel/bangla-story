@@ -1,0 +1,727 @@
+﻿================================================================================
+STAGE 5: VIDEO GENERATION PROMPTS — BRISTY STORYTELLING BATCH 6 (CLIPS 301–360)
+================================================================================
+Story: মায়ের নামে ৩ লাখ টাকা লোন তুলে ছেলে পালাল—কিস্তির দিন সবার সামনে অপমানের পর শেষ চালটা কী হলো!
+Model: Google Flow (Omni 1.2 Flash) | 360p | 10s | 16:9
+Strict Locks: Max 4 Permanent Refs Storywide | Max 3 REF_IMAGES/Clip | Zero Text | 25+ Cast
+
+--------------------------------------------------------------------------------
+CLIP_301 | Act 6 | Sc 31
+REF_IMAGES: CHAR_01 — JAHANARA.png; CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. One week later in bright nine AM sunlight on the cottage veranda. Threading vibrant spools onto the polished black sewing machine alongside a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari stitching neat colorful quilts, a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs works happily. Medium two-shot, gentle sewing treadle rhythm, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jahanara (warm guiding Bengali): “এই ফোড়টা একটু ঘন করে দে, শহরে পছন্দ করবে!”
+Mithila (cheerful active Bengali): “দেখুন আম্মা, আগের চেয়ে কাজ এখন অনেক দ্রুত হচ্ছে না?”
+Name this output: 301
+
+--------------------------------------------------------------------------------
+CLIP_302 | Act 6 | Sc 31
+REF_IMAGES: CHAR_01 — JAHANARA.png; CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same sunlit veranda beside stacked folded cotton cloth at nine-ten AM. Folding crisp bright cotton lengths smoothly beside a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs whose eyes shine with quiet pride, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari smiles naturally. Medium two-shot, crisp cotton fabric fold, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jahanara (admiring warm Bengali): “এক সপ্তাহেই তুই তো পাকা কারিগর হয়ে গেলি রে বউমা!”
+Mithila (joyful proud Bengali): “সবই তো আপনার হাতের শেখা আর ধৈর্যের ফল আম্মা।”
+Name this output: 302
+
+--------------------------------------------------------------------------------
+CLIP_303 | Act 6 | Sc 31
+REF_IMAGES: CHAR_03 — MITHILA.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Veranda wooden stool beside a closed unlabelled account ledger facing away from camera at nine-twenty AM. Reviewing weekly fabric tallies smoothly beside a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari nods cheerfully. Medium two-shot, gentle page turn, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mithila (focused upbeat Bengali): “দশ হাজারের মধ্যে চার হাজারের কাপড়-সুতা কিনেছি, বাকি ছয় হাজার জমা!”
+Jahanara (proud approving Bengali): “অল্প পুঁজিতে এমন হিসাব করে চললেই আমাদের ব্যবসা দাঁড়িয়ে যাবে মা।”
+Name this output: 303
+
+--------------------------------------------------------------------------------
+CLIP_304 | Act 6 | Sc 31
+REF_IMAGES: CHAR_04 — JABBAR.png; CHAR_03 — MITHILA.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bamboo courtyard gate opening into nine-thirty AM sunshine. Striding cheerfully in carrying neat cloth sample bundles in cream-khaki shirt toward a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari and a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs waiting happily on the veranda, a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp cream-khaki formal collared shirt, dark trousers and black wristwatch arrives. Medium three-shot, crisp gate footsteps, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar (cheerful greeting Bengali): “আসসালামু আলাইকুম খালা, কথা মতো প্রথম দশটা কাঁথার অর্ডার নিয়ে এলাম!”
+Mithila (warm welcoming Bengali): “আসুন ভাই, প্রথম অর্ডারের কথা শুনেই আমাদের প্রাণ ফিরে এল!”
+Name this output: 304
+
+--------------------------------------------------------------------------------
+CLIP_305 | Act 6 | Sc 31
+REF_IMAGES: CHAR_04 — JABBAR.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Shaded veranda table at nine-thirty-five AM. Setting colorful sample swatches and blank-backed order slips facing away from camera beside a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs and the sewing machine, a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp cream-khaki formal collared shirt, dark trousers and black wristwatch explains cleanly. Medium two-shot, soft cloth unroll, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar (encouraging clear Bengali): “পাঁচ হাজার অগ্রিম দিচ্ছি, কাজ শেষ হলেই বাকি পনেরো হাজার পাবেন।”
+Jahanara (confident glad Bengali): “পরিশ্রমের এই অগ্রিম টাকা আমার কাছে লাখ টাকার চেয়ে দামি ভাই!”
+Name this output: 305
+
+--------------------------------------------------------------------------------
+CLIP_306 | Act 6 | Sc 31
+REF_IMAGES: CHAR_03 — MITHILA.png; CHAR_04 — JABBAR.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same veranda table at nine-forty AM. Accepting an unlabelled white advance envelope smiling warmly alongside a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs while a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp cream-khaki formal collared shirt, dark trousers and black wristwatch nods encouragingly, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari celebrates their first real order. Medium three-shot, soft cheerful paper pass, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mithila (grateful happy Bengali): “কথা দিলাম ভাই, সব কাঁথা সময়মতো একদম নিখুঁতভাবে তৈরি করে দেব!”
+Jabbar (supportive warm Bengali): “আমি জানি ভাবি, সততার সাথে কাজ করলে বরকত আসেই।”
+Name this output: 306
+
+--------------------------------------------------------------------------------
+CLIP_307 | Act 6 | Sc 31
+REF_IMAGES: CHAR_04 — JABBAR.png; CHAR_01 — JAHANARA.png; CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Courtyard gate at nine-forty-five AM. Walking peacefully back down the sunlit dirt path while a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs and a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari lift warm teacups together on the veranda, a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp cream-khaki formal collared shirt, dark trousers and black wristwatch waves gently. Medium three-shot, gentle birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar (courteous upbeat Bengali): “আসি খালা, দুসপ্তাহ পর তৈরি কাঁথা দেখে বাকি টাকা দিয়ে যাব।”
+Jahanara (thankful smiling Bengali): “অবশ্যই আসবেন ভাই, আমরা ঠিক সময়েই কাজ শেষ করে রাখব।”
+Name this output: 307
+
+--------------------------------------------------------------------------------
+CLIP_308 | Act 6 | Sc 31
+REF_IMAGES: CHAR_01 — JAHANARA.png; CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit veranda mat at ten AM. Cutting vivid cotton squares carefully side by side in bright mustard-cream and cream-rust saris, a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs and a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari work in crisp harmony. Medium two-shot, crisp scissors snip, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jahanara (focused cheerful Bengali): “নিজের পায়ে দাঁড়াতে পারলে পৃথিবীর কোনো বিপদ আর ভয় দেখায় না!”
+Mithila (harmonious happy Bengali): “ঠিক বলেছেন আম্মা, এই পরিশ্রমই আমাদের আসল শক্তি।”
+Name this output: 308
+
+--------------------------------------------------------------------------------
+CLIP_309 | Act 6 | Sc 31
+REF_IMAGES: CHAR_03 — MITHILA.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Courtyard clothesline bathed in bright afternoon sun at four PM. Gathering dry vibrant stitched quilts neatly into folded piles beside a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari beams warmly. Medium two-shot, soft afternoon breeze flapping cloth, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mithila (satisfied upbeat Bengali): “গ্রামের মেয়েরাও আমাদের দেখে আজকাল কাজের খোঁজ নিচ্ছে আম্মা।”
+Jahanara (warm content Bengali): “কাজ বাড়লে পাড়ার দুচারজন অভাবী বোনকেও সাথে নেব আমরা।”
+Name this output: 309
+
+--------------------------------------------------------------------------------
+CLIP_310 | Act 6 | Sc 31
+REF_IMAGES: CHAR_01 — JAHANARA.png; CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Evening veranda lit softly by warm amber lamp light at six PM. Tallying clean weekly figures beside a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari over a closed unlabelled notebook facing away from camera, a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs smiles serenely. Medium two-shot, gentle night crickets, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jahanara (serene proud Bengali): “একটা সময় অন্ধকার দেখেছিলাম, আজ ঘরে আলো ফিরে আসছে ধীরে ধীরে।”
+Mithila (optimistic bright Bengali): “আপনার হাতের কাজই আমাদের নতুন জীবনের পথ দেখাল আম্মা।”
+Name this output: 310
+
+--------------------------------------------------------------------------------
+CLIP_311 | Act 6 | Sc 32
+REF_IMAGES: CHAR_03 — MITHILA.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Two weeks later in crisp nine-thirty AM morning sun on the veranda beside finished colorful quilts in woven baskets. Closing the unlabelled tally book cheerfully beside a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari announces real honest profit. Medium two-shot, cheerful morning birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mithila (thrilled proud Bengali): “খরচ বাদে দুই সপ্তাহে চার হাজার টাকা লাভ হয়েছে আম্মা!”
+Jahanara (blessed grateful Bengali): “আলহামদুলিল্লাহ! পরিশ্রমের চার হাজার টাকাই আজ রাজকীয় মনে হচ্ছে!”
+Name this output: 311
+
+--------------------------------------------------------------------------------
+CLIP_312 | Act 6 | Sc 32
+REF_IMAGES: CHAR_03 — MITHILA.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Shaded veranda holding warm teacups at nine-thirty-five AM. Turning calmly toward the open bamboo gate hearing quiet hesitant footsteps pause outside, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari exchanges a surprised look with a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs. Medium two-shot, quiet footsteps halting by gate, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mithila (surprised observant Bengali): “আম্মা, গেটের ওপাশে ওটা কে দাঁড়িয়ে আছেন? সোহেল না ওটা!”
+Jahanara (quiet wondering Bengali): “সোহেল! কিন্তু ও তো খালি হাতে নয়, সাধারণ সাদাসিধে জামা পরে এসেছে!”
+Name this output: 312
+
+--------------------------------------------------------------------------------
+CLIP_313 | Act 6 | Sc 32
+REF_IMAGES: CHAR_02 — SOHEL.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bamboo gate entrance in clean morning sunlight at nine-forty AM. Standing humbly with lowered eyes outside the open gate in modest plain white casual collared shirt without blazer or watch, a twenty-eight-year-old clean-shaven Bangladeshi man with neatly styled dark hair wearing a modest plain white casual collared shirt and simple dark trousers without blazer or luxury watch speaks gently to a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs. Medium two-shot, quiet shy footsteps, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Sohel (humble apologetic Bengali): “ভেতরে আসতে পারি মা? কোনো প্রতারণা নয়, শুধু ক্ষমা চাইতে এসেছি।”
+Jahanara (measured calm Bengali): “ভেতরে আয়, তবে আগে বলো তোর শহরের বিলাসী ফ্ল্যাট কোথায় গেল!”
+Name this output: 313
+
+--------------------------------------------------------------------------------
+CLIP_314 | Act 6 | Sc 32
+REF_IMAGES: CHAR_02 — SOHEL.png; CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Quiet sunlit courtyard center at nine-forty-two AM. Stepping carefully onto the courtyard dirt in simple plain white casual shirt speaking without any trace of pride before a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari, a twenty-eight-year-old clean-shaven Bangladeshi man with neatly styled dark hair wearing a modest plain white casual collared shirt and simple dark trousers without blazer or luxury watch confesses honestly. Medium two-shot, quiet respectful tone, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Sohel (humble candid Bengali): “ফ্ল্যাট ছেড়ে মেসে উঠেছি মা, এখন অফিসে কেরানির কাজ করি।”
+Mithila (reserved calm Bengali): “এতদিন পর হঠাৎ কাজের বুদ্ধি কোথা থেকে এল তোমার?”
+Name this output: 314
+
+--------------------------------------------------------------------------------
+CLIP_315 | Act 6 | Sc 32
+REF_IMAGES: CHAR_02 — SOHEL.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Veranda steps in warm sunlight at nine-forty-five AM. Extending a clean unlabelled small white salary envelope timidly toward a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs without pushing forward, a twenty-eight-year-old clean-shaven Bangladeshi man with neatly styled dark hair wearing a modest plain white casual collared shirt and simple dark trousers without blazer or luxury watch awaits gently. Medium two-shot, quiet sincere air, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Sohel (sincere humbled Bengali): “প্রথম সৎ রোজগারের দশ হাজার টাকা তোমার কাছে রাখলাম মা।”
+Jahanara (firm loving Bengali): “টাকা নেব না সোহেল, আগে নিজের পায়ে শক্ত হয়ে দাঁড়া।”
+Name this output: 315
+
+--------------------------------------------------------------------------------
+CLIP_316 | Act 6 | Sc 32
+REF_IMAGES: CHAR_02 — SOHEL.png; CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit courtyard beside the veranda post at nine-forty-eight AM. Dabbing his eyes briefly before looking gently toward a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari standing calmly with folded arms, a twenty-eight-year-old clean-shaven Bangladeshi man with neatly styled dark hair wearing a modest plain white casual collared shirt and simple dark trousers without blazer or luxury watch speaks softly. Medium two-shot, gentle quiet morning breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Sohel (remorseful pleading Bengali): “মিথিলা, আমাকে একটিবার সুযোগ দেবে না আবার মানুষ হয়ে বাঁচার?”
+Mithila (firm fair Bengali): “মুখের কথায় নয়, ছয় মাস সৎভাবে কাজ করে দেখাও, তারপর ভাবব।”
+Name this output: 316
+
+--------------------------------------------------------------------------------
+CLIP_317 | Act 6 | Sc 32
+REF_IMAGES: CHAR_01 — JAHANARA.png; CHAR_02 — SOHEL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Veranda steps at nine-fifty AM. Speaking with calm unshaken maternal warmth from the veranda steps while a twenty-eight-year-old clean-shaven Bangladeshi man with neatly styled dark hair wearing a modest plain white casual collared shirt and simple dark trousers without blazer or luxury watch nods humbly down below, a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs gives honest guidance. Medium two-shot, gentle birds chirping, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jahanara (wise forgiving Bengali): “ভুল বুঝে ফিরেছ ভালো, তবে মায়ের কষ্ট ভুলে যেও না।”
+Sohel (sincere promising Bengali): “কখনোই না মা, সারাজীবন তোমার সম্মান মাথায় তুলে রাখব।”
+Name this output: 317
+
+--------------------------------------------------------------------------------
+CLIP_318 | Act 6 | Sc 32
+REF_IMAGES: CHAR_02 — SOHEL.png; CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Courtyard path heading back toward the gate at nine-fifty-two AM. Bowing his head respectfully and turning toward the lane without resentment as a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari watches peacefully, a twenty-eight-year-old clean-shaven Bangladeshi man with neatly styled dark hair wearing a modest plain white casual collared shirt and simple dark trousers without blazer or luxury watch walks softly away. Medium two-shot, calm departing footsteps, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Sohel (respectful humble Bengali): “কাজে ফিরে যাচ্ছি মা, মাস শেষে আবার তোমাদের খোঁজ নিয়ে যাব।”
+Mithila (calm encouraging Bengali): “ভালো থেকো, সৎ পথে থাকলে একদিন ঠিকই ঘর ফিরে পাবে সোহেল।”
+Name this output: 318
+
+--------------------------------------------------------------------------------
+CLIP_319 | Act 6 | Sc 32
+REF_IMAGES: CHAR_01 — JAHANARA.png; CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Open sunlit veranda at nine-fifty-five AM. Gazing calmly down the empty village lane beyond the open bamboo gate after his departure, a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs and a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari exchange a serene knowing glance. Medium two-shot, warm sunlit stillness, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jahanara (relieved soft Bengali): “ছেলেটা শেষ অবধি ভুল বুঝতে পেরেছে, এটাই আমার বড় প্রাপ্তি!”
+Mithila (thoughtful calm Bengali): “কঠিন আঘাত না পেলে মানুষের ঘুম কখনো ভাঙে না আম্মা।”
+Name this output: 319
+
+--------------------------------------------------------------------------------
+CLIP_320 | Act 6 | Sc 32
+REF_IMAGES: CHAR_01 — JAHANARA.png; CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Veranda beside the black treadle sewing machine at nine-fifty-eight AM. Returning cleanly side by side to neatly folded quilts beside the machine, a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs and a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari resume work cheerfully. Medium two-shot, gentle sewing wheel turn, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jahanara (motivated upbeat Bengali): “চল, পরের কাজের ফিনিশিং সারি, জব্বার ভাই বিকেলে আসবেন।”
+Mithila (happy fulfilled Bengali): “হ্যাঁ আম্মা, নিজেদের পায়ে দাঁড়ানোর আনন্দই অন্যরকম!”
+Name this output: 320
+
+--------------------------------------------------------------------------------
+CLIP_321 | Act 6 | Sc 33
+REF_IMAGES: CHAR_03 — MITHILA.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit afternoon veranda at four-thirty PM stacked neatly with ten vivid finished nakshi quilts. Folding the last corner briskly beside a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari smiles widely. Medium two-shot, warm afternoon bird sounds, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mithila (excited proud Bengali): “দেখুন আম্মা, দশটা কাঁথা তো সময়ের আগেই শেষ হয়ে গেল!”
+Jahanara (warm praising Bengali): “তোর বুদ্ধিতে আর আমার হাতে আজ সব কাজ নিখুঁত।”
+Name this output: 321
+
+--------------------------------------------------------------------------------
+CLIP_322 | Act 6 | Sc 33
+REF_IMAGES: CHAR_04 — JABBAR.png; CHAR_01 — JAHANARA.png; CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bamboo gate entrance at four-thirty-five PM. Stepping happily into the courtyard holding an unlabelled envelope in crisp cream-khaki shirt greeted warmly by a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs and a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari, a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp cream-khaki formal collared shirt, dark trousers and black wristwatch beams. Medium three-shot, cheerful greeting footsteps, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar (friendly upbeat Bengali): “আসসালামু আলাইকুম খালা, কথা মতো তৈরি কাঁথাগুলো দেখতে এলাম আজ।”
+Jahanara (warm welcoming Bengali): “ওয়ালাইকুম আসসালাম ভাই, ভেতরে আসুন, সব তৈরি করে রেখেছি।”
+Name this output: 322
+
+--------------------------------------------------------------------------------
+CLIP_323 | Act 6 | Sc 33
+REF_IMAGES: CHAR_04 — JABBAR.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Shaded veranda beside the finished quilts at four-forty PM. Lifting a richly embroidered colorful nakshi quilt corner gently to inspect the dense stitches alongside a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs, a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp cream-khaki formal collared shirt, dark trousers and black wristwatch marvels sincerely. Medium two-shot, soft fabric admire sound, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar (amazed praising Bengali): “বাপরে! এমন সূক্ষ্ম কাজ শহরের দোকানেও দ্বিগুণ দামে বিক্রি হবে ভাবি!”
+Jahanara (proud humble Bengali): “সবই আমার বউমার ডিজাইন আর রাত জেগে শেখার ফল ভাই।”
+Name this output: 323
+
+--------------------------------------------------------------------------------
+CLIP_324 | Act 6 | Sc 33
+REF_IMAGES: CHAR_04 — JABBAR.png; CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Veranda table at four-forty-five PM. Handing a clean unlabelled white envelope smoothly into a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari hands with genuine respect, a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp cream-khaki formal collared shirt, dark trousers and black wristwatch confirms ongoing orders. Medium two-shot, crisp envelope pass, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar (generous cheerful Bengali): “এই নিন কাজের পনেরো হাজার টাকা, সামনে আরও অর্ডার আনছি!”
+Mithila (deeply thankful Bengali): “ধন্যবাদ ভাই, বিপদের দিন থেকে আপনি বড় ভাইয়ের মতো ছিলেন।”
+Name this output: 324
+
+--------------------------------------------------------------------------------
+CLIP_325 | Act 6 | Sc 33
+REF_IMAGES: CHAR_01 — JAHANARA.png; CHAR_04 — JABBAR.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Beside the black sewing machine on the veranda at four-fifty PM. Resting the cash envelope fondly atop the polished black machine beside a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp cream-khaki formal collared shirt, dark trousers and black wristwatch with shining grateful eyes, a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs speaks warmly. Medium two-shot, warm heartfelt quiet, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jahanara (grateful emotional Bengali): “আজ সেলাই মেশিনটাই আমাদের সম্মান ও আয়ের ভরসা হয়ে উঠেছে!”
+Jabbar (admiring kind Bengali): “যে নিজের কষ্টে লড়ে, আল্লাহ তাকেই সবচেয়ে বেশি দান করেন।”
+Name this output: 325
+
+--------------------------------------------------------------------------------
+CLIP_326 | Act 6 | Sc 33
+REF_IMAGES: CHAR_03 — MITHILA.png; CHAR_04 — JABBAR.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Veranda steps in warm late sun at four-fifty-two PM. Handing a fresh teacup cleanly to a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp cream-khaki formal collared shirt, dark trousers and black wristwatch smiling warmly over his tea, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari speaks brightly. Medium two-shot, cheerful teacup clink, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mithila (cheerful warm Bengali): “চা নিন ভাই, আমাদের পরের মাসের আরও বড় কাজের খোঁজ দেবেন কিন্তু।”
+Jabbar (promising upbeat Bengali): “অবশ্যই ভাবি, এখন থেকে প্রতি মাসেই নিয়মিত অর্ডার পাবেন আপনারা!”
+Name this output: 326
+
+--------------------------------------------------------------------------------
+CLIP_327 | Act 6 | Sc 33
+REF_IMAGES: CHAR_01 — JAHANARA.png; CHAR_04 — JABBAR.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit veranda edge at four-fifty-five PM. Touching her restored tiny gold ear stud lightly while smiling toward the bright afternoon sky beside a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp cream-khaki formal collared shirt, dark trousers and black wristwatch, a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs reflects peacefully. Medium two-shot, calm late breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jahanara (moved grateful Bengali): “যে মেশিন একদিন নেওয়ার কথা ছিল, আজ সেটাই দুটো সংসার চালাচ্ছে।”
+Jabbar (serene truthful Bengali): “সত্য আর সততার শক্তি এমনই হয় খালা, সব সময়ই জয়ী হয়।”
+Name this output: 327
+
+--------------------------------------------------------------------------------
+CLIP_328 | Act 6 | Sc 33
+REF_IMAGES: CHAR_04 — JABBAR.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Courtyard path heading out past the bamboo gate in warm orange four-fifty-eight PM sunlight. Pausing warmly by the gate waving respectfully back at a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs, a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp cream-khaki formal collared shirt, dark trousers and black wristwatch departs happily. Medium two-shot, orange dusk birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar (friendly parting Bengali): “আজ চলি খালা, পরের সপ্তাহে নতুন কাজের অর্ডার নিয়ে দেখা হবে!”
+Jahanara (warm blessing Bengali): “সাবধানে যাবেন ভাই, আপনার পরিবারের সবার জন্য দোয়া রইল।”
+Name this output: 328
+
+--------------------------------------------------------------------------------
+CLIP_329 | Act 6 | Sc 33
+REF_IMAGES: CHAR_03 — MITHILA.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Courtyard steps bathed in golden sunset glow at five PM. Tidying the bright work baskets smoothly beside a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs and strolling cheerfully toward the cottage kitchen, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari laughs softly. Medium two-shot, warm family evening hush, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mithila (cheerful loving Bengali): “আজ সন্ধ্যায় দুজনে মিলে ভালোমন্দ কিছু রান্না করে খাই চলুন আম্মা!”
+Jahanara (joyful warm Bengali): “চল রে মা, আজ সত্যিই ঘরে ঈদের মতো খুশি লাগছে মনে!”
+Name this output: 329
+
+--------------------------------------------------------------------------------
+CLIP_330 | Act 6 | Sc 33
+REF_IMAGES: CHAR_01 — JAHANARA.png; CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Kitchen doorway under gentle warm lantern glow at five-fifteen PM. Chatting together happily beside warm cooking steam in peaceful domestic bliss, a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs and a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari glow warmly. Medium two-shot, soft evening cricket hum, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jahanara (peaceful thankful Bengali): “মা-মেয়ে মিলে এমন শান্তির সংসার কখনো ভাবিনি পাব বলে।”
+Mithila (warm affectionate Bengali): “সব কষ্টের পরেই এমন শান্তির সন্ধ্যা আসে আম্মা।”
+Name this output: 330
+
+--------------------------------------------------------------------------------
+CLIP_331 | Act 6 | Sc 34
+REF_IMAGES: CHAR_02 — SOHEL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. One month later inside a modest bright small office cubicle at ten AM. Seated quietly at a simple wooden desk wearing his plain white casual collared shirt without watch or blazer tidying unlabelled folders cleanly, a twenty-eight-year-old clean-shaven Bangladeshi man with neatly styled dark hair wearing a modest plain white casual collared shirt and simple dark trousers without blazer or luxury watch smiles peacefully. Medium shot, quiet gentle office hum, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Sohel (peaceful humbled Bengali): “কম বেতনের চাকরি, তবু নিজের পরিশ্রমের টাকায় রাতে শান্তিতে ঘুমাই!”
+Sohel (loving hopeful Bengali): “এক মাস পূর্ণ হলো আজ, মায়ের জন্য ছোট উপহার নিয়ে গ্রামে যাব।”
+Name this output: 331
+
+--------------------------------------------------------------------------------
+CLIP_332 | Act 6 | Sc 34
+REF_IMAGES: CHAR_01 — JAHANARA.png; CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit village courtyard at ten AM sharp. Hanging fresh brightly dyed cotton cloth across the courtyard line together in radiant sunshine, a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs and a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari smile joyfully. Medium two-shot, cheerful flapping fabric, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jahanara (proud cheerful Bengali): “এবারের কাপড়গুলো আগের চেয়েও ঝকঝকে আর সুন্দর হয়েছে রে মা!”
+Mithila (happy affirming Bengali): “পাড়ার সবাই এখন আপনার কাজের কত প্রশংসা করছে শুনছেন তো আম্মা!”
+Name this output: 332
+
+--------------------------------------------------------------------------------
+CLIP_333 | Act 6 | Sc 34
+REF_IMAGES: CHAR_03 — MITHILA.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Shaded veranda carrying warm teacups at ten-oh-five AM. Glancing pleasantly toward the open bamboo gate as polite gentle footsteps pause softly outside, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari points gently for a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs. Medium two-shot, calm approaching steps, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mithila (surprised pleasant Bengali): “আম্মা, গেটের কাছে মনে হচ্ছে কেউ এসেছে, দেখুন তো একবার!”
+Jahanara (pleased noticing Bengali): “আরে, ওটা তো সোহেল! আগের চেয়ে অনেক শান্ত আর অন্যরকম লাগছে!”
+Name this output: 333
+
+--------------------------------------------------------------------------------
+CLIP_334 | Act 6 | Sc 34
+REF_IMAGES: CHAR_02 — SOHEL.png; CHAR_01 — JAHANARA.png; CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Open bamboo gate in clear morning sunshine at ten-oh-eight AM. Standing modestly at the gate holding a small wrapped cloth parcel and plain sweet box in simple white shirt, a twenty-eight-year-old clean-shaven Bangladeshi man with neatly styled dark hair wearing a modest plain white casual collared shirt and simple dark trousers without blazer or luxury watch greets a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs and a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari politely. Medium three-shot, crisp morning bird chirps, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Sohel (humble respectful Bengali): “আসসালামু আলাইকুম মা, আসসালামু আলাইকুম মিথিলা, ভেতরে আসতে পারি?”
+Jahanara (warm welcoming Bengali): “আয় বাবা, তোর মুখে আজ সত্যিকারের ভদ্র ভাব দেখা যাচ্ছে।”
+Name this output: 334
+
+--------------------------------------------------------------------------------
+CLIP_335 | Act 6 | Sc 34
+REF_IMAGES: CHAR_02 — SOHEL.png; CHAR_03 — MITHILA.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Veranda wooden table at ten-twelve AM. Placing the humble folded cotton sari parcel and small sweet box gently onto the table beside a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari and a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs, a twenty-eight-year-old clean-shaven Bangladeshi man with neatly styled dark hair wearing a modest plain white casual collared shirt and simple dark trousers without blazer or luxury watch speaks softly. Medium three-shot, soft parcel set on wood, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Sohel (sincere honest Bengali): “এক মাসের পরিশ্রমের টাকায় তোমার জন্য একটা সুতির শাড়ি এনেছি মা।”
+Mithila (warm forgiving Bengali): “অবৈধ টাকার চেয়ে নিজের ঘামের এই সামান্য উপহার অনেক বড় সোহেল।”
+Name this output: 335
+
+--------------------------------------------------------------------------------
+CLIP_336 | Act 6 | Sc 34
+REF_IMAGES: CHAR_01 — JAHANARA.png; CHAR_02 — SOHEL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Veranda steps at ten-fifteen AM. Resting one gentle approving hand softly upon a twenty-eight-year-old clean-shaven Bangladeshi man with neatly styled dark hair wearing a modest plain white casual collared shirt and simple dark trousers without blazer or luxury watch shoulder blessing his honest hard work cleanly, a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs radiates calm maternal peace. Medium close two-shot, serene quiet air, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jahanara (loving forgiving Bengali): “এই প্রথমবার মনে হচ্ছে আমার পেটের ছেলে সত্যিই মানুষ হয়ে ফিরেছে!”
+Sohel (moved grateful Bengali): “তোমার মুখের হাসিই আমার জীবনের আসল সম্পদ ছিল মা, দেরিতে বুঝলাম।”
+Name this output: 336
+
+--------------------------------------------------------------------------------
+CLIP_337 | Act 6 | Sc 34
+REF_IMAGES: CHAR_03 — MITHILA.png; CHAR_02 — SOHEL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Courtyard veranda edge at ten-twenty AM. Stepping closer to a twenty-eight-year-old clean-shaven Bangladeshi man with neatly styled dark hair wearing a modest plain white casual collared shirt and simple dark trousers without blazer or luxury watch speaking softly yet clearly with genuine hopeful warmth in her dark eyes, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari opens a fair path forward. Medium close two-shot, gentle morning breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mithila (hopeful balanced Bengali): “এভাবে সৎ থাকলে আমাদের সংসার জোড়া লাগবে একদিন সোহেল।”
+Sohel (earnest promising Bengali): “আমি আর কখনো ভুল পথে যাব না, কথা দিলাম।”
+Name this output: 337
+
+--------------------------------------------------------------------------------
+CLIP_338 | Act 6 | Sc 34
+REF_IMAGES: CHAR_01 — JAHANARA.png; CHAR_03 — MITHILA.png; CHAR_02 — SOHEL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Shaded cottage veranda at ten-twenty-five AM. Sitting neatly beside a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari in their bright mustard-cream and cream-rust saris serving hot tea gracefully to a twenty-eight-year-old clean-shaven Bangladeshi man with neatly styled dark hair wearing a modest plain white casual collared shirt and simple dark trousers without blazer or luxury watch, a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs shares quiet warmth. Medium three-shot, warm teacup clink, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jahanara (warm teasing Bengali): “নে বাবা, বউমার হাতের গরম চা খা আর কাজের কথা শোনা।”
+Sohel (humble honest Bengali): “অনেক দিন পর ঘরে বসে এমন শান্তির চা খেতে পারছি মা!”
+Name this output: 338
+
+--------------------------------------------------------------------------------
+CLIP_339 | Act 6 | Sc 34
+REF_IMAGES: CHAR_02 — SOHEL.png; CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Beside the black sewing machine on the sunlit veranda at ten-thirty AM. Sipping hot tea and admiring the neat stack of vibrant hand-stitched nakshi quilts beside a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari, a twenty-eight-year-old clean-shaven Bangladeshi man with neatly styled dark hair wearing a modest plain white casual collared shirt and simple dark trousers without blazer or luxury watch nods respectfully. Medium two-shot, tranquil morning breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Sohel (admiring humble Bengali): “তোমরা দুজনে মিলে এত সুন্দর ব্যবসা দাঁড় করিয়েছ দেখে ভালো লাগল!”
+Mithila (resilient proud Bengali): “বিপদ মানুষকে ভেঙে দেয় না সোহেল, বরং লড়াই করে বাঁচতে শেখায়।”
+Name this output: 339
+
+--------------------------------------------------------------------------------
+CLIP_340 | Act 6 | Sc 34
+REF_IMAGES: CHAR_02 — SOHEL.png; CHAR_01 — JAHANARA.png; CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Open bamboo gate in clear bright sun at ten-forty AM. Turning politely at the gate bowing slightly in farewell to a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs and a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari smiling from the veranda, a twenty-eight-year-old clean-shaven Bangladeshi man with neatly styled dark hair wearing a modest plain white casual collared shirt and simple dark trousers without blazer or luxury watch heads back to work. Medium three-shot, serene departing footsteps, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Sohel (respectful earnest Bengali): “আসি মা, প্রতি সপ্তাহে নিয়ম করে তোমাদের খোঁজ নিতে আসব আমি।”
+Jahanara (blessing warm Bengali): “সাবধানে যাস, সৎ মানুষের ওপর আল্লাহর রহমত সবসময় থাকে।”
+Name this output: 340
+
+--------------------------------------------------------------------------------
+CLIP_341 | Act 6 | Sc 35
+REF_IMAGES: CHAR_03 — MITHILA.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit courtyard gate at ten-forty-five AM. Smiling serenely together looking toward the bright sunlit village lane after seeing him off, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari and a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs glow in golden light. Medium two-shot, cheerful birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mithila (proud happy Bengali): “অবশেষে সোহেলের অহংকার ভেঙে সত্যিকারের মানুষটা ফিরে এল আম্মা!”
+Jahanara (serene philosophical Bengali): “একজন মায়ের দোয়া আর বউমার ধৈর্য যে কী করতে পারে, সবাই দেখল।”
+Name this output: 341
+
+--------------------------------------------------------------------------------
+CLIP_342 | Act 6 | Sc 35
+REF_IMAGES: CHAR_01 — JAHANARA.png; CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Veranda wooden mat at ten-forty-eight AM. Folding vibrant new nakshi quilts smoothly together with serene fulfilled smiles, a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs and a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari glow peacefully. Medium two-shot, crisp cloth fold, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jahanara (proud dignified Bengali): “যে উঠোনে অপমান করা হয়েছিল, আজ সেখানেই সম্মান ফিরে এল।”
+Mithila (warm satisfied Bengali): “মায়ের অশ্রু কখনো বৃথা যায় না, আজ তা প্রমাণ হলো।”
+Name this output: 342
+
+--------------------------------------------------------------------------------
+CLIP_343 | Act 6 | Sc 35
+REF_IMAGES: CHAR_01 — JAHANARA.png; CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Shaded cottage veranda wooden pillar at ten-fifty AM. Resting one gentle palm fondly against the old timber pillar gazing peacefully across her saved home beside a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari, a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs smiles. Medium two-shot, peaceful quiet breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jahanara (nostalgic thankful Bengali): “আপনার দেওয়া ঘর আর সম্মান দুটোই আজ অক্ষত রইল গো!”
+Mithila (bright encouraging Bengali): “এখন থেকে এই ঘরে কেবল আনন্দ আর পরিশ্রমেরই আলো জ্বলবে আম্মা।”
+Name this output: 343
+
+--------------------------------------------------------------------------------
+CLIP_344 | Act 6 | Sc 35
+REF_IMAGES: CHAR_01 — JAHANARA.png; CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Golden sunlight on the veranda edge at ten-fifty-two AM. Touching her restored small gold ear stud softly beside a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari in bright morning sun, a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs beams joyfully. Medium close two-shot, joyful tranquil tone, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jahanara (blessed heartfelt Bengali): “দুল ফিরেছে, ভিটা বেঁচেছে, আর তোর মতো মেয়ে পেয়েছি আমি!”
+Mithila (loving sincere Bengali): “আপনার হাসিমুখ দেখাই আমার জীবনের সবচেয়ে বড় সার্থকতা আম্মা।”
+Name this output: 344
+
+--------------------------------------------------------------------------------
+CLIP_345 | Act 6 | Sc 35
+REF_IMAGES: CHAR_03 — MITHILA.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Veranda corner beside the sewing table at ten-fifty-four AM. Arranging colorful spools inside a woven basket cleanly beside a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari plans bright days ahead. Medium two-shot, gentle wicker basket rustle, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mithila (enthusiastic planning Bengali): “কাল থেকে নতুন দশটা অর্ডারের নকশা আঁকা শুরু করব আমরা দুজন।”
+Jahanara (proud welcoming Bengali): “পাড়ার আরও দুজন মেয়েকেও এই কাজে নিয়ে নেব এবার!”
+Name this output: 345
+
+--------------------------------------------------------------------------------
+CLIP_346 | Act 6 | Sc 35
+REF_IMAGES: CHAR_01 — JAHANARA.png; CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Clean bright cottage interior wall shelf at ten-fifty-six AM. Setting the small brass cash box carefully back onto its clean shelf beside a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari, a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs smiles warmly. Medium two-shot, soft brass box clink, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jahanara (peaceful steady Bengali): “এই কৌটা একদিন ফাঁকা হয়েছিল, আজ আবার পূর্ণ হয়ে রইল।”
+Mithila (cheerful hopeful Bengali): “সৎ পথে থাকলে কোনো অভাবই মানুষকে হারাতে পারে না আম্মা।”
+Name this output: 346
+
+--------------------------------------------------------------------------------
+CLIP_347 | Act 6 | Sc 35
+REF_IMAGES: CHAR_03 — MITHILA.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit courtyard potted green plants at ten-fifty-eight AM. Watering lush green courtyard plants together smiling brightly from a metal mug, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari and a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs radiate warmth. Medium two-shot, soothing water pour, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mithila (fresh joyful Bengali): “গাছের পাতার মতোই আমাদের সংসারটা আবার সতেজ হয়ে উঠল!”
+Jahanara (affectionate warm Bengali): “তুই পাশে আছিস বলেই সব অসম্ভব আজ সহজ হয়েছে রে মা।”
+Name this output: 347
+
+--------------------------------------------------------------------------------
+CLIP_348 | Act 6 | Sc 35
+REF_IMAGES: CHAR_01 — JAHANARA.png; CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Golden morning veranda holding a silver tea tray at eleven AM. Sitting happily side by side in warm morning light, a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs and a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari talk warmly. Medium two-shot, cheerful birds singing, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jahanara (wise calm Bengali): “বিপদের দিনে আপন সম্পর্কও মুখ ফেরায়, কিন্তু সৎ মন পাশে দাঁড়ায়।”
+Mithila (loving true Bengali): “মা ও সন্তানের বন্ধন কখনো মিথ্যায় টিকতে পারে না আম্মা।”
+Name this output: 348
+
+--------------------------------------------------------------------------------
+CLIP_349 | Act 6 | Sc 35
+REF_IMAGES: CHAR_03 — MITHILA.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same sunlit veranda steps at eleven-oh-five AM. Resting her head affectionately upon a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs shoulder in gentle daughterly love, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari shares an unbreakable bond. Medium close two-shot, tranquil quiet, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jahanara (tender loving Bengali): “কষ্টের দিন পেরোলে সত্যিই সুখের সকাল আসে রে মা।”
+Mithila (deeply blessed Bengali): “আপনার হাত ধরেই আমার নতুন জীবনের সবচেয়ে সুন্দর পথচলা শুরু হলো।”
+Name this output: 349
+
+--------------------------------------------------------------------------------
+CLIP_350 | Act 6 | Sc 35
+REF_IMAGES: CHAR_03 — MITHILA.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Veranda wooden stool beside a closed unlabelled design notebook facing away from camera at eleven-ten AM. Flipping pages softly turned away together, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari and a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs smile toward the future. Medium two-shot, soft paper flip, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mithila (ambitious joyful Bengali): “সামনের মাসে আমাদের ছোট কারখানার প্রথম বড় প্রদর্শনী হবে আম্মা!”
+Jahanara (proud grateful Bengali): “পরিশ্রমের ফসল ঘরে উঠলে তার আনন্দই সবচেয়ে বড় হয় রে।”
+Name this output: 350
+
+--------------------------------------------------------------------------------
+CLIP_351 | Act 6 | Sc 36
+REF_IMAGES: CHAR_01 — JAHANARA.png; CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit veranda adorned with golden marigolds and colorful nakshi quilts at eleven-fifteen AM. Sitting gracefully side by side in radiant light, a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs and a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari smile serenely. Medium two-shot, bright tranquil birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jahanara (radiant peaceful Bengali): “কোনো মায়ের সরল বিশ্বাসের সাথে যেন কেউ এমন প্রতারণা না করে!”
+Mithila (warm inspiring Bengali): “প্রতিটা ঘরেই যেন অন্যায়ের বিরুদ্ধে এভাবেই সত্য জেগে ওঠে আম্মা।”
+Name this output: 351
+
+--------------------------------------------------------------------------------
+CLIP_352 | Act 6 | Sc 36
+REF_IMAGES: CHAR_01 — JAHANARA.png; CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Beside the polished black foot-treadle sewing machine at eleven-twenty AM. Resting her hand tenderly atop the sewing machine beside a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari, a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs speaks with deep heartfelt feeling. Medium close two-shot, warm serene quiet, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jahanara (emotional grateful Bengali): “অসহায় ভেবে কেউ অপমান করলে ভেঙে পড়বেন না, নিজের লড়াই নিজে লড়ুন!”
+Mithila (affirming wise Bengali): “সততা আর ধৈর্য থাকলে সব অন্ধকার কেটে গিয়ে আলো আসেই।”
+Name this output: 352
+
+--------------------------------------------------------------------------------
+CLIP_353 | Act 6 | Sc 36
+REF_IMAGES: CHAR_03 — MITHILA.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same sunlit veranda at eleven-twenty-five AM. Pressing a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs hand warmly while turning clear dark eyes toward viewers gently, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari delivers a heartfelt message. Medium two-shot, clean crisp audio, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mithila (warm sincere Bengali): “শাশুড়ি আর বউমা শত্রু নয়, একে অপরের শক্তি হয়ে দাঁড়ালেই ঘর বাঁচে!”
+Jahanara (hopeful gentle Bengali): “এমন সৎ বউমা যেন প্রতিটা মায়ের ঘরেই আসে দোয়া করি।”
+Name this output: 353
+
+--------------------------------------------------------------------------------
+CLIP_354 | Act 6 | Sc 36
+REF_IMAGES: CHAR_01 — JAHANARA.png; CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Veranda looking out toward the open sunlit bamboo gate at eleven-thirty AM. Glancing serenely toward the empty golden gate where hardship once stood beside a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari, a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs breathes deep peace. Medium two-shot, calm rural morning air, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jahanara (serene triumphant Bengali): “তিন লাখ ঋণের সেই কালো মেঘ আজ চিরতরে সরে গেছে।”
+Mithila (warm truthful Bengali): “আর ফিরে এসেছে আমাদের হাসি, সম্মান আর শান্তির সংসার।”
+Name this output: 354
+
+--------------------------------------------------------------------------------
+CLIP_355 | Act 6 | Sc 36
+REF_IMAGES: CHAR_03 — MITHILA.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit veranda mat at eleven-thirty-five AM. Smoothing a vibrant stitched cotton quilt gently together with fond hands, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari and a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs share pure contentment. Medium two-shot, soft cotton rustle, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mithila (tender hopeful Bengali): “মায়ের দোয়া আর নিজের মেহনতের চেয়ে বড় সম্পদ পৃথিবীতে নেই।”
+Jahanara (blessed smiling Bengali): “আল্লাহ যেন প্রতিটি মাকে সম্মান নিয়ে বাঁচার শক্তি দেন।”
+Name this output: 355
+
+--------------------------------------------------------------------------------
+CLIP_356 | Act 6 | Sc 36
+REF_IMAGES: CHAR_01 — JAHANARA.png; CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Breezy bright courtyard backdrop with green leaves swaying behind the veranda at eleven-forty AM. Smiling warmly together in clean morning breeze, a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs and a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari radiate inner dignity. Medium close two-shot, gentle swaying leaves, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jahanara (uplifting warm Bengali): “ভুল মানুষ মাত্রই করে, তবে সত্যিকারের অনুতাপে ফিরে আসাটাই আসল।”
+Mithila (joyful resolute Bengali): “সোহেল সৎ পথে থাকলে একদিন আমাদের দরজা ওর জন্য আবার খুলবে।”
+Name this output: 356
+
+--------------------------------------------------------------------------------
+CLIP_357 | Act 6 | Sc 36
+REF_IMAGES: CHAR_03 — MITHILA.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Golden veranda steps at eleven-forty-five AM. Passing two warm steaming teacups cleanly into each other hands with beaming smiles, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari and a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs celebrate simple joy. Medium two-shot, crisp porcelain tap, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mithila (warm affectionate Bengali): “এখন নিন আম্মা, কাজ শুরুর আগে শান্তিতে চুমুক দিই দুজনে।”
+Jahanara (blissful thankful Bengali): “এই এক কাপ চায়ের স্বাদ কোনো রাজপ্রাসাদেও পাওয়া যেত না মা!”
+Name this output: 357
+
+--------------------------------------------------------------------------------
+CLIP_358 | Act 6 | Sc 36
+REF_IMAGES: CHAR_01 — JAHANARA.png; CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit veranda framing both women centered warmly toward camera at eleven-fifty AM. Looking directly forward with serene proud smiles, a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs and a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari share a quiet moral closing. Medium close two-shot, crisp clear studio-clean outdoor tone, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jahanara (warm direct Bengali): “মা ও ছেলের এই গল্পটি সবার মনে দাগ কাটবে আশা করি।”
+Mithila (sincere inspiring Bengali): “কোনো মাকে অসহায় করে দেবেন না, পাশে থাকুন সবসময়।”
+Name this output: 358
+
+--------------------------------------------------------------------------------
+CLIP_359 | Act 6 | Sc 36
+REF_IMAGES: CHAR_01 — JAHANARA.png; CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Radiant sunlit tin-roofed veranda framed by flowers and stitched quilts at eleven-fifty-five AM. Holding their peaceful grateful expressions steadily in golden daylight, a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs and a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari shine calmly. Medium two-shot, soft golden morning breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jahanara (grateful joyful Bengali): “সত্যের জয় আজ হলো, প্রতিটি ঘরেই যেন এই শিক্ষা ছড়িয়ে পড়ে।”
+Mithila (warm hopeful Bengali): “ভালোবাসা আর সম্মানে ভরে উঠুক সবার প্রতিটি দিন।”
+Name this output: 359
+
+--------------------------------------------------------------------------------
+CLIP_360 | Act 6 | Sc 36
+REF_IMAGES: CHAR_01 — JAHANARA.png; CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Golden sunlit rural veranda holding steaming teacups cleanly facing camera at eleven-fifty-nine AM. Smiling brightly side by side in bright mustard-cream and cream-rust cotton saris, a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a bright mustard-cream cotton sari with red border and restored tiny simple gold ear studs and a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, neatly tied dark hair bun, tiny subtle nose stud, wearing a modest cream-and-rust-red bordered cotton sari bid a warm closing farewell. Medium close two-shot, crisp clear closing audio, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jahanara (warm thankful Bengali): “গল্পটি কেমন লাগল কমেন্টে জানাবেন, মায়ের সম্মানে লাইক দিতে ভুলবেন না!”
+Mithila (inviting friendly Bengali): “এমন বাস্তব বাংলা গল্প পেতে চ্যানেলটি সাবস্ক্রাইব করে আমাদের সাথেই থাকবেন।”
+Name this output: 360
+

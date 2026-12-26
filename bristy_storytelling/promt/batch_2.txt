@@ -1,0 +1,727 @@
+﻿================================================================================
+STAGE 5: VIDEO GENERATION PROMPTS — BRISTY STORYTELLING BATCH 2 (CLIPS 061–120)
+================================================================================
+Story: মায়ের নামে ৩ লাখ টাকা লোন তুলে ছেলে পালাল—কিস্তির দিন সবার সামনে অপমানের পর শেষ চালটা কী হলো!
+Model: Google Flow (Omni 1.2 Flash) | 360p | 10s | 16:9
+Strict Locks: Max 4 Permanent Refs Storywide | Max 3 REF_IMAGES/Clip | Zero Text | 25+ Cast
+
+--------------------------------------------------------------------------------
+CLIP_061 | Act 2 | Sc 07
+REF_IMAGES: CHAR_04 — JABBAR.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Shaded veranda wooden stool at nine-oh-five AM. Seated on the stool unwrapping the white parcel and counting folded currency notes rapidly, a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp dark olive-green half-sleeve collared shirt, dark trousers and black wristwatch nods stiffly while a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a pale sky-gray cotton sari and simple blouse and bare empty earlobes stands tall watching closely. Medium two-shot, rapid note counting sound, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar (surprised confirming Bengali): “এক, দুই, বিশ... পুরো পঁচিশ হাজার টাকা একদম ঠিক আছে!”
+Jahanara (dignified insistent Bengali): “এবার আপনার রসিদ বইয়ে টাকাটা পরিষ্কারভাবে জমা লিখুন।”
+Name this output: 061
+
+--------------------------------------------------------------------------------
+CLIP_062 | Act 2 | Sc 07
+REF_IMAGES: CHAR_04 — JABBAR.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same shaded veranda at nine-ten AM. Glancing up startled while filling the receipt page and setting a new condition, a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp dark olive-green half-sleeve collared shirt, dark trousers and black wristwatch gets a firm self-respecting answer from a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a pale sky-gray cotton sari and simple blouse and bare empty earlobes. Medium two-shot, pen scratch on paper, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar (skeptical probing Bengali): “এত টাকা রাতারাতি পেলেন কোথা থেকে খালা? ধার করলেন কারো কাছে?”
+Jahanara (proud clear Bengali): “এক টাকাও কম থাকলে সেলাই মেশিন নিয়ে যাবেন, আগে রসিদ দিন!”
+Name this output: 062
+
+--------------------------------------------------------------------------------
+CLIP_063 | Act 2 | Sc 07
+REF_IMAGES: CHAR_04 — JABBAR.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Veranda close two-shot at nine-fifteen AM. Pausing mid-stroke over his unlabelled red book as he notices her bare empty earlobes, a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp dark olive-green half-sleeve collared shirt, dark trousers and black wristwatch stares down uncomfortably while a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a pale sky-gray cotton sari and simple blouse and bare empty earlobes meets his gaze calmly. Medium close two-shot, abrupt quiet, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar (guilty startled Bengali): “আরে, কাল তো আপনার কানে সোনার দুল ছিল! আজ সেগুলো কই গেল?”
+Jahanara (honest bitter Bengali): “আপনার কথার মান রাখতে স্বামীর শেষ স্মৃতিটা বেচে দিয়েছি ভাই!”
+Name this output: 063
+
+--------------------------------------------------------------------------------
+CLIP_064 | Act 2 | Sc 07
+REF_IMAGES: CHAR_04 — JABBAR.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same veranda close-up at nine-twenty AM. Lowering his pen and bowing his head slightly with genuine remorse softening his stern face, a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp dark olive-green half-sleeve collared shirt, dark trousers and black wristwatch listens silently as a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a pale sky-gray cotton sari and simple blouse and bare empty earlobes speaks without raising her voice. Medium two-shot, quiet bird chirps, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar (remorseful apologetic Bengali): “আমাদের ওপরে চাপ থাকে খালা, কাল অত কড়া বলা ঠিক হয়নি।”
+Jahanara (dignified gentle Bengali): “কাজ করুন, কিন্তু গরিবের অসহায়ত্ব নিয়ে সবার সামনে খেলবেন না।”
+Name this output: 064
+
+--------------------------------------------------------------------------------
+CLIP_065 | Act 2 | Sc 07
+REF_IMAGES: CHAR_04 — JABBAR.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Veranda steps in warm morning daylight at nine-twenty-five AM. Tearing a clean blank-backed receipt facing away from camera and handing it respectfully to a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a pale sky-gray cotton sari and simple blouse and bare empty earlobes in pale sky-gray sari, a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp dark olive-green half-sleeve collared shirt, dark trousers and black wristwatch speaks softly. Medium two-shot, gentle paper tear, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar (respectful soft Bengali): “এই নিন পঁচিশ হাজারের রসিদ, বাকি দুই লাখ পঁচাত্তর হাজার এখনো আছে।”
+Jahanara (sincere polite Bengali): “রসিদ রাখলাম, এবার কালকের কথা অনুযায়ী ফরমের ফটোকপি দিন!”
+Name this output: 065
+
+--------------------------------------------------------------------------------
+CLIP_066 | Act 2 | Sc 07
+REF_IMAGES: CHAR_04 — JABBAR.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same veranda beside the brown office shoulder bag at nine-thirty AM. Hesitating briefly before pulling a blank-backed folded loan duplicate turned away from camera out of his red file, a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp dark olive-green half-sleeve collared shirt, dark trousers and black wristwatch extends it toward a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a pale sky-gray cotton sari and simple blouse and bare empty earlobes. Medium two-shot, crisp file rustle, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar (hesitant honest Bengali): “নিন দেখুন, ওতে তো আপনারই টিপসই আর সাক্ষী সোহেলের সই!”
+Jahanara (shocked realizing Bengali): “টিপসইটা ভাতার কাগজ বলে নিয়েছিল, আজ আপনার সামনেই দেখব সব।”
+Name this output: 066
+
+--------------------------------------------------------------------------------
+CLIP_067 | Act 2 | Sc 07
+REF_IMAGES: CHAR_01 — JAHANARA.png; CHAR_04 — JABBAR.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Veranda beside the wooden pillar at nine-thirty-five AM. Wearing her thin silver-rimmed glasses looking at the hidden front edge of the folded paper turned away from camera, a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a pale sky-gray cotton sari and simple blouse and bare empty earlobes points intently while a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp dark olive-green half-sleeve collared shirt, dark trousers and black wristwatch confirms seriously. Medium close two-shot, faint paper flutter, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jahanara (alert pointing Bengali): “দেখুন, ফরমে আমার ছবি আর সাক্ষীর ঘরে ঢাকার নতুন ঠিকানা!”
+Jabbar (confirming grave Bengali): “হ্যাঁ, আপনার ছেলেই ছবির ফটোকপি আর ঠিকানা দিয়ে গেছে।”
+Name this output: 067
+
+--------------------------------------------------------------------------------
+CLIP_068 | Act 2 | Sc 07
+REF_IMAGES: CHAR_01 — JAHANARA.png; CHAR_04 — JABBAR.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same veranda close two-shot at nine-forty AM. Quickly pulling the blank-backed courier slip from her dark maroon cloth bag and holding both backs-to-camera edges side by side, a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a pale sky-gray cotton sari and simple blouse and bare empty earlobes makes a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp dark olive-green half-sleeve collared shirt, dark trousers and black wristwatch lean in amazed. Medium two-shot, paper rustling, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jahanara (urgent proving Bengali): “ভাই, দেখুন তো এই কুরিয়ার স্লিপ আর ফরমের ঠিকানা কি এক নয়!”
+Jabbar (amazed shocked Bengali): “আরে! দুটোই তো ঢাকার একই রাস্তা আর একই বাড়ির নম্বর!”
+Name this output: 068
+
+--------------------------------------------------------------------------------
+CLIP_069 | Act 2 | Sc 07
+REF_IMAGES: CHAR_04 — JABBAR.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Veranda wooden stool in morning light at nine-forty-five AM. Looking up from his ledger with genuine sympathy in his dark eyes, a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp dark olive-green half-sleeve collared shirt, dark trousers and black wristwatch nods gently while a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a pale sky-gray cotton sari and simple blouse and bare empty earlobes voices her growing dread over the missing property deed. Medium two-shot, soft morning wind, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar (sympathetic reassuring Bengali): “ছেলে আপনাকে ভাতার কার্ড বলে ঠকিয়েছে, এখন বিশ্বাস হচ্ছে খালা!”
+Jahanara (fearful worried Bengali): “আমার মূল দলিলও ট্রাংকে পাচ্ছি না ভাই, সেটাই ভয় লাগছে!”
+Name this output: 069
+
+--------------------------------------------------------------------------------
+CLIP_070 | Act 2 | Sc 07
+REF_IMAGES: CHAR_04 — JABBAR.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Open veranda edge near the courtyard at nine-fifty AM. Zipping the red file neatly back inside his brown bag before departing, a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp dark olive-green half-sleeve collared shirt, dark trousers and black wristwatch writes down a hidden contact slip turned away and hands it supportively to a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a pale sky-gray cotton sari and simple blouse and bare empty earlobes. Medium two-shot, zipper zip sound, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar (helpful earnest Bengali): “ফরমে সোহেলের দ্বিতীয় নম্বর আছে, কাল একবার রিং হয়ে বন্ধ হয়েছিল।”
+Jahanara (grateful firm Bengali): “নম্বর দিন ভাই, ঢাকায় গেলে আপনি আমার সাক্ষী হবেন!”
+Name this output: 070
+
+--------------------------------------------------------------------------------
+CLIP_071 | Act 2 | Sc 08
+REF_IMAGES: CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dhaka apartment inner closet corner in bright midday light at one PM. Opening the wooden wardrobe and reaching smoothly into the inner pocket of the hanging jacket, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, long black hair in a half-up clip, tiny subtle nose stud, wearing a pastel-peach cotton salwar kameez with matching light dupatta pulls out hidden items carefully. Medium shot, quiet fabric rustle, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mithila (focused discovering Bengali): “কাল রাতে এই জ্যাকেটের ভেতরই তো ছোট ফোনটা ঢোকাল সোহেল!”
+Mithila (tense shocked Bengali): “এই যে ফোন, আর সাথে লাল মলাটের একটা ভাঁজ করা কার্ডও আছে!”
+Name this output: 071
+
+--------------------------------------------------------------------------------
+CLIP_072 | Act 2 | Sc 08
+REF_IMAGES: CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dhaka apartment living room beside the glass coffee table at one-oh-five PM. Holding open a small unlabelled red folded card turned completely away from camera and glancing at its hidden inside photo and figures, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, long black hair in a half-up clip, tiny subtle nose stud, wearing a pastel-peach cotton salwar kameez with matching light dupatta gasps in horror. Medium close-up, sharp intake of breath, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mithila (horrified gasped Bengali): “আল্লাহ! এই ছবিটা তো আম্মার, আর ওপরে ৩ লাখের লোন!”
+Mithila (outraged trembling Bengali): “তার মানে মায়ের নামে লোন তুলে কিস্তির টাকায় ফ্ল্যাট সাজিয়েছ!”
+Name this output: 072
+
+--------------------------------------------------------------------------------
+CLIP_073 | Act 2 | Sc 08
+REF_IMAGES: CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same glass coffee table at one-ten PM. Dropping the closed red card gently onto the glass tabletop with trembling hands as hot tears spill down her cheeks in disgust, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, long black hair in a half-up clip, tiny subtle nose stud, wearing a pastel-peach cotton salwar kameez with matching light dupatta stares down unblinkingly. Medium close-up, faint card tap on glass, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mithila (betrayed disgusted Bengali): “মায়ের নামে ঋণ তুলে আমাকে মিথ্যা শাড়ি আর বালা দিচ্ছে!”
+Mithila (resolute rejecting Bengali): “এই অন্যায়ের টাকার বিলাসিতা এক মুহূর্তও গায়ে রাখব না!”
+Name this output: 073
+
+--------------------------------------------------------------------------------
+CLIP_074 | Act 2 | Sc 08
+REF_IMAGES: CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dhaka apartment sofa corner at one-fifteen PM. Picking up the small unlit dark button phone from the glass table and holding down its power key with taut jaw, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, long black hair in a half-up clip, tiny subtle nose stud, wearing a pastel-peach cotton salwar kameez with matching light dupatta waits intently. Medium close-up, tiny button clicks, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mithila (tense expectant Bengali): “আগে ফোনটা খুলে দেখি, কাল রাতে কার এত জরুরি কল আসছিল!”
+Mithila (determined steady Bengali): “সোহেল কী পরিমাণ মিথ্যা আমাকে বলেছে, সব সত্যি জানতে হবে।”
+Name this output: 074
+
+--------------------------------------------------------------------------------
+CLIP_075 | Act 2 | Sc 08
+REF_IMAGES: CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same apartment living room by the curtains at one-twenty PM. Startling slightly as the unlit dark phone chimes loudly with an incoming call and holding it tightly to her ear, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, long black hair in a half-up clip, tiny subtle nose stud, wearing a pastel-peach cotton salwar kameez with matching light dupatta answers sharply. Medium close-up, crisp phone ringtone then pickup click, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mithila (startled guarded Bengali): “হ্যালো? কে বলছেন? আমি সোহেলের... মানে ও বাড়িতে নেই এখন!”
+Mithila (urgent questioning Bengali): “আপনি কে বলছেন বলুন, আমার শাশুড়ি আম্মার কী হয়েছে!”
+Name this output: 075
+
+--------------------------------------------------------------------------------
+CLIP_076 | Act 2 | Sc 08
+REF_IMAGES: CHAR_04 — JABBAR.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Simple wooden rural office desk in bright afternoon light at one-twenty-five PM. Sitting beside his closed red file holding an unlit phone to his ear in dark olive-green shirt, a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp dark olive-green half-sleeve collared shirt, dark trousers and black wristwatch spills the harsh truth angrily. Medium shot, quiet office room tone, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar (blunt angry Bengali): “আমি সমিতির ম্যানেজার জব্বার, সোহেল মায়ের নামে ৩ লাখ লোন নিয়েছেন!”
+Jabbar (shocked sympathetic Bengali): “আজ সকালে ওনার মা কানের দুল বেচে ২৫ হাজার দিয়েছেন!”
+Name this output: 076
+
+--------------------------------------------------------------------------------
+CLIP_077 | Act 2 | Sc 08
+REF_IMAGES: CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dhaka apartment living room beside the gray-cream sofa at one-thirty PM. Covering her mouth with one hand over the unlit phone held to her ear as quiet sobs shake her shoulders, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, long black hair in a half-up clip, tiny subtle nose stud, wearing a pastel-peach cotton salwar kameez with matching light dupatta listens in disbelief. Medium close-up, choked breath over phone call, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mithila (heartbroken sobbing Bengali): “কানের দুল বিক্রি! আর গতকাল সবাইকে ডেকে নাকি আম্মাকে অপমান করা হয়েছে?”
+Mithila (pained bitter Bengali): “আমাকে বলেছিল ব্যবসার লাভ! আমি কত বড় অন্ধ ছিলাম ভাই!”
+Name this output: 077
+
+--------------------------------------------------------------------------------
+CLIP_078 | Act 2 | Sc 08
+REF_IMAGES: CHAR_04 — JABBAR.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Rural office wooden desk with red ledger open away from camera at one-thirty-five PM. Softening his stern voice upon hearing her cry through the phone, a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp dark olive-green half-sleeve collared shirt, dark trousers and black wristwatch checks his hidden ledger lines and warns gravely. Medium shot, gentle page turn, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar (grave urgent Bengali): “এখনো ২ লাখ ৭৫ হাজার বাকি, পরের কিস্তিতে ঘরও টিকবে না!”
+Jabbar (earnest pleading Bengali): “আপনি সত্য জেনে চুপ থাকলে মায়ের বড় ক্ষতি হয়ে যাবে।”
+Name this output: 078
+
+--------------------------------------------------------------------------------
+CLIP_079 | Act 2 | Sc 08
+REF_IMAGES: CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dhaka apartment window beside sheer curtains at one-forty PM. Wiping her tears away cleanly with fierce dark eyes while holding the phone firmly to her ear, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, long black hair in a half-up clip, tiny subtle nose stud, wearing a pastel-peach cotton salwar kameez with matching light dupatta pledges full alliance. Medium close-up, firm steady breathing, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mithila (resolute allied Bengali): “আম্মাকে আর অপমান হতে দেব না, আপনার সাথে হাত মেলাচ্ছি!”
+Mithila (calculated brave Bengali): “সোহেল আসল সব কাগজ কোথায় রেখেছে তা চুপিচুপি বের করব।”
+Name this output: 079
+
+--------------------------------------------------------------------------------
+CLIP_080 | Act 2 | Sc 08
+REF_IMAGES: CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dhaka apartment balcony doorway clutching the curtain while lowering the phone from her ear at one-forty-five PM as an off-screen cheerful male voice finishes over the phone speaker. Staring coldly across the sunny balcony, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, long black hair in a half-up clip, tiny subtle nose stud, wearing a pastel-peach cotton salwar kameez with matching light dupatta locks her silent vow. Medium shot, distant phone speaker click, soft urban wind, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar (off-screen relieved male Bengali): “দারুণ হলো, আপনি পাশে থাকলে সোহেল আর পালাতে পারবে না!”
+Mithila (cold fierce Bengali): “অপেক্ষা করো সোহেল, মায়ের অশ্রুর হিসাব আমিই তুলব তোমার থেকে।”
+Name this output: 080
+
+--------------------------------------------------------------------------------
+CLIP_081 | Act 2 | Sc 09
+REF_IMAGES: CHAR_02 — SOHEL.png; CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dhaka apartment living room under warm afternoon light at five PM. Walking in casually with an unlabelled sweet box in his maroon-burgundy shirt, a twenty-eight-year-old clean-shaven Bangladeshi man with neatly styled dark hair wearing a smart deep maroon-burgundy collared casual shirt, dark trousers and sleek wristwatch smiles smoothly as a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, long black hair in a half-up clip, tiny subtle nose stud, wearing a pastel-peach cotton salwar kameez with matching light dupatta greets him calmly hiding everything behind poised grace. Medium two-shot, front door latch, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Sohel (boastful casual Bengali): “খুশির খবর, এক সপ্তাহে জমির বড় ডিল ফাইনাল হয়ে যাবে!”
+Mithila (sweet probing Bengali): “বাহ দারুণ! কাল রাতে তো আম্মার নম্বর দিলে না আমাকে?”
+Name this output: 081
+
+--------------------------------------------------------------------------------
+CLIP_082 | Act 2 | Sc 09
+REF_IMAGES: CHAR_02 — SOHEL.png; CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same Dhaka living room by the gray-cream sofa at five-oh-five PM. Tapping an unlit smartphone facing away while spinning glib lies, a twenty-eight-year-old clean-shaven Bangladeshi man with neatly styled dark hair wearing a smart deep maroon-burgundy collared casual shirt, dark trousers and sleek wristwatch stays oblivious as a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, long black hair in a half-up clip, tiny subtle nose stud, wearing a pastel-peach cotton salwar kameez with matching light dupatta steers him subtly toward paper secrets. Medium two-shot, quiet room hum, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Sohel (smooth lying Bengali): “গ্রামের টাওয়ারে সমস্যা, তাই মায়ের ফোন কানেক্ট হচ্ছিল না।”
+Mithila (innocent leading Bengali): “আচ্ছা, কাল বললে নতুন জমির কাগজ আছে, সেটা কিসের জমি?”
+Name this output: 082
+
+--------------------------------------------------------------------------------
+CLIP_083 | Act 2 | Sc 09
+REF_IMAGES: CHAR_02 — SOHEL.png; CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dhaka dining table with glass top at five-ten PM. Leaning back in his dining chair boasting loosely in his maroon shirt, a twenty-eight-year-old clean-shaven Bangladeshi man with neatly styled dark hair wearing a smart deep maroon-burgundy collared casual shirt, dark trousers and sleek wristwatch misses the sharp trap inside every innocent question from a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, long black hair in a half-up clip, tiny subtle nose stud, wearing a pastel-peach cotton salwar kameez with matching light dupatta. Medium two-shot, gentle chair creak, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Sohel (boastful careless Bengali): “শহরের বাইরে বায়না, পাঁচ লাখ টাকায় পুরো জমিটার কাজ পাকা!”
+Mithila (clever probing Bengali): “পাঁচ লাখের কাজ! তা এই জমির মালিক কি সাথেই আসবে?”
+Name this output: 083
+
+--------------------------------------------------------------------------------
+CLIP_084 | Act 2 | Sc 09
+REF_IMAGES: CHAR_02 — SOHEL.png; CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dining table in the same bright apartment at five-fifteen PM. Raising one finger impatiently to brush off further questions and asking for tea, a twenty-eight-year-old clean-shaven Bangladeshi man with neatly styled dark hair wearing a smart deep maroon-burgundy collared casual shirt, dark trousers and sleek wristwatch sits smugly as a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, long black hair in a half-up clip, tiny subtle nose stud, wearing a pastel-peach cotton salwar kameez with matching light dupatta rises graciously. Medium two-shot, light table tap, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Sohel (dismissive lazy Bengali): “ব্যবসার অত কথা তোমাকে বুঝতে হবে না, চা আনো তো।”
+Mithila (obedient poised Bengali): “যাচ্ছি, তুমি আরাম করো, আমি চায়ের পানি চাপাচ্ছি এখনই।”
+Name this output: 084
+
+--------------------------------------------------------------------------------
+CLIP_085 | Act 2 | Sc 09
+REF_IMAGES: CHAR_03 — MITHILA.png; CHAR_02 — SOHEL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dhaka apartment kitchen doorway peering silently through the half-drawn curtain into the living room at five-twenty PM. Watching secretly as a twenty-eight-year-old clean-shaven Bangladeshi man with neatly styled dark hair wearing a smart deep maroon-burgundy collared casual shirt, dark trousers and sleek wristwatch bends near the sofa slipping folded stamp paper into his black briefcase, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, long black hair in a half-up clip, tiny subtle nose stud, wearing a pastel-peach cotton salwar kameez with matching light dupatta memorizes every detail. Medium wide shot, crisp briefcase latch snap, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mithila (silent whispering Bengali): “ওই যে ব্রিফকেসে একটা স্ট্যাম্প কাগজ লুকাল সোহেল!”
+Mithila (laser-focused Bengali): “ওর ওই তালাবদ্ধ ব্রিফকেসের ভেতরেই নিশ্চয়ই আসল জালিয়াতি আছে!”
+Name this output: 085
+
+--------------------------------------------------------------------------------
+CLIP_086 | Act 2 | Sc 09
+REF_IMAGES: CHAR_04 — JABBAR.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Quiet rural village courtyard bench in warm golden sunset light at six PM. Walking through the open bamboo gate with bright hopeful eyes in his olive-green shirt, a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp dark olive-green half-sleeve collared shirt, dark trousers and black wristwatch brings good news to a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a pale sky-gray cotton sari and simple blouse and bare empty earlobes. Medium two-shot, warm evening bird chirps, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar (cheerful excited Bengali): “খালা, অবাক হবেন, দুপুরে বউমা মিথিলা আমার সাথে কথা বলেছে!”
+Jahanara (hopeful amazed Bengali): “মিথিলা! বউমা আপনার সাথে বলেছে? ও কি সত্যি জেনে গেছে?”
+Name this output: 086
+
+--------------------------------------------------------------------------------
+CLIP_087 | Act 2 | Sc 09
+REF_IMAGES: CHAR_04 — JABBAR.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Rural cottage veranda steps bathed in amber dusk at six-oh-five PM. Speaking kindly beside the black sewing machine, a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp dark olive-green half-sleeve collared shirt, dark trousers and black wristwatch shares the honest ally news as a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a pale sky-gray cotton sari and simple blouse and bare empty earlobes clasps her hands in emotion. Medium two-shot, gentle evening crickets, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar (sincere assuring Bengali): “হ্যাঁ খালা, সোহেল ব্যবসার গল্প শুনিয়েছিল, শুনে উনি ভীষণ রেগেছেন!”
+Jahanara (deeply touched Bengali): “আহা বউমা! পর হয়েও সে মায়ের কষ্টটা বুঝতে পারল ভাই!”
+Name this output: 087
+
+--------------------------------------------------------------------------------
+CLIP_088 | Act 2 | Sc 09
+REF_IMAGES: CHAR_04 — JABBAR.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same shaded veranda in fading twilight at six-ten PM. Dabbing happy tears on her sky-gray sari edge, a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a pale sky-gray cotton sari and simple blouse and bare empty earlobes suddenly sobers asking quietly about the missing house deed while a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp dark olive-green half-sleeve collared shirt, dark trousers and black wristwatch nods thoughtfully. Medium two-shot, quiet cricket hum, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar (assuring steady Bengali): “ভাবি সময় চেয়েছেন, সোহেলের লুকানো সব কাগজ খুঁজে বের করবেন।”
+Jahanara (anxious hopeful Bengali): “আমার মূল দলিলের খবরটা বউমাকে একটু দেখতে বলবেন ভাই।”
+Name this output: 088
+
+--------------------------------------------------------------------------------
+CLIP_089 | Act 2 | Sc 09
+REF_IMAGES: CHAR_03 — MITHILA.png; CHAR_02 — SOHEL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dhaka apartment dining table under chandelier light at six-thirty PM. Setting hot teacups gently on the table and casting a sharp sideways glance toward the briefcase keyhole as a twenty-eight-year-old clean-shaven Bangladeshi man with neatly styled dark hair wearing a smart deep maroon-burgundy collared casual shirt, dark trousers and sleek wristwatch sips tea casually, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, long black hair in a half-up clip, tiny subtle nose stud, wearing a pastel-peach cotton salwar kameez with matching light dupatta plans quietly. Medium two-shot, porcelain cup clink, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Sohel (smooth bragging Bengali): “শোনো, আগামী পরশু সকাল দশটায় বায়ার বাসায় আসবে পাঁচ লাখ নিয়ে!”
+Mithila (alert memorizing Bengali): “পরশুদিন দশটায়! ভালো, সেদিন আমি ঘর সুন্দর করে গুছিয়ে রাখব।”
+Name this output: 089
+
+--------------------------------------------------------------------------------
+CLIP_090 | Act 2 | Sc 09
+REF_IMAGES: CHAR_02 — SOHEL.png; CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dhaka apartment sofa corner at six-forty PM. Sighing comfortably as he rests the closed black briefcase beside the sofa armrest, a twenty-eight-year-old clean-shaven Bangladeshi man with neatly styled dark hair wearing a smart deep maroon-burgundy collared casual shirt, dark trousers and sleek wristwatch relaxes while a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, long black hair in a half-up clip, tiny subtle nose stud, wearing a pastel-peach cotton salwar kameez with matching light dupatta gazes steadily at the key lock. Medium two-shot, soft sofa cushion rustle, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Sohel (smug relaxing Bengali): “হ্যাঁ, বায়ার টাকা দিলে আমাদের নিজের ফ্ল্যাট কেনা সহজ হবে!”
+Mithila (cold determined Bengali): “দেরি নয়, কাল সোহেল বেরোলেই তোমার ব্রিফকেস খুলব আমি।”
+Name this output: 090
+
+--------------------------------------------------------------------------------
+CLIP_091 | Act 2 | Sc 10
+REF_IMAGES: CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bright sunlit Dhaka apartment balcony overlooking potted plants at ten AM on day three. Wearing a crisp mint-teal cotton salwar kameez with matching dupatta and holding an unlit phone to her ear right after the front door shuts, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, long black hair in a half-up clip, tiny subtle nose stud, wearing a crisp mint-teal cotton salwar kameez with matching dupatta listens to an off-screen urgent male voice through the phone. Medium shot, morning city breeze, phone voice, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mithila (urgent reporting Bengali): “জব্বার ভাই, সোহেল বেরোল, আমি এখন ওর ব্রিফকেসটা দেখব!”
+Jabbar (off-screen cautious male Bengali): “সাবধানে দেখুন, ওখানে খালার দলিল বা নকল কাগজ থাকতে পারে!”
+Name this output: 091
+
+--------------------------------------------------------------------------------
+CLIP_092 | Act 2 | Sc 10
+REF_IMAGES: CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dhaka apartment living room beside the glass coffee table at ten-oh-five AM. Unlocking the black briefcase cleanly with a small spare silver key while balancing the unlit phone near her shoulder, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, long black hair in a half-up clip, tiny subtle nose stud, wearing a crisp mint-teal cotton salwar kameez with matching dupatta lifts the lid carefully. Medium close-up, sharp metallic lock click, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mithila (tense excited Bengali): “ভাগ্যিস ঘরের সব তালায় ডুপ্লিকেট চাবি রেখে দিয়েছিলাম আমি!”
+Jabbar (off-screen alert male Bengali): “কী পেলেন ভেতরে ভাবি? আমাকে ফোনে সাথে সাথেই বলুন তো!”
+Name this output: 092
+
+--------------------------------------------------------------------------------
+CLIP_093 | Act 2 | Sc 10
+REF_IMAGES: CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same glass coffee table in bright daylight at ten-ten AM. Drawing out the blank-backed red deed cover and a folded draft paper turned completely away from camera from the briefcase, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, long black hair in a half-up clip, tiny subtle nose stud, wearing a crisp mint-teal cotton salwar kameez with matching dupatta whispers in shock to the off-screen voice on her phone. Medium close-up, stiff paper rustle, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mithila (horrified shocked Bengali): “আল্লাহ! এখানে আম্মার দলিল আর ভিটা পাঁচ লাখে বায়নার খসড়া!”
+Jabbar (off-screen outraged male Bengali): “কী বললেন! মানে মায়ের ভিটাটাই পাঁচ লাখে বেচার ছক কষেছে!”
+Name this output: 093
+
+--------------------------------------------------------------------------------
+CLIP_094 | Act 2 | Sc 10
+REF_IMAGES: CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Living room glass coffee table at ten-fifteen AM. Turning the hidden front edge slightly toward herself while keeping backs facing the camera completely, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, long black hair in a half-up clip, tiny subtle nose stud, wearing a crisp mint-teal cotton salwar kameez with matching dupatta gasps at the copied thumbprint mark as the off-screen male caller exclaims through the phone speaker. Medium close-up, tense silence, crisp breath, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mithila (disgusted accusing Bengali): “খসড়ার নিচে আম্মার টিপসইটা জাল করে বসিয়েছে ও!”
+Jabbar (off-screen stunned male Bengali): “সর্বনাশ! লোনে ভাতার প্রতারণা, আর জাল টিপসইয়ে পুরো ভিটা গায়েব!”
+Name this output: 094
+
+--------------------------------------------------------------------------------
+CLIP_095 | Act 2 | Sc 10
+REF_IMAGES: CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same living room beside her black leather document bag at ten-twenty AM. Tucked neatly deep inside her leather document bag with the phone still held steady, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, long black hair in a half-up clip, tiny subtle nose stud, wearing a crisp mint-teal cotton salwar kameez with matching dupatta secures both hidden papers as the off-screen caller urges swift action. Medium shot, soft leather bag zipper sound, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mithila (swift decisive Bengali): “মূল দলিল আর বায়না খসড়া দুটোই ব্যাগে সরিয়ে রাখলাম ভাই।”
+Jabbar (off-screen decisive male Bengali): “দারুণ! আজ রাতেই আম্মাকে নিয়ে আসতে বলুন, আর দেরি নয়।”
+Name this output: 095
+
+--------------------------------------------------------------------------------
+CLIP_096 | Act 2 | Sc 10
+REF_IMAGES: CHAR_04 — JABBAR.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Rural village office wooden desk in bright morning sun at ten-twenty-five AM. Gathering his unlabelled red file and office ledger quickly into his brown shoulder bag while holding an unlit phone to his ear, a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp dark olive-green half-sleeve collared shirt, dark trousers and black wristwatch listens to an off-screen crisp female voice over the phone. Medium shot, fast paper stacking, zipper sound, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar (urgent confirming Bengali): “আমি আজই খালাকে নিয়ে সন্ধ্যার গাড়িতে ঢাকার উদ্দেশ্যে রওনা দিচ্ছি ভাবি।”
+Mithila (off-screen steady female Bengali): “আম্মাকে বলবেন, কাল সকাল সাড়ে নয়টার মধ্যেই আমি গেট খুলে দেব!”
+Name this output: 096
+
+--------------------------------------------------------------------------------
+CLIP_097 | Act 2 | Sc 10
+REF_IMAGES: CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dhaka apartment living room beside the gray-cream sofa at ten-thirty AM. Locking the empty black briefcase cleanly back onto the sofa corner without leaving a trace, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, long black hair in a half-up clip, tiny subtle nose stud, wearing a crisp mint-teal cotton salwar kameez with matching dupatta speaks firmly into the unlit phone. Medium close-up, crisp briefcase click, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mithila (cool strategic Bengali): “ব্রিফকেস খালি থাকল, কাল বায়ারের আগেই আম্মাকে ঘরে ঢোকাব আমি।”
+Jabbar (off-screen firm male Bengali): “আর সাক্ষী হিসেবে আমি লাল ফাইল নিয়েই হাজির হব।”
+Name this output: 097
+
+--------------------------------------------------------------------------------
+CLIP_098 | Act 2 | Sc 10
+REF_IMAGES: CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same bright living room ending the phone call at ten-thirty-five AM. Resting one hand resolutely on her zipped black leather document bag, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, long black hair in a half-up clip, tiny subtle nose stud, wearing a crisp mint-teal cotton salwar kameez with matching dupatta lets out a determined breath with fearless dark eyes. Medium close-up, phone end click, quiet determination, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mithila (steely confident Bengali): “সব প্রমাণ আর দলিল এখন আমার হাতের মুঠোয় চলে এসেছে সোহেল।”
+Mithila (resolute steady Bengali): “কাল সকালে তোমার মিথ্যা আভিজাত্যের শেষ দিন হতে যাচ্ছে!”
+Name this output: 098
+
+--------------------------------------------------------------------------------
+CLIP_099 | Act 2 | Sc 10
+REF_IMAGES: CHAR_02 — SOHEL.png; CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dhaka apartment living room at one PM. Walking back in holding his crisp light-blue formal shirt sleeves neat and glancing smugly at the locked black briefcase beside the sofa, a twenty-eight-year-old clean-shaven Bangladeshi man with neatly styled dark hair wearing a crisp light-blue formal button-up shirt, dark trousers and sleek wristwatch speaks triumphantly while a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, long black hair in a half-up clip, tiny subtle nose stud, wearing a crisp mint-teal cotton salwar kameez with matching dupatta answers from the dining side with quiet irony. Medium two-shot, brief briefcase check pat, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Sohel (smug gloating Bengali): “বায়ার পরশু নয়, কাল এগারোটায় পাঁচ লাখের চেক আনবে ফ্ল্যাটে!”
+Mithila (cool ironic Bengali): “কাল এগারোটায়! বাহ, কাল সকালেই তাহলে ঘরে দারুণ চমক থাকছে।”
+Name this output: 099
+
+--------------------------------------------------------------------------------
+CLIP_100 | Act 2 | Sc 10
+REF_IMAGES: CHAR_03 — MITHILA.png; CHAR_02 — SOHEL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dhaka apartment kitchen archway looking back toward the living room sofa at one-ten PM. Leaning coolly against the doorway watching a twenty-eight-year-old clean-shaven Bangladeshi man with neatly styled dark hair wearing a crisp light-blue formal button-up shirt, dark trousers and sleek wristwatch pat his empty briefcase in his light-blue shirt, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, long black hair in a half-up clip, tiny subtle nose stud, wearing a crisp mint-teal cotton salwar kameez with matching dupatta holds a silent sharp edge. Medium two-shot, soft afternoon quiet, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mithila (sharp cryptic Bengali): “এগারোটার বায়ারের আগেই কাল দশটায় তোমার আসল বায়ার আসবে!”
+Sohel (oblivious confident Bengali): “বায়ার এলেই সব সমস্যার সমাধান, তুমি শুধু দরজা খুলে দিও।”
+Name this output: 100
+
+--------------------------------------------------------------------------------
+CLIP_101 | Act 2 | Sc 11
+REF_IMAGES: CHAR_04 — JABBAR.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Rural cottage courtyard in golden four PM afternoon sunlight. Striding swiftly through the bamboo gate carrying his red file in olive-green shirt, a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp dark olive-green half-sleeve collared shirt, dark trousers and black wristwatch beckons urgently to a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a pale sky-gray cotton sari and simple blouse and bare empty earlobes stepping down from the veranda. Medium two-shot, fast footsteps on dirt yard, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar (urgent breathless Bengali): “খালা! তৈরি হয়ে নিন, বউমা ফোন করে সব বলেছেন!”
+Jahanara (startled anxious Bengali): “কী হয়েছে ভাই? দলিলের খোঁজ পেলেন নাকি বউমার কাছে!”
+Name this output: 101
+
+--------------------------------------------------------------------------------
+CLIP_102 | Act 2 | Sc 11
+REF_IMAGES: CHAR_04 — JABBAR.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Tin-roofed shaded veranda corner at four-oh-five PM. Leaning close to speak in hushed urgent tones beside the covered sewing machine, a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp dark olive-green half-sleeve collared shirt, dark trousers and black wristwatch reveals the briefcase discovery as a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a pale sky-gray cotton sari and simple blouse and bare empty earlobes freezes stiffly. Medium two-shot, hushed urgent voices, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar (serious horrified Bengali): “ব্রিফকেসে মূল দলিল আর ৫ লাখে বায়নার জাল খসড়া ছিল!”
+Jahanara (devastated trembling Bengali): “শেষ ভিটাও ও জাল টিপসইয়ে বেচে দিতে চেয়েছিল ভাই!”
+Name this output: 102
+
+--------------------------------------------------------------------------------
+CLIP_103 | Act 2 | Sc 11
+REF_IMAGES: CHAR_04 — JABBAR.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same shaded veranda beside the wooden post at four-ten PM. Pressing one palm steady against the rough timber post as fierce unyielding fire replaces her tears, a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a pale sky-gray cotton sari and simple blouse and bare empty earlobes listens while a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp dark olive-green half-sleeve collared shirt, dark trousers and black wristwatch speaks firmly. Medium two-shot, steady afternoon breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar (reassuring firm Bengali): “ভয় নেই, মিথিলা ভাবি দুটো কাগজই লুকিয়ে রেখেছেন!”
+Jahanara (fearless determined Bengali): “আর দেরি নয় ভাই, আজ রাতেই আপনার সাথে ঢাকা যাব!”
+Name this output: 103
+
+--------------------------------------------------------------------------------
+CLIP_104 | Act 2 | Sc 11
+REF_IMAGES: CHAR_01 — JAHANARA.png; CHAR_04 — JABBAR.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Inside the rural room beside the open maroon metal trunk at four-fifteen PM. Packing a neat folded off-white sari with thin navy border plus the hidden receipt and courier slip into her maroon shoulder bag, a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a pale sky-gray cotton sari and simple blouse and bare empty earlobes stands ready beside a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp dark olive-green half-sleeve collared shirt, dark trousers and black wristwatch. Medium two-shot, crisp cloth folding, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jahanara (resolute steady Bengali): “রসিদ আর কুরিয়ার স্লিপ নিয়ে কাল ওর ফ্ল্যাটে দাঁড়াব।”
+Jabbar (firm supportive Bengali): “আমার ফাইল সাথেই আছে, কাল দশটার আগেই সব হিসাব মিটবে।”
+Name this output: 104
+
+--------------------------------------------------------------------------------
+CLIP_105 | Act 2 | Sc 11
+REF_IMAGES: CHAR_04 — JABBAR.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Rural courtyard near the wooden cottage door at four-twenty PM. Respectfully lifting the cloth bundle and heavier bag onto his own shoulder, a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp dark olive-green half-sleeve collared shirt, dark trousers and black wristwatch waits by the gate while a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a pale sky-gray cotton sari and simple blouse and bare empty earlobes looks back once with quiet resolve. Medium two-shot, padlock click on door, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar (respectful caring Bengali): “আপনার ব্যাগ দিন খালা, আপনি আস্তে গেটে চলে আসুন।”
+Jahanara (deeply grateful Bengali): “ছেলে যা করেনি, পরের ছেলে আর বউমা আজ সেটাই করছে।”
+Name this output: 105
+
+--------------------------------------------------------------------------------
+CLIP_106 | Act 2 | Sc 11
+REF_IMAGES: CHAR_02 — SOHEL.png; CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dhaka apartment living hall mirror and sofa area at seven PM. Smoothing his light-blue formal shirt collar before the mirror, a twenty-eight-year-old clean-shaven Bangladeshi man with neatly styled dark hair wearing a crisp light-blue formal button-up shirt, dark trousers and sleek wristwatch gives instructions smugly while a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, long black hair in a half-up clip, tiny subtle nose stud, wearing a crisp mint-teal cotton salwar kameez with matching dupatta quietly zips a dark bag nearby. Medium two-shot, soft zipper sound, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Sohel (smug instructing Bengali): “কাল দশটায় ঘর গুছিয়ে রেখো, এগারোটায় বায়ার এলেই পাঁচ লাখ পাব!”
+Mithila (calm cryptic Bengali): “সব তৈরি সোহেল, কাল দশটায়ই আসল মেহমান ঘরে ঢুকবেন!”
+Name this output: 106
+
+--------------------------------------------------------------------------------
+CLIP_107 | Act 2 | Sc 11
+REF_IMAGES: CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dhaka apartment closet shelf in soft evening room light at seven-fifteen PM. Placing two velvet jewelry boxes neatly inside a separate black pouch inside the closet without hesitation, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, long black hair in a half-up clip, tiny subtle nose stud, wearing a crisp mint-teal cotton salwar kameez with matching dupatta shuts the shelf door cleanly. Medium shot, gentle box click, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mithila (disgusted rejecting Bengali): “মায়ের ঘাম ঝরানো টাকায় কেনা প্রতিটা জিনিস কাল ফেরত দেব আমি।”
+Mithila (cold final Bengali): “আর কাল থেকেই এই প্রতারকের সাথে কোনো সম্পর্ক রাখব না।”
+Name this output: 107
+
+--------------------------------------------------------------------------------
+CLIP_108 | Act 2 | Sc 11
+REF_IMAGES: CHAR_01 — JAHANARA.png; CHAR_04 — JABBAR.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Rural bamboo gate bathed in deep golden-orange dusk at five-thirty PM. Locking the outer bamboo gate chain carefully behind her and walking beside a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp dark olive-green half-sleeve collared shirt, dark trousers and black wristwatch down the quiet dirt lane, a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a pale sky-gray cotton sari and simple blouse and bare empty earlobes leaves with quiet steel. Medium wide shot, evening crickets, steady footsteps, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jahanara (resolute brave Bengali): “কাল সকালে সত্যের মুখোমুখি না হয়ে আর ঘরে ফিরছি না আমি।”
+Jabbar (steady faithful Bengali): “আল্লাহর ওপর ভরসা রাখুন খালা, অন্যায়ের পরাজয় কালই হবে।”
+Name this output: 108
+
+--------------------------------------------------------------------------------
+CLIP_109 | Act 2 | Sc 11
+REF_IMAGES: CHAR_04 — JABBAR.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Quiet empty brick highway bus waiting bench in warm dusk light at six PM. Opening his red file turned away from camera under the shelter light to trace tomorrow morning steps, a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp dark olive-green half-sleeve collared shirt, dark trousers and black wristwatch briefs a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a pale sky-gray cotton sari and simple blouse and bare empty earlobes sitting intently beside him. Medium two-shot, faint distant road hum, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar (tactical careful Bengali): “কাল সাড়ে নয়টায় ফ্ল্যাটের নিচে পৌঁছাব, তারপর ভাবি দরজা খুলবেন।”
+Jahanara (attentive firm Bengali): “আগে আমি একা ওপরে গিয়ে ওর মুখ থেকে সব মিথ্যা শুনব ভাই।”
+Name this output: 109
+
+--------------------------------------------------------------------------------
+CLIP_110 | Act 2 | Sc 11
+REF_IMAGES: CHAR_01 — JAHANARA.png; CHAR_04 — JABBAR.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same dusky country lane stepping toward the waiting bus area at six-fifteen PM. Clutching her cloth bag tightly in pale sky-gray sari alongside a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp dark olive-green half-sleeve collared shirt, dark trousers and black wristwatch carrying the heavy bundle, a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a pale sky-gray cotton sari and simple blouse and bare empty earlobes walks forward unafraid. Medium two-shot, steady footsteps at twilight, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jahanara (unbending stern Bengali): “অভিশাপ নয়, ছেলের কর্মই ওকে কাল কাঠগড়ায় দাঁড় করাবে!”
+Jabbar (encouraging brisk Bengali): “চলুন খালা, গাড়ি এসেছে, সকালেই দেখা হবে মিথিলার সাথে।”
+Name this output: 110
+
+--------------------------------------------------------------------------------
+CLIP_111 | Act 2 | Sc 12
+REF_IMAGES: CHAR_01 — JAHANARA.png; CHAR_04 — JABBAR.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Simple clean Dhaka guest-room table in soft night light at nine-thirty PM. Wearing her serene off-white cotton sari with thin navy border, a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a serene off-white cotton sari with thin navy border and bare empty earlobes holds an unlit phone to her ear beside a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp dark olive-green half-sleeve collared shirt, dark trousers and black wristwatch as an off-screen quiet female voice speaks over the phone. Medium two-shot, quiet urban indoor stillness, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mithila (off-screen careful female Bengali): “আসসালামু আলাইকুম আম্মা, ঢাকায় পৌঁছেছেন শুনেই বুক থেকে পাথর নামল!”
+Jahanara (calm alert Bengali): “ওয়ালাইকুম আসসালাম মা! আমার মতো অভাগী মায়ের কথাও ভাবলি তুই!”
+Name this output: 111
+
+--------------------------------------------------------------------------------
+CLIP_112 | Act 2 | Sc 12
+REF_IMAGES: CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dhaka apartment balcony dimly lit by distant city glow at nine-thirty-five PM. Leaning softly against the open balcony door in mint-teal salwar kameez holding her unlit phone down low, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, long black hair in a half-up clip, tiny subtle nose stud, wearing a crisp mint-teal cotton salwar kameez with matching dupatta arranges morning entry with the off-screen elder voice. Medium close-up, hush of night wind, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mithila (hushed exact Bengali): “কাল সাড়ে নয়টায় বিল্ডিংয়ের নিচে এলেই আমি গেট খুলব!”
+Jahanara (off-screen cautious elder Bengali): “সোহেল যেন না বোঝে মা, ও আবার না পালিয়ে যায়!”
+Name this output: 112
+
+--------------------------------------------------------------------------------
+CLIP_113 | Act 2 | Sc 12
+REF_IMAGES: CHAR_01 — JAHANARA.png; CHAR_04 — JABBAR.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same simple Dhaka guest-room table at nine-forty PM. Wiping her thin glasses calmly and holding the unlit phone steadily while a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp dark olive-green half-sleeve collared shirt, dark trousers and black wristwatch sits watchfully beside his red file, a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a serene off-white cotton sari with thin navy border and bare empty earlobes confirms proof with the off-screen daughter-in-law voice. Medium two-shot, gentle glasses cloth wipe, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jahanara (steady confirming Bengali): “বউমা, জব্বার ভাই বলেছেন রসিদ আর কুরিয়ার স্লিপ সাথেই আছে!”
+Mithila (off-screen reassuring female Bengali): “বায়নার খসড়া আর দলিল আমার কালো ব্যাগেই নিরাপদ আম্মা।”
+Name this output: 113
+
+--------------------------------------------------------------------------------
+CLIP_114 | Act 2 | Sc 12
+REF_IMAGES: CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dhaka apartment balcony railing at nine-forty-five PM. Gripping the iron railing gently in cool blue night light with the unlit phone pressed to her ear, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, long black hair in a half-up clip, tiny subtle nose stud, wearing a crisp mint-teal cotton salwar kameez with matching dupatta listens silently to the off-screen elder promise and vows firmly. Medium close-up, soft night breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mithila (firm loyal Bengali): “আমার ছেলে-স্বামী অন্যায় করেছে বলে আমি পাপের ভাগ নেব না আম্মা!”
+Jahanara (off-screen blessed elder Bengali): “তুই পাশে থাকলে আমার আর কোনো ভয় নেই রে মা।”
+Name this output: 114
+
+--------------------------------------------------------------------------------
+CLIP_115 | Act 2 | Sc 12
+REF_IMAGES: CHAR_03 — MITHILA.png; CHAR_02 — SOHEL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Dhaka apartment living room hallway in soft evening lamp glow at nine-fifty PM. Tucking the unlit phone smoothly behind her dupatta fold just as a twenty-eight-year-old clean-shaven Bangladeshi man with neatly styled dark hair wearing a crisp light-blue formal button-up shirt, dark trousers and sleek wristwatch steps drowsily into the doorway in his light-blue shirt, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, long black hair in a half-up clip, tiny subtle nose stud, wearing a crisp mint-teal cotton salwar kameez with matching dupatta keeps calm poise. Medium two-shot, quiet footsteps on tile, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Sohel (sleepy suspicious Bengali): “মিথিলা, এত রাতে ব্যালকনিতে কার সাথে ফিসফিস করছ তুমি?”
+Mithila (casual composed Bengali): “বাবার সাথে কথা বললাম, একটু ভালোমন্দ খোঁজ নিয়েই আসছি ঘরে!”
+Name this output: 115
+
+--------------------------------------------------------------------------------
+CLIP_116 | Act 2 | Sc 12
+REF_IMAGES: CHAR_02 — SOHEL.png; CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same dimly lit apartment living hall at nine-fifty-five PM. Yawning carelessly while adjusting his cufflinks and buying her excuse without question, a twenty-eight-year-old clean-shaven Bangladeshi man with neatly styled dark hair wearing a crisp light-blue formal button-up shirt, dark trousers and sleek wristwatch turns toward the inner hallway while a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, long black hair in a half-up clip, tiny subtle nose stud, wearing a crisp mint-teal cotton salwar kameez with matching dupatta watches him coolly. Medium two-shot, soft room hush, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Sohel (drowsy gullible Bengali): “আচ্ছা জলদি ঘুমাও, কাল সকালে বড় বায়ার এলে চা-নাশতা লাগবে।”
+Mithila (cold ironic Bengali): “একদম চিন্তা কোরো না, কাল সকাল দশটায় সব হিসাব রেডি থাকবে!”
+Name this output: 116
+
+--------------------------------------------------------------------------------
+CLIP_117 | Act 2 | Sc 12
+REF_IMAGES: CHAR_04 — JABBAR.png; CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Clean Dhaka guest-room desk at ten PM. Stacking his unlabelled red file neatly beside the wall table in his olive-green shirt, a forty-two-year-old Bangladeshi loan officer with trimmed dark mustache, short dark hair with faint gray at temples, wearing a crisp dark olive-green half-sleeve collared shirt, dark trousers and black wristwatch bids goodnight respectfully while a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a serene off-white cotton sari with thin navy border and bare empty earlobes sits calmly upright. Medium two-shot, crisp file placement, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jabbar (respectful reassuring Bengali): “খালা, আপনি একটু ঘুমিয়ে নিন, কাল সকাল নয়টায়ই বেরিয়ে পড়ব আমরা।”
+Jahanara (sincere grateful Bengali): “আজ এতদিন পর বউমার কথায় মনে হচ্ছে সত্যিই আমি একা নই!”
+Name this output: 117
+
+--------------------------------------------------------------------------------
+CLIP_118 | Act 2 | Sc 12
+REF_IMAGES: CHAR_03 — MITHILA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Quiet Dhaka apartment kitchen corner under soft overhead glow at ten-oh-five PM. Unzipping her black leather document bag slightly to confirm the hidden folded deed cover inside without showing text, a twenty-five-year-old educated Bangladeshi woman with warm light-brown skin, long black hair in a half-up clip, tiny subtle nose stud, wearing a crisp mint-teal cotton salwar kameez with matching dupatta whispers with steady eyes. Medium close-up, soft bag zip, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Mithila (verifying calm Bengali): “মূল দলিল আর বায়না খসড়া ঠিক আছে, সাথে লুকানো বাটন ফোনটাও।”
+Mithila (resolute quiet Bengali): “কাল সকাল দশটার পর আর কোনো মিথ্যাই টিকবে না সোহেল।”
+Name this output: 118
+
+--------------------------------------------------------------------------------
+CLIP_119 | Act 2 | Sc 12
+REF_IMAGES: CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Simple Dhaka guest-room beside the curtained window in quiet silver moonlight at ten-fifteen PM. Looking steadily out into the quiet city night in her off-white navy-bordered sari, a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a serene off-white cotton sari with thin navy border and bare empty earlobes steels her resolve. Medium close-up, soft peaceful night silence, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jahanara (steady determined Bengali): “কালকের সূর্য ওঠার সাথেই আমার অপমানের জবাব শুরু হবে!”
+Jahanara (hopeful firm Bengali): “বউমা সাথে আছে, কাল সকাল থেকেই আমাদের নতুন লড়াই শুরু হবে!”
+Name this output: 119
+
+--------------------------------------------------------------------------------
+CLIP_120 | Act 2 | Sc 12
+REF_IMAGES: CHAR_01 — JAHANARA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same Dhaka guest-room lit by fresh early dawn glow at six AM. Lifting her dark maroon shoulder bag onto her arm in her off-white sari and looking straight into camera with quiet dignity, a fifty-five-year-old Bangladeshi widow mother with warm wheatish skin, natural age lines, graying dark hair in a neat low bun, wearing a serene off-white cotton sari with thin navy border and bare empty earlobes addresses viewers warmly. Medium close-up, gentle morning clarity, clean vocal, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Jahanara (warm dignified Bengali): “মায়ের সম্মান কখনো হার মানে না, গল্পটি ভালো লাগলে চ্যানেলটি সাবস্ক্রাইব করবেন।”
+Jahanara (inviting suspenseful Bengali): “কালকের পর্বে দেখুন শহরের ফ্ল্যাটে কীভাবে মুখোশ খুলে পড়বে সোহেলের!”
+Name this output: 120
+
