@@ -1,0 +1,726 @@
+================================================================================
+STAGE 5: VIDEO GENERATION PROMPTS — STORY 06 BATCH 2 (CLIPS 061–120)
+================================================================================
+Story: বিয়ের ঠিক তিন দিন আগে যোগাযোগ বন্ধ করে চলে গেল ভালোবাসার মানুষ—৭ বছর পর বৃষ্টির বিকেলে নিজের কফি শপে দেখা হতেই কী সত্য বেরোল?
+Model: Google Flow (Omni 1.2 Flash) | 360p | 10s | 16:9
+Strict Locks: Max 4 Permanent Refs Storywide | Max 3 REF_IMAGES/Clip | Zero Text | 25+ Cast
+
+--------------------------------------------------------------------------------
+CLIP_061 | Act 3 | Sc 08
+REF_IMAGES: CHAR_03 — RAFSAN.png; CHAR_04 — TANVIR.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Apartment living room beside the coffee table at six-twelve PM. Standing up firmly in his light sky-gray shirt and eyeglasses while holding up a blank-backed bank transfer slip turned away from camera, the thirty-four-year-old man confronts the thirty-two-year-old man in dark maroon-black blazer who answers defensively. Medium two-shot, crisp paper rustle, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafsan (firm exposing Bengali): “অথচ সেই বিদেশ যাওয়ার অগ্রিম টাকা থেকেই আমাদের বাড়ির ঋণ শোধ হয়েছিল তানভীর!”
+Tanvir (defensive smooth Bengali): “এসব পুরোনো গল্প এখন তাশরিফ বানিয়ে বলছে, যাতে আমাদের বাগদান ভেঙে যায়!”
+Name this output: 061
+
+--------------------------------------------------------------------------------
+CLIP_062 | Act 3 | Sc 08
+REF_IMAGES: CHAR_02 — TASHRIF.png; CHAR_04 — TANVIR.png; CHAR_03 — RAFSAN.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Apartment front doorway opening into the warm living room at six-fifteen PM. Stepping inside calmly wearing an off-white linen shirt, navy trousers and brown leather wristwatch as the thirty-four-year-old man in sky-gray shirt opens the door, the thirty-year-old man meets the startled gaze of the thirty-two-year-old man in dark blazer. Medium three-shot, crisp doorbell chime, door latch click, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tanvir (startled sharp Bengali): “আরে! তুমি এই বাসায় কী করছ তাশরিফ, রাফসান ভাইকে কী বোঝালে?”
+Tashrif (calm steady Bengali): “কিছুই বোঝাইনি তানভীর, শুধু সাত বছর আগের আমানতটা ফেরত নিতে এসেছি।”
+Name this output: 062
+
+--------------------------------------------------------------------------------
+CLIP_063 | Act 3 | Sc 08
+REF_IMAGES: CHAR_02 — TASHRIF.png; CHAR_04 — TANVIR.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Living room sofa corner at six-seventeen PM. Pulling his slim black leather briefcase closer beside him in his dark blazer and white shirt, the thirty-two-year-old man denies calmly while the thirty-year-old man in off-white linen shirt points steadily toward the briefcase. Medium two-shot, quiet room tone, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tashrif (calm firm Bengali): “তোমার ব্রিফকেসের ভেতরের পকেটে এখনো আমার হাতে লেখা হলদে খামটা আছে।”
+Tanvir (defensive denying Bengali): “এসব ভিত্তিহীন কথা, আমার ব্রিফকেসে কোনো ব্যক্তিগত চিঠি নেই!”
+Name this output: 063
+
+--------------------------------------------------------------------------------
+CLIP_064 | Act 3 | Sc 08
+REF_IMAGES: CHAR_01 — MEHERIN.png; CHAR_04 — TANVIR.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Living room center beside the coffee table at six-nineteen PM. Stepping forward firmly in her deep maroon-plum salwar kameez and matching dupatta, the twenty-eight-year-old woman looks steadily at the thirty-two-year-old man in dark blazer who holds his black briefcase tightly. Medium two-shot, quiet indoor pause, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Meherin (firm direct Bengali): “যদি না-ই থাকে, তবে একবার সবার সামনে ব্রিফকেসটা খুলতে অসুবিধা কোথায়?”
+Tanvir (evasive defensive Bengali): “আমার ব্যক্তিগত ব্রিফকেস আমি কেন খুলব, এখানে প্রজেক্টের গোপন কাগজ আছে!”
+Name this output: 064
+
+--------------------------------------------------------------------------------
+CLIP_065 | Act 3 | Sc 09
+REF_IMAGES: CHAR_03 — RAFSAN.png; CHAR_04 — TANVIR.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Living room corner near the wooden bookshelf at six-twenty-two PM. Standing firmly before the thirty-two-year-old man in dark blazer, the thirty-four-year-old man in light sky-gray shirt and eyeglasses speaks calmly and uncompromisingly. Medium two-shot, quiet room silence, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafsan (firm unwavering Bengali): “আজ দুপুরেই তোমার অফিসে ওই পুরোনো হলদে খামটা আমি নিজের চোখে দেখেছি তানভীর।”
+Tanvir (smooth evasive Bengali): “ভাইয়া, আপনি ভুল দেখেছেন, ওটা পুরোনো একটি অফিস চালান ছিল!”
+Name this output: 065
+
+--------------------------------------------------------------------------------
+CLIP_066 | Act 3 | Sc 09
+REF_IMAGES: CHAR_02 — TASHRIF.png; CHAR_04 — TANVIR.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Living room coffee table at six-twenty-five PM. Placing a blank-backed photocopy sheet facing away from camera onto the table in his off-white linen shirt, the thirty-year-old man watches the thirty-two-year-old man in dark blazer pause in visible surprise. Medium two-shot, crisp paper tap, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tashrif (calm revealing Bengali): “আমার চিঠি পাঠানোর দিন তোমার অফিসের কুরিয়ার রেজিস্টারেও স্বাক্ষর আছে তানভীর।”
+Tanvir (startled uneasy Bengali): “কুরিয়ার রেজিস্টার! সাত বছর আগের রেজিস্টার তুমি কোথায় পেলে!”
+Name this output: 066
+
+--------------------------------------------------------------------------------
+CLIP_067 | Act 3 | Sc 09
+REF_IMAGES: CHAR_03 — RAFSAN.png; CHAR_04 — TANVIR.png; CHAR_02 — TASHRIF.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Living room center at six-twenty-eight PM. Observing the shifting expression of the thirty-two-year-old man in dark blazer, the thirty-four-year-old man in sky-gray shirt and eyeglasses stands alongside the thirty-year-old man in off-white linen shirt with steady resolve. Medium three-shot, quiet room air, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafsan (steady firm Bengali): “সত্যিটা কখনো চিরদিন চাপা থাকে না তানভীর, এবার খামটা বের করো।”
+Tanvir (defensive agitated Bengali): “তোমরা সবাই মিলে আমার বিরুদ্ধে নাটক সাজাচ্ছ, আমি এখনই চলে যাচ্ছি!”
+Name this output: 067
+
+--------------------------------------------------------------------------------
+CLIP_068 | Act 3 | Sc 09
+REF_IMAGES: CHAR_03 — RAFSAN.png; CHAR_04 — TANVIR.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Living room near the front doorway at six-thirty PM. Standing calmly in front of the doorway in his sky-gray shirt and eyeglasses, the thirty-four-year-old man stops the thirty-two-year-old man in dark blazer holding his black briefcase. Medium two-shot, firm footsteps halting, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafsan (firm steady Bengali): “ক্যাফের জমির খসড়া আর ওই চিঠির হিসাব না দিয়ে আজ যাওয়া হবে না।”
+Tanvir (impatient stiff Bengali): “ভাইয়া, ভদ্রভাবে বলছি, আমাকে যেতে দিন, নইলে সম্পর্ক নষ্ট হবে!”
+Name this output: 068
+
+--------------------------------------------------------------------------------
+CLIP_069 | Act 3 | Sc 09
+REF_IMAGES: CHAR_01 — MEHERIN.png; CHAR_04 — TANVIR.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Living room sofa area at six-thirty-three PM. Holding a blank-backed folded note facing away from camera in her deep maroon-plum salwar kameez, the twenty-eight-year-old woman speaks calmly and clearly to the thirty-two-year-old man in dark blazer. Medium two-shot, quiet room tone, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Meherin (calm firm Bengali): “সম্পর্ক তো সাত বছর আগেই আপনি নষ্ট করেছেন তানভীর, আজ শুধু প্রমাণ বাকি।”
+Tanvir (incredulous stiff Bengali): “মেহেরিন, তুমি এই সাত বছর পর আসা মানুষের কথায় আমাকে অবিশ্বাস করছ?”
+Name this output: 069
+
+--------------------------------------------------------------------------------
+CLIP_070 | Act 3 | Sc 09
+REF_IMAGES: CHAR_02 — TASHRIF.png; CHAR_04 — TANVIR.png; CHAR_01 — MEHERIN.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Living room center at six-thirty-six PM. Standing calmly beside the twenty-eight-year-old woman in maroon-plum salwar kameez, the thirty-year-old man in off-white linen shirt faces the thirty-two-year-old man in dark blazer with quiet dignity. Medium three-shot, quiet room silence, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tashrif (calm dignified Bengali): “ও আমাকে নয়, নিজের চোখের দেখা ব্যাংক স্লিপ আর সত্যিকে বিশ্বাস করেছে।”
+Tanvir (cold parting Bengali): “বেশ, তবে কাল সকালেই ক্যাফের জায়গা নিয়ে আমার ফার্মের নোটিশ পাবে তোমরা!”
+Name this output: 070
+
+--------------------------------------------------------------------------------
+CLIP_071 | Act 3 | Sc 09
+REF_IMAGES: CHAR_03 — RAFSAN.png; CHAR_02 — TASHRIF.png; CHAR_04 — TANVIR.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Apartment front doorway at six-thirty-eight PM. Hurrying toward the door in his dark blazer, the thirty-two-year-old man accidentally drops his unlatched black briefcase, spilling papers and an old unlabelled yellowed envelope onto the floor as the thirty-four-year-old man in sky-gray shirt and the thirty-year-old man in off-white linen shirt look down sharply. Medium three-shot, briefcase thud and paper scatter, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafsan (alert surprised Bengali): “আরে! ওই তো মেঝেতে পড়ে গেছে সেই হলদে খামটা!”
+Tashrif (urgent pointing Bengali): “হ্যাঁ ভাই, ওই কোণায় দেখুন, খামের ওপরে মেহেরিনের নাম লেখা!”
+Name this output: 071
+
+--------------------------------------------------------------------------------
+CLIP_072 | Act 3 | Sc 09
+REF_IMAGES: CHAR_01 — MEHERIN.png; CHAR_03 — RAFSAN.png; CHAR_04 — TANVIR.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Apartment front doorway at six-forty PM. Picking up the unlabelled yellowed envelope quickly and holding it close to her heart in her maroon-plum salwar kameez, the twenty-eight-year-old woman watches as the thirty-two-year-old man in dark blazer steps out quickly while the thirty-four-year-old man in sky-gray shirt stands firmly by the door. Medium three-shot, crisp paper rustle, door closing, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Meherin (moved relieved Bengali): “সাত বছর পর আমার নিজের চিঠি অবশেষে আমার হাতে এল।”
+Rafsan (firm parting Bengali): “যাও তানভীর, আর কখনো এই বাড়ির ছায়া মাড়ানোর চেষ্টা কোরো না।”
+Name this output: 072
+
+--------------------------------------------------------------------------------
+CLIP_073 | Act 3 | Sc 10
+REF_IMAGES: CHAR_01 — MEHERIN.png; CHAR_02 — TASHRIF.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Cozy apartment balcony surrounded by potted green plants in soft evening light at six-forty-five PM. Opening the old yellowed envelope carefully in her deep maroon-plum salwar kameez with emotional eyes, the twenty-eight-year-old woman stands beside the thirty-year-old man in off-white linen shirt who watches gently. Medium two-shot, soft paper unfold, evening breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Meherin (emotional soft Bengali): “সাতটা বছর এই কয়টা পাতার অপেক্ষায় কেটে গেল আমার...”
+Tashrif (gentle sincere Bengali): “পড়ে দেখো মেহেরিন, সেদিন একটা শব্দও আমি আড়াল করিনি।”
+Name this output: 073
+
+--------------------------------------------------------------------------------
+CLIP_074 | Act 3 | Sc 10
+REF_IMAGES: CHAR_01 — MEHERIN.png; CHAR_02 — TASHRIF.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Apartment balcony at six-forty-eight PM. Reading the folded letter pages facing away from camera with glistening eyes in her maroon-plum salwar kameez, the twenty-eight-year-old woman speaks softly while the thirty-year-old man in off-white linen shirt answers gently. Medium two-shot, quiet evening city hum, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Meherin (moved gentle Bengali): “তুমি লিখেছিলে, আমাদের ভিটা বাঁচাতেই দুই বছরের জন্য বিদেশে যাচ্ছ...”
+Tashrif (soft honest Bengali): “আর ফেরার পর জানতে পারি তোমার নাকি অন্য কোথাও জীবন ঠিক হয়ে গেছে!”
+Name this output: 074
+
+--------------------------------------------------------------------------------
+CLIP_075 | Act 3 | Sc 10
+REF_IMAGES: CHAR_03 — RAFSAN.png; CHAR_02 — TASHRIF.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Apartment balcony doorway at six-fifty PM. Resting a hand on his forehead in quiet regret in his sky-gray shirt and eyeglasses, the thirty-four-year-old man apologizes sincerely to the thirty-year-old man in off-white linen shirt who replies warmly. Medium two-shot, quiet evening breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafsan (sincere regretful Bengali): “আমি বড় ভাই হয়েও সেদিন তানভীরের কথায় তোমাকে ভুল বুঝেছিলাম তাশরিফ, আমাকে ক্ষমা কোরো।”
+Tashrif (warm forgiving Bengali): “ক্ষমার কিছু নেই ভাই, তানভীর খুব নিখুঁতভাবে আমাদের দুজনকেই ধোঁকা দিয়েছিল।”
+Name this output: 075
+
+--------------------------------------------------------------------------------
+CLIP_076 | Act 3 | Sc 10
+REF_IMAGES: CHAR_01 — MEHERIN.png; CHAR_02 — TASHRIF.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Apartment balcony under soft warm light at six-fifty-three PM. Holding the folded letter near her chest with quiet emotion in her maroon-plum salwar kameez, the twenty-eight-year-old woman looks at the thirty-year-old man in off-white linen shirt as seven years of hurt finally melt away. Medium two-shot, soft evening quiet, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Meherin (soft emotional Bengali): “সাত বছর ধরে আমি প্রতিদিন ভাবতাম, আমার ভালোবাসায় কী কমতি ছিল!”
+Tashrif (gentle sincere Bengali): “তোমার ভালোবাসায় কোনো কমতি ছিল না মেহেরিন, আমিই সেদিন তোমাকে সরাসরি না বলে ভুল করেছিলাম।”
+Name this output: 076
+
+--------------------------------------------------------------------------------
+CLIP_077 | Act 3 | Sc 10
+REF_IMAGES: CHAR_03 — RAFSAN.png; CHAR_01 — MEHERIN.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Apartment balcony at six-fifty-six PM. Exhaling in relief in his sky-gray shirt and eyeglasses before turning thoughtfully serious, the thirty-four-year-old man reminds the twenty-eight-year-old woman in maroon-plum salwar kameez about the cafe lease. Medium two-shot, soft evening air, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafsan (thoughtful cautious Bengali): “তবে একটা কথা মনে রেখো, তানভীর যাওয়ার সময় ক্যাফের জমির নোটিশের কথা বলে গেছে।”
+Meherin (calm alert Bengali): “হ্যাঁ ভাইয়া, ক্যাফের ওই জায়গার মালিকের সাথে আমার পুরোনো চুক্তি আছে, ও কী করতে পারে?”
+Name this output: 077
+
+--------------------------------------------------------------------------------
+CLIP_078 | Act 3 | Sc 10
+REF_IMAGES: CHAR_02 — TASHRIF.png; CHAR_03 — RAFSAN.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Apartment balcony at six-fifty-eight PM. Speaking thoughtfully in his off-white linen shirt, the thirty-year-old man shares his assessment while the thirty-four-year-old man in sky-gray shirt and eyeglasses nods in agreement. Medium two-shot, quiet evening hum, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tashrif (analytical calm Bengali): “তানভীরের ফার্ম সম্ভবত ল্যান্ডলর্ডের কাছ থেকে পুরো বিল্ডিংটাই কিনে নেওয়ার চেষ্টা করছে।”
+Rafsan (alert serious Bengali): “তার মানে কাল সকালেই ও ক্যাফেতে গিয়ে চাপ সৃষ্টি করতে চাইবে!”
+Name this output: 078
+
+--------------------------------------------------------------------------------
+CLIP_079 | Act 3 | Sc 10
+REF_IMAGES: CHAR_01 — MEHERIN.png; CHAR_02 — TASHRIF.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Apartment balcony at seven PM. Standing tall with calm courage in her maroon-plum salwar kameez, the twenty-eight-year-old woman speaks firmly while the thirty-year-old man in off-white linen shirt stands solidly beside her. Medium two-shot, quiet evening breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Meherin (confident steady Bengali): “আমার নিজের হাতে গড়া বই-ক্যাফে আমি এত সহজে ছাড়ব না।”
+Tashrif (supportive firm Bengali): “কাল সকালেই আমরা ক্যাফেতে থাকব, তানভীরের সব চাল একসাথে সামলাব।”
+Name this output: 079
+
+--------------------------------------------------------------------------------
+CLIP_080 | Act 3 | Sc 10
+REF_IMAGES: CHAR_03 — RAFSAN.png; CHAR_01 — MEHERIN.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Apartment balcony doorway at seven-oh-three PM. Placing a reassuring hand on his sister's shoulder in his sky-gray shirt and eyeglasses, the thirty-four-year-old man smiles warmly at the twenty-eight-year-old woman in maroon-plum salwar kameez. Medium two-shot, calm evening tone, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafsan (reassuring calm Bengali): “আমি এখনই আমাদের পারিবারিক উকিলের সাথে কথা বলে কাগজপত্র গুছিয়ে রাখছি।”
+Meherin (grateful warm Bengali): “ধন্যবাদ ভাইয়া, আজ অনেক বছর পর নিজেকে খুব নিরাপদ মনে হচ্ছে।”
+Name this output: 080
+
+--------------------------------------------------------------------------------
+CLIP_081 | Act 3 | Sc 11
+REF_IMAGES: CHAR_01 — MEHERIN.png; CHAR_03 — RAFSAN.png; CHAR_02 — TASHRIF.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Apartment living room dining table at ten PM with a closed-angle laptop facing away from camera and neat paper folders. Carrying a tray with three warm tea mugs in her maroon-plum salwar kameez, the twenty-eight-year-old woman joins the thirty-four-year-old man in sky-gray shirt and the thirty-year-old man in off-white linen shirt. Medium three-shot, gentle ceramic clink, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Meherin (warm caring Bengali): “অনেক রাত হলো, আগে এক কাপ করে চা খেয়ে নাও দুজনে।”
+Rafsan (confident reassuring Bengali): “শোনো, ক্যাফের লিজের মূল শর্ত অনুযায়ী আরও পাঁচ বছর মেহেরিনকে কেউ সরাতে পারবে না।”
+Name this output: 081
+
+--------------------------------------------------------------------------------
+CLIP_082 | Act 3 | Sc 11
+REF_IMAGES: CHAR_02 — TASHRIF.png; CHAR_01 — MEHERIN.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Living room table at ten-oh-five PM. Checking the blank-backed lease folder turned away from camera and nodding with relief in his off-white linen shirt, the thirty-year-old man reassures the twenty-eight-year-old woman in maroon-plum salwar kameez. Medium two-shot, soft paper turn, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tashrif (reassuring clear Bengali): “একদম ঠিক, তানভীর শুধু কথা দিয়ে তোমাকে দুর্বল করতে চাইছে মেহেরিন।”
+Meherin (thoughtful cautious Bengali): “কিন্তু কাল যদি ও লোকজন নিয়ে ক্যাফেতে আসে, তাহলে ক্রেতাদের সামনে সমস্যা হতে পারে।”
+Name this output: 082
+
+--------------------------------------------------------------------------------
+CLIP_083 | Act 3 | Sc 11
+REF_IMAGES: CHAR_03 — RAFSAN.png; CHAR_02 — TASHRIF.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Living room table at ten-ten PM. Closing the document folder confidently in his sky-gray shirt and eyeglasses, the thirty-four-year-old man speaks steadily while the thirty-year-old man in off-white linen shirt nods firmly. Medium two-shot, crisp folder close, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafsan (confident calm Bengali): “ও আসলে ভদ্রভাবে আইনি কাগজটা দেখিয়ে দেব, তাছাড়া আমি নিজেও কাল ক্যাফেতে থাকব।”
+Tashrif (steady resolute Bengali): “আর আমি সাত বছর আগের প্রমাণের কাগজগুলো নিয়ে ওর মুখোমুখি হব।”
+Name this output: 083
+
+--------------------------------------------------------------------------------
+CLIP_084 | Act 3 | Sc 11
+REF_IMAGES: CHAR_01 — MEHERIN.png; CHAR_02 — TASHRIF.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Living room table under soft lamp glow at ten-fifteen PM. Smiling softly with warm gratitude at the thirty-year-old man in off-white linen shirt, the twenty-eight-year-old woman in maroon-plum salwar kameez receives a tender reassuring smile in return. Medium two-shot, quiet night warmth, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Meherin (tender grateful Bengali): “সাত বছর পর ফিরে এসেই আবার আমার সব ঝামেলা নিজের কাঁধে তুলে নিলে?”
+Tashrif (warm affectionate Bengali): “তোমার সব ঝামেলা আমারই তো মেহেরিন, আগেও ছিল, এখনো আছে।”
+Name this output: 084
+
+--------------------------------------------------------------------------------
+CLIP_085 | Act 3 | Sc 11
+REF_IMAGES: CHAR_03 — RAFSAN.png; CHAR_01 — MEHERIN.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Living room table at ten-eighteen PM. Holding his tea mug with a warm smile in his sky-gray shirt and eyeglasses, the thirty-four-year-old man looks warmly toward the camera to address viewers while the twenty-eight-year-old woman in maroon-plum salwar kameez smiles beside him. Medium two-shot, warm indoor tone, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafsan (warm engaging Bengali): “তানভীরের শেষ চাল কীভাবে ব্যর্থ হয় দেখতে চ্যানেলটি সাবস্ক্রাইব করে সাথেই থাকুন।”
+Meherin (confident calm Bengali): “কাল সকালে ক্যাফেতেই সব অসম্পূর্ণ হিসাব চুকিয়ে দেব আমরা।”
+Name this output: 085
+
+--------------------------------------------------------------------------------
+CLIP_086 | Act 3 | Sc 11
+REF_IMAGES: CHAR_02 — TASHRIF.png; CHAR_03 — RAFSAN.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Living room doorway at ten-twenty-five PM. Slinging his canvas satchel over his shoulder in his off-white linen shirt, the thirty-year-old man prepares to leave as the thirty-four-year-old man in sky-gray shirt and eyeglasses sees him off warmly. Medium two-shot, quiet night footsteps, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tashrif (warm steady Bengali): “আজ অনেক রাত হলো, কাল সকাল নয়টাতেই আমি ক্যাফের সামনে চলে আসব।”
+Rafsan (warm reassuring Bengali): “সাবধানে যেও তাশরিফ, কাল সকালের পর আর কোনো দুশ্চিন্তা থাকবে না।”
+Name this output: 086
+
+--------------------------------------------------------------------------------
+CLIP_087 | Act 3 | Sc 11
+REF_IMAGES: CHAR_01 — MEHERIN.png; CHAR_02 — TASHRIF.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Softly lit apartment corridor outside the main door at ten-twenty-eight PM. Standing by the open doorway in her maroon-plum salwar kameez, the twenty-eight-year-old woman speaks softly to the thirty-year-old man in off-white linen shirt who smiles back warmly. Medium two-shot, quiet night hallway silence, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Meherin (soft affectionate Bengali): “তাশরিফ, সাত বছর আগের ওই কৃষ্ণচূড়া ফুলটা এখনো আমার ডায়েরিতেই আছে।”
+Tashrif (warm tender Bengali): “জানি মেহেরিন, আমাদের গল্পটা কখনোই শেষ হয়ে যায়নি।”
+Name this output: 087
+
+--------------------------------------------------------------------------------
+CLIP_088 | Act 3 | Sc 11
+REF_IMAGES: CHAR_01 — MEHERIN.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Apartment doorway closing gently at ten-thirty PM. Closing the wooden door softly and leaning back with a peaceful hopeful smile in her maroon-plum salwar kameez, the twenty-eight-year-old woman looks forward to tomorrow. Medium close-up, soft door latch click, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Meherin (hopeful gentle Bengali): “কালকের সকালটা যেন আমাদের নতুন শুরুর দিন হয়।”
+Meherin (peaceful warm Bengali): “সাত বছরের অপেক্ষার অবসান আর মাত্র কয়েক ঘণ্টার দূরত্ব।”
+Name this output: 088
+
+--------------------------------------------------------------------------------
+CLIP_089 | Act 4 | Sc 12
+REF_IMAGES: CHAR_01 — MEHERIN.png; CHAR_03 — RAFSAN.png; CHAR_02 — TASHRIF.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bright sunlit book-cafe interior at nine-thirty AM on day three. Wearing a graceful pastel peach-rose cotton sari with matching blouse and silver wristwatch, the twenty-eight-year-old woman arranges folders neatly on the wooden table alongside the thirty-four-year-old man wearing a crisp light beige-brown cotton shirt and eyeglasses and the thirty-year-old man wearing a dark charcoal-gray collared shirt and dark trousers. Medium three-shot, crisp paper alignment, morning sunlight, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Meherin (calm poised Bengali): “সব কাগজপত্র ফোল্ডারে সাজিয়ে রেখেছি, তানভীর এলেই পরিষ্কার কথা বলে দেব।”
+Rafsan (steady reassuring Bengali): “একদম শান্ত থাকবি মামণি, আজ আইনি ও নৈতিক—দুই দিক থেকেই আমরাই শক্ত।”
+Name this output: 089
+
+--------------------------------------------------------------------------------
+CLIP_090 | Act 4 | Sc 12
+REF_IMAGES: CHAR_04 — TANVIR.png; CHAR_01 — MEHERIN.png; CHAR_02 — TASHRIF.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Book-cafe glass entrance door opening into sunlit interior at nine-thirty-five AM. Stepping inside wearing a tailored charcoal-blue suit, light-blue shirt and carrying his black leather briefcase with a confident smirk, the thirty-two-year-old man faces the twenty-eight-year-old woman in pastel peach-rose sari and the thirty-year-old man in charcoal-gray collared shirt. Medium three-shot, glass door chime, crisp footsteps, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tanvir (smug casual Bengali): “শুভ সকাল মেহেরিন, ভেবেছিলাম তুমি একা থাকবে, দেখি সবাই মিলে মিটিং বসিয়েছ!”
+Tashrif (calm firm Bengali): “মিটিং নয় তানভীর, তোমার পাঠানো কাল্পনিক নোটিশের জবাব দিতেই বসেছি।”
+Name this output: 090
+
+--------------------------------------------------------------------------------
+CLIP_091 | Act 4 | Sc 12
+REF_IMAGES: CHAR_04 — TANVIR.png; CHAR_01 — MEHERIN.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Book-cafe wooden counter at nine-thirty-eight AM. Placing a blank-backed draft folder facing away from camera onto the counter in his charcoal-blue suit, the thirty-two-year-old man speaks with smug confidence until the twenty-eight-year-old woman in pastel peach-rose sari responds firmly. Medium two-shot, crisp folder tap, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tanvir (confident smooth Bengali): “আমাদের ফার্ম এই বিল্ডিংয়ের মালিকের সাথে নতুন চুক্তি করেছে, এক মাসের মধ্যে ক্যাফে ছাড়তে হবে।”
+Meherin (calm poised Bengali): “তাই নাকি? কিন্তু আমার পাঁচ বছরের রেজিস্টার্ড লিজ চুক্তি তো এখনো বাকি!”
+Name this output: 091
+
+--------------------------------------------------------------------------------
+CLIP_092 | Act 4 | Sc 12
+REF_IMAGES: CHAR_03 — RAFSAN.png; CHAR_04 — TANVIR.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Book-cafe counter area at nine-forty AM. Stepping forward in his light beige-brown shirt and eyeglasses holding up a blank-backed registered lease folder turned away from camera, the thirty-four-year-old man refutes the claim calmly while the thirty-two-year-old man in charcoal-blue suit reacts in surprise. Medium two-shot, crisp paper rustle, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafsan (calm exposing Bengali): “তাছাড়া বিল্ডিং মালিকের সাথে সকালেই আমার কথা হয়েছে, তোমার ফার্ম কোনো চুক্তিই করেনি!”
+Tanvir (startled stiff Bengali): “মানে! আপনারা মালিকের সাথে কথা বলতে গেলেন কেন!”
+Name this output: 092
+
+--------------------------------------------------------------------------------
+CLIP_093 | Act 4 | Sc 12
+REF_IMAGES: CHAR_02 — TASHRIF.png; CHAR_04 — TANVIR.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Book-cafe center table at nine-forty-three AM. Walking calmly forward in his dark charcoal-gray shirt holding the blank-backed old bank receipt and yellowed envelope facing away from camera, the thirty-year-old man speaks steadily while the thirty-two-year-old man in charcoal-blue suit stiffens. Medium two-shot, quiet room tone, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tashrif (calm direct Bengali): “কারণ তুমি সাত বছর আগেও যেমন মিথ্যে বলেছিলে, আজও ঠিক তেমনই ভাঁওতা দিচ্ছ।”
+Tanvir (defensive stiff Bengali): “এসব পুরোনো চিঠি দেখিয়ে আমাকে চাপে ফেলতে পারবে না তাশরিফ!”
+Name this output: 093
+
+--------------------------------------------------------------------------------
+CLIP_094 | Act 4 | Sc 12
+REF_IMAGES: CHAR_01 — MEHERIN.png; CHAR_03 — RAFSAN.png; CHAR_04 — TANVIR.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Book-cafe center at nine-forty-six AM. Standing calmly upright in her pastel peach-rose sari beside the thirty-four-year-old man in light beige-brown shirt and eyeglasses, the twenty-eight-year-old woman faces the thirty-two-year-old man in charcoal-blue suit with quiet dignity. Medium three-shot, steady indoor acoustics, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Meherin (calm dignified Bengali): “চাপ আমরা আপনাকে দিচ্ছি না তানভীর, শুধু আপনার আসল চেহারাটা সামনে আনলাম।”
+Rafsan (firm decisive Bengali): “বাগদানের নামে আমার বোনের জায়গা দখলের এই ফন্দি আজই শেষ এখানে।”
+Name this output: 094
+
+--------------------------------------------------------------------------------
+CLIP_095 | Act 4 | Sc 12
+REF_IMAGES: CHAR_04 — TANVIR.png; CHAR_02 — TASHRIF.png; CHAR_01 — MEHERIN.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Book-cafe center at nine-forty-eight AM. Raising his voice slightly and gesturing toward the twenty-eight-year-old woman in pastel peach-rose sari in his charcoal-blue suit, the thirty-two-year-old man speaks haughtily until the thirty-year-old man in dark charcoal-gray shirt steps calmly between them. Medium three-shot, tense quiet pause, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tanvir (haughty defensive Bengali): “তোমার মতো সাধারণ ক্যাফে মালিককে আমি বিয়ের প্রস্তাব দিয়েছিলাম, এটাই তোমার ভাগ্য ছিল!”
+Tashrif (firm protective Bengali): “নিজের সীমা ছাড়িয়ে কথা বোলো না তানভীর, সম্মান নিয়ে কথা বলো।”
+Name this output: 095
+
+--------------------------------------------------------------------------------
+CLIP_096 | Act 4 | Sc 12
+REF_IMAGES: CHAR_01 — MEHERIN.png; CHAR_03 — RAFSAN.png; CHAR_04 — TANVIR.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Book-cafe center at nine-fifty AM. Stepping forward a pace with calm unshakeable poise in her pastel peach-rose sari, the twenty-eight-year-old woman speaks clearly to the thirty-two-year-old man in charcoal-blue suit while the thirty-four-year-old man in beige-brown shirt stands firmly beside her. Medium three-shot, quiet morning light, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Meherin (poised firm Bengali): “যে মানুষ ভালোবাসার চিঠি সরিয়ে রাখে, তার কাছ থেকে দয়া নয়, দূরত্বই আমার জন্য সম্মানের।”
+Rafsan (firm proud Bengali): “আর আমার বোনের যোগ্যতা বোঝার ক্ষমতা তোমার কোনোদিনই ছিল না তানভীর।”
+Name this output: 096
+
+--------------------------------------------------------------------------------
+CLIP_097 | Act 4 | Sc 13
+REF_IMAGES: CHAR_03 — RAFSAN.png; CHAR_04 — TANVIR.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Book-cafe wooden counter at nine-fifty-two AM. Holding up his unlit smartphone facing away from camera in his beige-brown shirt and eyeglasses, the thirty-four-year-old man speaks calmly and firmly while the thirty-two-year-old man in charcoal-blue suit reacts in sudden alarm. Medium two-shot, quiet room air, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafsan (firm formal Bengali): “তোমার অফিসের এমডি-কে আমি সব কাগজ পাঠিয়েছি, অন্যায় চাপ দিলে অফিসিয়াল ব্যবস্থা নেব।”
+Tanvir (alarmed stiff Bengali): “আপনি আমার অফিসে কাগজ পাঠিয়েছেন মানে! আমার ক্যারিয়ারের ক্ষতি করতে চাইছেন?”
+Name this output: 097
+
+--------------------------------------------------------------------------------
+CLIP_098 | Act 4 | Sc 13
+REF_IMAGES: CHAR_02 — TASHRIF.png; CHAR_04 — TANVIR.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Book-cafe counter area at nine-fifty-four AM. Speaking calmly with quiet moral firmness in his charcoal-gray shirt, the thirty-year-old man addresses the thirty-two-year-old man in charcoal-blue suit who looks flustered and uneasy. Medium two-shot, quiet indoor acoustics, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tashrif (calm steady Bengali): “অন্যের সাত বছরের জীবন নষ্ট করার আগে নিজের ক্যারিয়ারের কথা ভাবা উচিত ছিল।”
+Tanvir (flustered stiff Bengali): “তোমরা সবাই মিলে আমাকে ফাঁসালে, এর ফল ভালো হবে না বলে দিচ্ছি!”
+Name this output: 098
+
+--------------------------------------------------------------------------------
+CLIP_099 | Act 4 | Sc 13
+REF_IMAGES: CHAR_03 — RAFSAN.png; CHAR_01 — MEHERIN.png; CHAR_04 — TANVIR.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Book-cafe glass entrance door at nine-fifty-six AM. Holding the glass door open calmly in his beige-brown shirt and eyeglasses, the thirty-four-year-old man gestures toward the exit while the twenty-eight-year-old woman in pastel peach-rose sari stands composed beside him facing the thirty-two-year-old man in charcoal-blue suit. Medium three-shot, glass door latch click, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafsan (firm unwavering Bengali): “এখানে আর এক মুহূর্ত নয় তানভীর, এখনই নিজের কাগজপত্র নিয়ে বেরিয়ে যাও।”
+Meherin (calm decisive Bengali): “আর কখনো আমার ক্যাফে বা পরিবারের আশেপাশে আসার চেষ্টা করবেন না।”
+Name this output: 099
+
+--------------------------------------------------------------------------------
+CLIP_100 | Act 4 | Sc 13
+REF_IMAGES: CHAR_04 — TANVIR.png; CHAR_03 — RAFSAN.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Book-cafe glass doorway opening to bright street at nine-fifty-eight AM. Clutching his draft folder and black leather briefcase with lowered gaze in his charcoal-blue suit, the thirty-two-year-old man steps quickly out the door as the thirty-four-year-old man in beige-brown shirt and eyeglasses watches him leave. Medium two-shot, glass door chime, brisk departing footsteps, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tanvir (defeated stiff Bengali): “ঠিক আছে, যাচ্ছি আমি... তোমাদের এই জিদ বেশিদিন টিকবে না!”
+Rafsan (calm firm Bengali): “নিজের রাস্তা মাপো তানভীর, সত্যের সামনে মিথ্যে কখনো টেকে না।”
+Name this output: 100
+
+--------------------------------------------------------------------------------
+CLIP_101 | Act 4 | Sc 13
+REF_IMAGES: CHAR_01 — MEHERIN.png; CHAR_03 — RAFSAN.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Quiet sunlit book-cafe interior at ten AM. Sitting down on a wooden chair and exhaling in deep relief in her pastel peach-rose sari, the twenty-eight-year-old woman smiles softly toward the thirty-four-year-old man in beige-brown shirt and eyeglasses. Medium two-shot, peaceful morning quiet, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Meherin (relieved soft Bengali): “অবশেষে সাত বছরের একটা কালো ছায়া জীবন থেকে সরে গেল।”
+Rafsan (warm reassuring Bengali): “হ্যাঁ মামণি, এবার আর কোনো মিথ্যের ভয় নেই আমাদের।”
+Name this output: 101
+
+--------------------------------------------------------------------------------
+CLIP_102 | Act 4 | Sc 13
+REF_IMAGES: CHAR_02 — TASHRIF.png; CHAR_01 — MEHERIN.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Book-cafe table at ten-oh-five AM. Bringing a clear glass of water gently from the counter in his dark charcoal-gray shirt, the thirty-year-old man hands it tenderly to the twenty-eight-year-old woman in pastel peach-rose sari who looks up with warm gratitude. Medium two-shot, soft glass set-down, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tashrif (gentle caring Bengali): “নাও, একটু জল খেয়ে নাও মেহেরিন, সব ঝামেলা শেষ হয়ে গেছে।”
+Meherin (grateful warm Bengali): “ধন্যবাদ তাশরিফ, তুমি পাশে না থাকলে আজও হয়তো সত্যিটা জানতে পারতাম না।”
+Name this output: 102
+
+--------------------------------------------------------------------------------
+CLIP_103 | Act 4 | Sc 13
+REF_IMAGES: CHAR_03 — RAFSAN.png; CHAR_02 — TASHRIF.png; CHAR_01 — MEHERIN.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Book-cafe doorway at ten-ten AM. Resting a warm brotherly hand on the head of the twenty-eight-year-old woman in pastel peach-rose sari and smiling at the thirty-year-old man in charcoal-gray shirt, the thirty-four-year-old man in beige-brown shirt and eyeglasses steps toward the door to give them privacy. Medium three-shot, gentle footsteps, door chime, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafsan (warm affectionate Bengali): “আমি একটু বাইরে থেকে ঘুরেই আসি, তোমরা দুজন নিশ্চিন্তে কথা বলো।”
+Tashrif (grateful warm Bengali): “ধন্যবাদ রাফসান ভাই, আপনার বিশ্বাসটা আমার কাছে সবচেয়ে বড় পাওয়া ছিল।”
+Name this output: 103
+
+--------------------------------------------------------------------------------
+CLIP_104 | Act 4 | Sc 13
+REF_IMAGES: CHAR_01 — MEHERIN.png; CHAR_02 — TASHRIF.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit book-cafe glass window at ten-fifteen AM. Looking out at the bright golden morning sunlight in her pastel peach-rose sari with a serene smile, the twenty-eight-year-old woman shares a peaceful moment with the thirty-year-old man in charcoal-gray shirt standing beside her. Medium two-shot, soft morning birdsong outside, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Meherin (serene joyful Bengali): “বাইরে রোদটা আজ কত ঝকঝকে লাগছে, তাই না তাশরিফ?”
+Tashrif (warm poetic Bengali): “হ্যাঁ মেহেরিন, দীর্ঘ বৃষ্টির পর আকাশটা আজ একদম পরিষ্কার।”
+Name this output: 104
+
+--------------------------------------------------------------------------------
+CLIP_105 | Act 4 | Sc 14
+REF_IMAGES: CHAR_02 — TASHRIF.png; CHAR_01 — MEHERIN.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Book-cafe sunlit window table at ten-thirty AM with the open brown leather diary and yellowed envelope resting on the wood. Seated across from each other, the thirty-year-old man in dark charcoal-gray shirt looks tenderly at the twenty-eight-year-old woman in pastel peach-rose sari who smiles gently back. Medium two-shot, quiet morning cafe ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tashrif (sincere tender Bengali): “মেহেরিন, এই সাত বছরে আমি একদিনের জন্যও তোমাকে ভুলতে পারিনি।”
+Meherin (soft affectionate Bengali): “আমিও তো প্রতিদিন এই ডায়েরিটা খুলে তোমার ওপর রাগ করতাম আর অপেক্ষা করতাম।”
+Name this output: 105
+
+--------------------------------------------------------------------------------
+CLIP_106 | Act 4 | Sc 14
+REF_IMAGES: CHAR_02 — TASHRIF.png; CHAR_01 — MEHERIN.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit book-cafe window table at ten-thirty-three AM. Taking a small velvet ring box from his canvas satchel and opening it gently to reveal a simple classic gold ring on the table, the thirty-year-old man in charcoal-gray shirt smiles warmly as the twenty-eight-year-old woman in pastel peach-rose sari gazes at it in touched surprise. Medium close two-shot, soft velvet box click, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tashrif (gentle heartfelt Bengali): “সাত বছর আগে এই আংটিটা তোমাকে পরানোর কথা ছিল, এখনো আমার কাছেই আছে।”
+Meherin (moved surprised Bengali): “এতগুলো বছর তুমি এই আংটিটা নিজের কাছে যত্নে রেখে দিয়েছিলে!”
+Name this output: 106
+
+--------------------------------------------------------------------------------
+CLIP_107 | Act 4 | Sc 14
+REF_IMAGES: CHAR_01 — MEHERIN.png; CHAR_02 — TASHRIF.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Book-cafe window table in warm sunlight at ten-thirty-six AM. Smiling shyly with glistening happy eyes in her pastel peach-rose sari, the twenty-eight-year-old woman extends her hand softly toward the thirty-year-old man in charcoal-gray shirt. Medium close two-shot, quiet heartfelt silence, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tashrif (tender hopeful Bengali): “যদি তুমি অনুমতি দাও, তবে আজ আবার নতুন করে শুরু করতে চাই।”
+Meherin (shy joyful Bengali): “সাত বছর পর আমার সেই অসম্পূর্ণ গল্পের উত্তর আজও শুধু ‘হ্যাঁ’ তাশরিফ।”
+Name this output: 107
+
+--------------------------------------------------------------------------------
+CLIP_108 | Act 4 | Sc 14
+REF_IMAGES: CHAR_02 — TASHRIF.png; CHAR_01 — MEHERIN.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit window table at ten-forty AM. Slipping the simple gold ring gently onto the finger of the twenty-eight-year-old woman in pastel peach-rose sari, the thirty-year-old man in charcoal-gray shirt smiles warmly as both share a radiant relieved smile. Medium close two-shot, soft warm morning quiet, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tashrif (sincere promising Bengali): “কথা দিচ্ছি, আর কোনো দূরত্ব বা ভুল বোঝাবুঝি আমাদের মাঝে আসবে না।”
+Meherin (warm happy Bengali): “এবারের পথচলা শুধু বিশ্বাস আর ভালোবাসার হবে, তাই না?”
+Name this output: 108
+
+--------------------------------------------------------------------------------
+CLIP_109 | Act 4 | Sc 14
+REF_IMAGES: CHAR_03 — RAFSAN.png; CHAR_01 — MEHERIN.png; CHAR_02 — TASHRIF.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Book-cafe entrance opening into bright sunlit room at ten-forty-five AM. Stepping back inside in his light beige-brown shirt and eyeglasses, the thirty-four-year-old man beams with joy seeing the gold ring on the hand of the twenty-eight-year-old woman in pastel peach-rose sari beside the thirty-year-old man in charcoal-gray shirt. Medium three-shot, cheerful door chime, warm laughter, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafsan (joyful teasing Bengali): “বাহ! তাহলে আমার ছোট বোনের মুখে অবশেষে সাত বছর পর আসল হাসিটা ফিরল!”
+Meherin (grateful happy Bengali): “ভাইয়া, তুমি পাশে ছিলে বলেই আজ সব কিছু আবার ঠিক হলো।”
+Name this output: 109
+
+--------------------------------------------------------------------------------
+CLIP_110 | Act 4 | Sc 14
+REF_IMAGES: CHAR_03 — RAFSAN.png; CHAR_02 — TASHRIF.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Book-cafe center at ten-forty-eight AM. Placing a warm brotherly hand on the shoulder of the thirty-year-old man in charcoal-gray shirt, the thirty-four-year-old man in beige-brown shirt and eyeglasses smiles warmly as the thirty-year-old man gives a heartfelt promise. Medium two-shot, warm indoor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafsan (warm welcoming Bengali): “স্বাগতম তাশরিফ, আমার বোনকে আর কোনোদিন একা ছাড়বে না—এই কথা দিয়ো।”
+Tashrif (sincere devoted Bengali): “আমার শেষ নিশ্বাস পর্যন্ত মেহেরিনের পাশেই থাকব ভাই, কথা দিলাম।”
+Name this output: 110
+
+--------------------------------------------------------------------------------
+CLIP_111 | Act 4 | Sc 14
+REF_IMAGES: CHAR_01 — MEHERIN.png; CHAR_02 — TASHRIF.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Book-cafe wooden counter and window table at ten-fifty-two AM. Carrying two steaming ceramic coffee mugs in her pastel peach-rose sari, the twenty-eight-year-old woman sets one before the thirty-year-old man in charcoal-gray shirt with a bright smile. Medium two-shot, gentle ceramic clink, warm cafe aroma mood, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Meherin (cheerful warm Bengali): “চলো, আজকের এই সুন্দর সকালটা এক কাপ গরম কফি দিয়ে উদযাপন করি।”
+Tashrif (warm fond Bengali): “তোমার হাতের কফির স্বাদ সাত বছর পরও আমার ঠিক একই রকম প্রিয়।”
+Name this output: 111
+
+--------------------------------------------------------------------------------
+CLIP_112 | Act 4 | Sc 14
+REF_IMAGES: CHAR_03 — RAFSAN.png; CHAR_01 — MEHERIN.png; CHAR_02 — TASHRIF.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Book-cafe sunlit table at ten-fifty-five AM. Raising their coffee mugs cheerfully together, the thirty-four-year-old man in beige-brown shirt, the twenty-eight-year-old woman in pastel peach-rose sari, and the thirty-year-old man in charcoal-gray shirt celebrate happily. Medium three-shot, gentle mug clinks, cheerful chatter, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafsan (cheerful festive Bengali): “তাহলে সামনের শুক্রবারেই ঘরোয়াভাবে তোমাদের বিয়ের দিনটা চূড়ান্ত করি!”
+Meherin (bright joyful Bengali): “হ্যাঁ ভাইয়া, আর কোনো দেরি নয়, এবার সত্যিই নতুন শুরু।”
+Name this output: 112
+
+--------------------------------------------------------------------------------
+CLIP_113 | Act 4 | Sc 15
+REF_IMAGES: CHAR_01 — MEHERIN.png; CHAR_02 — TASHRIF.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Two weeks later on a bright sunlit rooftop veranda garden above the book-cafe at nine-thirty AM with lush green potted plants and a blooming young Krishnachura sapling. Wearing a radiant mustard-yellow cotton sari with red border, the twenty-eight-year-old woman waters the sapling joyfully alongside the thirty-year-old man wearing a crisp cream-white cotton panjabi. Medium two-shot, gentle water pour, cheerful morning birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Meherin (delighted bright Bengali): “দেখো, আমাদের লাগানো কৃষ্ণচূড়ার চারাটাতে নতুন পাতা গজিয়েছে!”
+Tashrif (warm poetic Bengali): “ঠিক আমাদের জীবনের মতোই, সব ঝড়-বৃষ্টি পেরিয়ে নতুন করে বেঁচে ওঠা।”
+Name this output: 113
+
+--------------------------------------------------------------------------------
+CLIP_114 | Act 4 | Sc 15
+REF_IMAGES: CHAR_02 — TASHRIF.png; CHAR_01 — MEHERIN.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit rooftop veranda wooden table at nine-thirty-five AM with two coffee mugs and the old brown leather diary resting peacefully. Sitting side by side in his cream-white panjabi and her mustard-yellow sari with red border, the thirty-year-old man and the twenty-eight-year-old woman smile warmly at each other. Medium two-shot, soft morning breeze, birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tashrif (warm loving Bengali): “এখন থেকে এই ক্যাফের প্রতিটি সকাল আর বিকেল আমরা একসাথেই সাজাব।”
+Meherin (happy serene Bengali): “আর প্রতিটি বইয়ের তাকে থাকবে আমাদের নতুন জীবনের গল্প।”
+Name this output: 114
+
+--------------------------------------------------------------------------------
+CLIP_115 | Act 4 | Sc 15
+REF_IMAGES: CHAR_03 — RAFSAN.png; CHAR_01 — MEHERIN.png; CHAR_02 — TASHRIF.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Rooftop veranda garden entrance at nine-forty AM. Arriving cheerfully wearing a crisp light sky-blue panjabi and eyeglasses while carrying a small flower bouquet and an unlabelled sweet box, the thirty-four-year-old man greets the twenty-eight-year-old woman in mustard-yellow sari and the thirty-year-old man in cream-white panjabi. Medium three-shot, cheerful footsteps, birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafsan (cheerful teasing Bengali): “নবদম্পতির সকালের আড্ডায় বড় ভাইয়ের জন্য এক কাপ কফি হবে নাকি?”
+Meherin (warm welcoming Bengali): “অবশ্যই ভাইয়া, এসো বসো, তোমার জন্যই তো অপেক্ষা করছিলাম!”
+Name this output: 115
+
+--------------------------------------------------------------------------------
+CLIP_116 | Act 4 | Sc 15
+REF_IMAGES: CHAR_03 — RAFSAN.png; CHAR_02 — TASHRIF.png; CHAR_01 — MEHERIN.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit rooftop veranda table at nine-forty-four AM. Sitting down with a happy smile in his light sky-blue panjabi and eyeglasses and handing over the unlabelled sweet box, the thirty-four-year-old man blesses the thirty-year-old man in cream-white panjabi and the twenty-eight-year-old woman in mustard-yellow sari. Medium three-shot, gentle morning breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafsan (warm emotional Bengali): “তোমাদের দুজনকে একসাথে এত সুখী দেখে বাবা-মাও আজ ওপর থেকে খুশি হবেন।”
+Tashrif (humble grateful Bengali): “আপনার ভালোবাসা আর দোয়াই আমাদের সবচেয়ে বড় শক্তি ভাই।”
+Name this output: 116
+
+--------------------------------------------------------------------------------
+CLIP_117 | Act 4 | Sc 15
+REF_IMAGES: CHAR_01 — MEHERIN.png; CHAR_02 — TASHRIF.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Rooftop veranda garden beside the young Krishnachura plant at nine-forty-eight AM. Resting her head lightly against the shoulder of the thirty-year-old man in cream-white panjabi, the twenty-eight-year-old woman in mustard-yellow sari smiles serenely as green leaves sway in the breeze. Medium two-shot, gentle wind through leaves, birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Meherin (serene joyful Bengali): “সাত বছর আগে মনে হতো সময় থেমে গেছে, আজ মনে হচ্ছে জীবন কেবল শুরু হলো।”
+Tashrif (gentle loving Bengali): “সত্যিকারের ভালোবাসা কখনো হারায় না মেহেরিন, শুধু সঠিক সময়ের অপেক্ষা করে।”
+Name this output: 117
+
+--------------------------------------------------------------------------------
+CLIP_118 | Act 4 | Sc 15
+REF_IMAGES: CHAR_03 — RAFSAN.png; CHAR_01 — MEHERIN.png; CHAR_02 — TASHRIF.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit rooftop veranda garden at nine-fifty-two AM. Lifting his black DSLR camera to frame a cheerful candid photo before the thirty-four-year-old man in sky-blue panjabi beckons him in, the thirty-year-old man in cream-white panjabi laughs alongside the twenty-eight-year-old woman in mustard-yellow sari. Medium three-shot, crisp camera shutter click, happy laughter, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rafsan (cheerful playful Bengali): “আরে, আমার একা কেন, সবাই মিলে একসাথে একটা স্মৃতির ফ্রেম হোক!”
+Meherin (bright happy Bengali): “হ্যাঁ, এই রোদেলা সকালের ছবিটা আমাদের ডায়েরির প্রথম পাতায় থাকবে।”
+Name this output: 118
+
+--------------------------------------------------------------------------------
+CLIP_119 | Act 4 | Sc 15
+REF_IMAGES: CHAR_02 — TASHRIF.png; CHAR_01 — MEHERIN.png; CHAR_03 — RAFSAN.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Rooftop veranda garden bathed in golden morning sunlight at nine-fifty-six AM. Standing side by side looking out warmly toward the bright morning sky, the thirty-year-old man in cream-white panjabi, the twenty-eight-year-old woman in mustard-yellow sari, and the thirty-four-year-old man in sky-blue panjabi share a peaceful radiant moment. Medium wide three-shot, gentle morning breeze, distant birds, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tashrif (warm heartfelt Bengali): “ঝড়ের পর এমন শান্ত সকাল সবার জীবনেই আসুক, এটাই আমাদের চাওয়া।”
+Meherin (serene hopeful Bengali): “সত্য আর বিশ্বাসের হাত ধরে থাকলে প্রতিটি অপেক্ষাই একদিন সুন্দর হয়ে ফেরে।”
+Name this output: 119
+
+--------------------------------------------------------------------------------
+CLIP_120 | Act 4 | Sc 15
+REF_IMAGES: CHAR_02 — TASHRIF.png; CHAR_01 — MEHERIN.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit rooftop veranda garden with blooming plants in warm golden light at ten AM. Holding hands gently and smiling warmly straight into the camera, the thirty-year-old man in cream-white panjabi and the twenty-eight-year-old woman in mustard-yellow sari with red border bid a heartfelt farewell to viewers. Medium two-shot, cheerful morning birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tashrif (warm engaging Bengali): “ভালোবাসার এমন আরও হৃদয়ছোঁয়া গল্প দেখতে চ্যানেলটি সাবস্ক্রাইব করে বেল আইকনটি বাজিয়ে দিন।”
+Meherin (bright friendly Bengali): “গল্পটি কেমন লাগল কমেন্টে জানাবেন, দেখা হবে পরবর্তী নতুন কোনো গল্পে!”
+Name this output: 120
