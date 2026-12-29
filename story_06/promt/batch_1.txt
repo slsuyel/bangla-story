@@ -7,7 +7,7 @@ Strict Locks: Max 4 Permanent Refs Storywide | Max 3 REF_IMAGES/Clip | Zero Text
 
 --------------------------------------------------------------------------------
 CLIP_001 | Act 1 | Sc 01
-REF_IMAGES: CHAR_01 — MEHERIN.png; CHAR_02 — TASHRIF.png
+REF_IMAGES: CHAR_01_MEHERIN.png; CHAR_02_TASHRIF.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -19,7 +19,7 @@ Name this output: 001
 
 --------------------------------------------------------------------------------
 CLIP_002 | Act 1 | Sc 01
-REF_IMAGES: CHAR_01 — MEHERIN.png; CHAR_02 — TASHRIF.png
+REF_IMAGES: CHAR_01_MEHERIN.png; CHAR_02_TASHRIF.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -31,7 +31,7 @@ Name this output: 002
 
 --------------------------------------------------------------------------------
 CLIP_003 | Act 1 | Sc 01
-REF_IMAGES: CHAR_02 — TASHRIF.png; CHAR_01 — MEHERIN.png
+REF_IMAGES: CHAR_02_TASHRIF.png; CHAR_01_MEHERIN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -43,7 +43,7 @@ Name this output: 003
 
 --------------------------------------------------------------------------------
 CLIP_004 | Act 1 | Sc 01
-REF_IMAGES: CHAR_02 — TASHRIF.png; CHAR_01 — MEHERIN.png
+REF_IMAGES: CHAR_02_TASHRIF.png; CHAR_01_MEHERIN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -55,7 +55,7 @@ Name this output: 004
 
 --------------------------------------------------------------------------------
 CLIP_005 | Act 1 | Sc 01
-REF_IMAGES: CHAR_01 — MEHERIN.png; CHAR_02 — TASHRIF.png
+REF_IMAGES: CHAR_01_MEHERIN.png; CHAR_02_TASHRIF.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -67,7 +67,7 @@ Name this output: 005
 
 --------------------------------------------------------------------------------
 CLIP_006 | Act 1 | Sc 01
-REF_IMAGES: CHAR_02 — TASHRIF.png; CHAR_01 — MEHERIN.png
+REF_IMAGES: CHAR_02_TASHRIF.png; CHAR_01_MEHERIN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -79,7 +79,7 @@ Name this output: 006
 
 --------------------------------------------------------------------------------
 CLIP_007 | Act 1 | Sc 01
-REF_IMAGES: CHAR_02 — TASHRIF.png; CHAR_01 — MEHERIN.png
+REF_IMAGES: CHAR_02_TASHRIF.png; CHAR_01_MEHERIN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -91,7 +91,7 @@ Name this output: 007
 
 --------------------------------------------------------------------------------
 CLIP_008 | Act 1 | Sc 01
-REF_IMAGES: CHAR_04 — TANVIR.png; CHAR_02 — TASHRIF.png; CHAR_01 — MEHERIN.png
+REF_IMAGES: CHAR_04_TANVIR.png; CHAR_02_TASHRIF.png; CHAR_01_MEHERIN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -103,7 +103,7 @@ Name this output: 008
 
 --------------------------------------------------------------------------------
 CLIP_009 | Act 1 | Sc 02
-REF_IMAGES: CHAR_04 — TANVIR.png; CHAR_01 — MEHERIN.png; CHAR_02 — TASHRIF.png
+REF_IMAGES: CHAR_04_TANVIR.png; CHAR_01_MEHERIN.png; CHAR_02_TASHRIF.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -115,7 +115,7 @@ Name this output: 009
 
 --------------------------------------------------------------------------------
 CLIP_010 | Act 1 | Sc 02
-REF_IMAGES: CHAR_02 — TASHRIF.png; CHAR_04 — TANVIR.png
+REF_IMAGES: CHAR_02_TASHRIF.png; CHAR_04_TANVIR.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -127,7 +127,7 @@ Name this output: 010
 
 --------------------------------------------------------------------------------
 CLIP_011 | Act 1 | Sc 02
-REF_IMAGES: CHAR_01 — MEHERIN.png; CHAR_04 — TANVIR.png; CHAR_02 — TASHRIF.png
+REF_IMAGES: CHAR_01_MEHERIN.png; CHAR_04_TANVIR.png; CHAR_02_TASHRIF.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -139,7 +139,7 @@ Name this output: 011
 
 --------------------------------------------------------------------------------
 CLIP_012 | Act 1 | Sc 02
-REF_IMAGES: CHAR_04 — TANVIR.png; CHAR_02 — TASHRIF.png
+REF_IMAGES: CHAR_04_TANVIR.png; CHAR_02_TASHRIF.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -151,7 +151,7 @@ Name this output: 012
 
 --------------------------------------------------------------------------------
 CLIP_013 | Act 1 | Sc 02
-REF_IMAGES: CHAR_01 — MEHERIN.png; CHAR_02 — TASHRIF.png; CHAR_04 — TANVIR.png
+REF_IMAGES: CHAR_01_MEHERIN.png; CHAR_02_TASHRIF.png; CHAR_04_TANVIR.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -163,7 +163,7 @@ Name this output: 013
 
 --------------------------------------------------------------------------------
 CLIP_014 | Act 1 | Sc 02
-REF_IMAGES: CHAR_02 — TASHRIF.png; CHAR_01 — MEHERIN.png
+REF_IMAGES: CHAR_02_TASHRIF.png; CHAR_01_MEHERIN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -175,7 +175,7 @@ Name this output: 014
 
 --------------------------------------------------------------------------------
 CLIP_015 | Act 1 | Sc 02
-REF_IMAGES: CHAR_04 — TANVIR.png; CHAR_01 — MEHERIN.png
+REF_IMAGES: CHAR_04_TANVIR.png; CHAR_01_MEHERIN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -187,7 +187,7 @@ Name this output: 015
 
 --------------------------------------------------------------------------------
 CLIP_016 | Act 1 | Sc 02
-REF_IMAGES: CHAR_01 — MEHERIN.png; CHAR_04 — TANVIR.png
+REF_IMAGES: CHAR_01_MEHERIN.png; CHAR_04_TANVIR.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -199,7 +199,7 @@ Name this output: 016
 
 --------------------------------------------------------------------------------
 CLIP_017 | Act 1 | Sc 03
-REF_IMAGES: CHAR_04 — TANVIR.png; CHAR_03 — RAFSAN.png
+REF_IMAGES: CHAR_04_TANVIR.png; CHAR_03_RAFSAN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -211,7 +211,7 @@ Name this output: 017
 
 --------------------------------------------------------------------------------
 CLIP_018 | Act 1 | Sc 03
-REF_IMAGES: CHAR_01 — MEHERIN.png; CHAR_03 — RAFSAN.png
+REF_IMAGES: CHAR_01_MEHERIN.png; CHAR_03_RAFSAN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -223,7 +223,7 @@ Name this output: 018
 
 --------------------------------------------------------------------------------
 CLIP_019 | Act 1 | Sc 03
-REF_IMAGES: CHAR_04 — TANVIR.png; CHAR_01 — MEHERIN.png; CHAR_03 — RAFSAN.png
+REF_IMAGES: CHAR_04_TANVIR.png; CHAR_01_MEHERIN.png; CHAR_03_RAFSAN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -235,7 +235,7 @@ Name this output: 019
 
 --------------------------------------------------------------------------------
 CLIP_020 | Act 1 | Sc 03
-REF_IMAGES: CHAR_03 — RAFSAN.png; CHAR_01 — MEHERIN.png; CHAR_04 — TANVIR.png
+REF_IMAGES: CHAR_03_RAFSAN.png; CHAR_01_MEHERIN.png; CHAR_04_TANVIR.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -247,7 +247,7 @@ Name this output: 020
 
 --------------------------------------------------------------------------------
 CLIP_021 | Act 1 | Sc 03
-REF_IMAGES: CHAR_04 — TANVIR.png; CHAR_03 — RAFSAN.png
+REF_IMAGES: CHAR_04_TANVIR.png; CHAR_03_RAFSAN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -259,7 +259,7 @@ Name this output: 021
 
 --------------------------------------------------------------------------------
 CLIP_022 | Act 1 | Sc 03
-REF_IMAGES: CHAR_04 — TANVIR.png; CHAR_03 — RAFSAN.png
+REF_IMAGES: CHAR_04_TANVIR.png; CHAR_03_RAFSAN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -271,7 +271,7 @@ Name this output: 022
 
 --------------------------------------------------------------------------------
 CLIP_023 | Act 1 | Sc 03
-REF_IMAGES: CHAR_03 — RAFSAN.png; CHAR_01 — MEHERIN.png
+REF_IMAGES: CHAR_03_RAFSAN.png; CHAR_01_MEHERIN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -283,7 +283,7 @@ Name this output: 023
 
 --------------------------------------------------------------------------------
 CLIP_024 | Act 1 | Sc 03
-REF_IMAGES: CHAR_01 — MEHERIN.png; CHAR_03 — RAFSAN.png
+REF_IMAGES: CHAR_01_MEHERIN.png; CHAR_03_RAFSAN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -295,7 +295,7 @@ Name this output: 024
 
 --------------------------------------------------------------------------------
 CLIP_025 | Act 2 | Sc 04
-REF_IMAGES: CHAR_01 — MEHERIN.png
+REF_IMAGES: CHAR_01_MEHERIN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -307,7 +307,7 @@ Name this output: 025
 
 --------------------------------------------------------------------------------
 CLIP_026 | Act 2 | Sc 04
-REF_IMAGES: CHAR_01 — MEHERIN.png
+REF_IMAGES: CHAR_01_MEHERIN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -319,7 +319,7 @@ Name this output: 026
 
 --------------------------------------------------------------------------------
 CLIP_027 | Act 2 | Sc 04
-REF_IMAGES: CHAR_01 — MEHERIN.png
+REF_IMAGES: CHAR_01_MEHERIN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -331,7 +331,7 @@ Name this output: 027
 
 --------------------------------------------------------------------------------
 CLIP_028 | Act 2 | Sc 04
-REF_IMAGES: CHAR_01 — MEHERIN.png
+REF_IMAGES: CHAR_01_MEHERIN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -343,7 +343,7 @@ Name this output: 028
 
 --------------------------------------------------------------------------------
 CLIP_029 | Act 2 | Sc 04
-REF_IMAGES: CHAR_01 — MEHERIN.png
+REF_IMAGES: CHAR_01_MEHERIN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -355,7 +355,7 @@ Name this output: 029
 
 --------------------------------------------------------------------------------
 CLIP_030 | Act 2 | Sc 04
-REF_IMAGES: CHAR_03 — RAFSAN.png; CHAR_01 — MEHERIN.png
+REF_IMAGES: CHAR_03_RAFSAN.png; CHAR_01_MEHERIN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -367,7 +367,7 @@ Name this output: 030
 
 --------------------------------------------------------------------------------
 CLIP_031 | Act 2 | Sc 04
-REF_IMAGES: CHAR_03 — RAFSAN.png; CHAR_01 — MEHERIN.png
+REF_IMAGES: CHAR_03_RAFSAN.png; CHAR_01_MEHERIN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -379,7 +379,7 @@ Name this output: 031
 
 --------------------------------------------------------------------------------
 CLIP_032 | Act 2 | Sc 04
-REF_IMAGES: CHAR_03 — RAFSAN.png; CHAR_01 — MEHERIN.png
+REF_IMAGES: CHAR_03_RAFSAN.png; CHAR_01_MEHERIN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -391,7 +391,7 @@ Name this output: 032
 
 --------------------------------------------------------------------------------
 CLIP_033 | Act 2 | Sc 05
-REF_IMAGES: CHAR_03 — RAFSAN.png; CHAR_02 — TASHRIF.png
+REF_IMAGES: CHAR_03_RAFSAN.png; CHAR_02_TASHRIF.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -403,7 +403,7 @@ Name this output: 033
 
 --------------------------------------------------------------------------------
 CLIP_034 | Act 2 | Sc 05
-REF_IMAGES: CHAR_03 — RAFSAN.png; CHAR_02 — TASHRIF.png
+REF_IMAGES: CHAR_03_RAFSAN.png; CHAR_02_TASHRIF.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -415,7 +415,7 @@ Name this output: 034
 
 --------------------------------------------------------------------------------
 CLIP_035 | Act 2 | Sc 05
-REF_IMAGES: CHAR_02 — TASHRIF.png; CHAR_03 — RAFSAN.png
+REF_IMAGES: CHAR_02_TASHRIF.png; CHAR_03_RAFSAN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -427,7 +427,7 @@ Name this output: 035
 
 --------------------------------------------------------------------------------
 CLIP_036 | Act 2 | Sc 05
-REF_IMAGES: CHAR_02 — TASHRIF.png; CHAR_03 — RAFSAN.png
+REF_IMAGES: CHAR_02_TASHRIF.png; CHAR_03_RAFSAN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -439,7 +439,7 @@ Name this output: 036
 
 --------------------------------------------------------------------------------
 CLIP_037 | Act 2 | Sc 05
-REF_IMAGES: CHAR_02 — TASHRIF.png; CHAR_03 — RAFSAN.png
+REF_IMAGES: CHAR_02_TASHRIF.png; CHAR_03_RAFSAN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -451,7 +451,7 @@ Name this output: 037
 
 --------------------------------------------------------------------------------
 CLIP_038 | Act 2 | Sc 05
-REF_IMAGES: CHAR_03 — RAFSAN.png; CHAR_02 — TASHRIF.png
+REF_IMAGES: CHAR_03_RAFSAN.png; CHAR_02_TASHRIF.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -463,7 +463,7 @@ Name this output: 038
 
 --------------------------------------------------------------------------------
 CLIP_039 | Act 2 | Sc 05
-REF_IMAGES: CHAR_01 — MEHERIN.png; CHAR_02 — TASHRIF.png; CHAR_03 — RAFSAN.png
+REF_IMAGES: CHAR_01_MEHERIN.png; CHAR_02_TASHRIF.png; CHAR_03_RAFSAN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -475,7 +475,7 @@ Name this output: 039
 
 --------------------------------------------------------------------------------
 CLIP_040 | Act 2 | Sc 05
-REF_IMAGES: CHAR_01 — MEHERIN.png; CHAR_02 — TASHRIF.png
+REF_IMAGES: CHAR_01_MEHERIN.png; CHAR_02_TASHRIF.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -487,7 +487,7 @@ Name this output: 040
 
 --------------------------------------------------------------------------------
 CLIP_041 | Act 2 | Sc 06
-REF_IMAGES: CHAR_03 — RAFSAN.png; CHAR_01 — MEHERIN.png; CHAR_02 — TASHRIF.png
+REF_IMAGES: CHAR_03_RAFSAN.png; CHAR_01_MEHERIN.png; CHAR_02_TASHRIF.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -499,7 +499,7 @@ Name this output: 041
 
 --------------------------------------------------------------------------------
 CLIP_042 | Act 2 | Sc 06
-REF_IMAGES: CHAR_02 — TASHRIF.png; CHAR_03 — RAFSAN.png
+REF_IMAGES: CHAR_02_TASHRIF.png; CHAR_03_RAFSAN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -511,7 +511,7 @@ Name this output: 042
 
 --------------------------------------------------------------------------------
 CLIP_043 | Act 2 | Sc 06
-REF_IMAGES: CHAR_01 — MEHERIN.png; CHAR_02 — TASHRIF.png
+REF_IMAGES: CHAR_01_MEHERIN.png; CHAR_02_TASHRIF.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -523,7 +523,7 @@ Name this output: 043
 
 --------------------------------------------------------------------------------
 CLIP_044 | Act 2 | Sc 06
-REF_IMAGES: CHAR_02 — TASHRIF.png; CHAR_03 — RAFSAN.png
+REF_IMAGES: CHAR_02_TASHRIF.png; CHAR_03_RAFSAN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -535,7 +535,7 @@ Name this output: 044
 
 --------------------------------------------------------------------------------
 CLIP_045 | Act 2 | Sc 06
-REF_IMAGES: CHAR_01 — MEHERIN.png; CHAR_02 — TASHRIF.png
+REF_IMAGES: CHAR_01_MEHERIN.png; CHAR_02_TASHRIF.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -547,7 +547,7 @@ Name this output: 045
 
 --------------------------------------------------------------------------------
 CLIP_046 | Act 2 | Sc 06
-REF_IMAGES: CHAR_03 — RAFSAN.png; CHAR_01 — MEHERIN.png
+REF_IMAGES: CHAR_03_RAFSAN.png; CHAR_01_MEHERIN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -559,7 +559,7 @@ Name this output: 046
 
 --------------------------------------------------------------------------------
 CLIP_047 | Act 2 | Sc 06
-REF_IMAGES: CHAR_02 — TASHRIF.png; CHAR_01 — MEHERIN.png
+REF_IMAGES: CHAR_02_TASHRIF.png; CHAR_01_MEHERIN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -571,7 +571,7 @@ Name this output: 047
 
 --------------------------------------------------------------------------------
 CLIP_048 | Act 2 | Sc 06
-REF_IMAGES: CHAR_01 — MEHERIN.png
+REF_IMAGES: CHAR_01_MEHERIN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -583,7 +583,7 @@ Name this output: 048
 
 --------------------------------------------------------------------------------
 CLIP_049 | Act 2 | Sc 07
-REF_IMAGES: CHAR_04 — TANVIR.png; CHAR_03 — RAFSAN.png
+REF_IMAGES: CHAR_04_TANVIR.png; CHAR_03_RAFSAN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -595,7 +595,7 @@ Name this output: 049
 
 --------------------------------------------------------------------------------
 CLIP_050 | Act 2 | Sc 07
-REF_IMAGES: CHAR_04 — TANVIR.png; CHAR_03 — RAFSAN.png
+REF_IMAGES: CHAR_04_TANVIR.png; CHAR_03_RAFSAN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -607,7 +607,7 @@ Name this output: 050
 
 --------------------------------------------------------------------------------
 CLIP_051 | Act 2 | Sc 07
-REF_IMAGES: CHAR_04 — TANVIR.png; CHAR_03 — RAFSAN.png
+REF_IMAGES: CHAR_04_TANVIR.png; CHAR_03_RAFSAN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -619,7 +619,7 @@ Name this output: 051
 
 --------------------------------------------------------------------------------
 CLIP_052 | Act 2 | Sc 07
-REF_IMAGES: CHAR_04 — TANVIR.png; CHAR_03 — RAFSAN.png
+REF_IMAGES: CHAR_04_TANVIR.png; CHAR_03_RAFSAN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -631,7 +631,7 @@ Name this output: 052
 
 --------------------------------------------------------------------------------
 CLIP_053 | Act 2 | Sc 07
-REF_IMAGES: CHAR_04 — TANVIR.png; CHAR_03 — RAFSAN.png
+REF_IMAGES: CHAR_04_TANVIR.png; CHAR_03_RAFSAN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -643,7 +643,7 @@ Name this output: 053
 
 --------------------------------------------------------------------------------
 CLIP_054 | Act 2 | Sc 07
-REF_IMAGES: CHAR_03 — RAFSAN.png; CHAR_04 — TANVIR.png
+REF_IMAGES: CHAR_03_RAFSAN.png; CHAR_04_TANVIR.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -655,7 +655,7 @@ Name this output: 054
 
 --------------------------------------------------------------------------------
 CLIP_055 | Act 2 | Sc 07
-REF_IMAGES: CHAR_03 — RAFSAN.png
+REF_IMAGES: CHAR_03_RAFSAN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -667,7 +667,7 @@ Name this output: 055
 
 --------------------------------------------------------------------------------
 CLIP_056 | Act 2 | Sc 07
-REF_IMAGES: CHAR_03 — RAFSAN.png
+REF_IMAGES: CHAR_03_RAFSAN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -679,7 +679,7 @@ Name this output: 056
 
 --------------------------------------------------------------------------------
 CLIP_057 | Act 3 | Sc 08
-REF_IMAGES: CHAR_04 — TANVIR.png; CHAR_03 — RAFSAN.png; CHAR_01 — MEHERIN.png
+REF_IMAGES: CHAR_04_TANVIR.png; CHAR_03_RAFSAN.png; CHAR_01_MEHERIN.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -691,7 +691,7 @@ Name this output: 057
 
 --------------------------------------------------------------------------------
 CLIP_058 | Act 3 | Sc 08
-REF_IMAGES: CHAR_01 — MEHERIN.png; CHAR_04 — TANVIR.png
+REF_IMAGES: CHAR_01_MEHERIN.png; CHAR_04_TANVIR.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -703,7 +703,7 @@ Name this output: 058
 
 --------------------------------------------------------------------------------
 CLIP_059 | Act 3 | Sc 08
-REF_IMAGES: CHAR_03 — RAFSAN.png; CHAR_04 — TANVIR.png
+REF_IMAGES: CHAR_03_RAFSAN.png; CHAR_04_TANVIR.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
@@ -715,7 +715,7 @@ Name this output: 059
 
 --------------------------------------------------------------------------------
 CLIP_060 | Act 3 | Sc 08
-REF_IMAGES: CHAR_01 — MEHERIN.png; CHAR_04 — TANVIR.png
+REF_IMAGES: CHAR_01_MEHERIN.png; CHAR_04_TANVIR.png
 --------------------------------------------------------------------------------
 PROMPT:
 VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
