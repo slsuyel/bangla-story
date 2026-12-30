@@ -1,0 +1,726 @@
+================================================================================
+STAGE 5: VIDEO GENERATION PROMPTS — BRISTY STORYTELLING (STORY 02) BATCH 2 (CLIPS 061–120)
+================================================================================
+Story: বাবার পেনশনের ১৮ লাখ টাকা নিয়ে বড় ছেলে মুখ ফিরিয়ে নিল—বৃদ্ধ বাবা-মা ভাড়া ঘরে আশ্রয় নেওয়ার পর ছোট বউয়ের শেষ চালটা কী হলো!
+Model: Google Flow (Omni 1.2 Flash) | 360p | 10s | 16:9
+Strict Locks: Max 4 Permanent Refs Storywide | Max 3 REF_IMAGES/Clip | Zero Text | 25+ Cast
+
+--------------------------------------------------------------------------------
+CLIP_061 | Act 2 | Sc 07
+REF_IMAGES: CHAR_04_TANIA.png; CHAR_02_RASHIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Tania's modest rented living room with cream walls and wooden chairs in bright morning light at nine-thirty AM. Packing her plain notebook into her small maroon shoulder bag in her pastel-teal cotton salwar kameez and soft cream dupatta, the twenty-seven-year-old woman prepares to leave while the fifty-six-year-old mother in off-white navy-bordered sari and two thin gold bangles cautions her gently. Medium two-shot, bag zipper sound, quiet morning room tone, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (caring organized Bengali): “মা, বাবার চোখের ওষুধের সময় হয়েছে, আমি দুপুরে ফিরব।”
+Rashida (cautious affectionate Bengali): “সাবধানে যেও মা, কামরুলের সাথে বেশি তর্কে জড়িয়ো না।”
+Name this output: 061
+
+--------------------------------------------------------------------------------
+CLIP_062 | Act 2 | Sc 07
+REF_IMAGES: CHAR_01_SHAFIQUL.png; CHAR_04_TANIA.png; CHAR_02_RASHIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Modest living room wooden table at nine-thirty-two AM. Taking an unlabelled folded paper and plain envelope facing away from camera out of his old brown leather diary, the sixty-two-year-old father in cream-beige half-sleeve cotton shirt, dark gray trousers, and eyeglasses speaks calmly while the twenty-seven-year-old woman in pastel-teal salwar kameez nods approvingly beside the fifty-six-year-old mother. Medium three-shot, soft paper rustle, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Shafiqul (calm practical Bengali): “তানিয়া, হাসপাতালের ৬০ হাজার টাকা এখান থেকেই মিটিয়ে দিয়েছি কাল।”
+Tania (reassuring gentle Bengali): “খুব ভালো করেছেন বাবা, বাকি ১ লাখ ৪০ হাজার নিরাপদে রাখুন।”
+Name this output: 062
+
+--------------------------------------------------------------------------------
+CLIP_063 | Act 2 | Sc 07
+REF_IMAGES: CHAR_03_KAMRUL.png; CHAR_01_SHAFIQUL.png; CHAR_02_RASHIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Modest apartment front doorway at nine-thirty-five AM. Answering the doorbell in her off-white navy-bordered sari, the fifty-six-year-old mother opens the door to reveal the thirty-four-year-old man in deep maroon-wine smart collared shirt, black trousers, and silver wristwatch, whom the sixty-two-year-old father in cream-beige shirt calmly invites inside. Medium three-shot, soft doorbell chime, wooden door swing, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamrul (impatient blunt Bengali): “বাবা, কাল গ্রামে গিয়েও কোনো কথা শুনলেন না, আজ তাই এলাম।”
+Shafiqul (composed dignified Bengali): “ভেতরে এসো কামরুল, দরজায় দাঁড়িয়ে কথা বলার দরকার নেই।”
+Name this output: 063
+
+--------------------------------------------------------------------------------
+CLIP_064 | Act 2 | Sc 07
+REF_IMAGES: CHAR_03_KAMRUL.png; CHAR_04_TANIA.png; CHAR_01_SHAFIQUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Modest rented living room with simple wooden chairs at nine-thirty-seven AM. Sitting down uneasily in his deep maroon-wine collared shirt, the thirty-four-year-old man frowns at the twenty-seven-year-old woman in pastel-teal salwar kameez holding her maroon shoulder bag while she answers calmly beside the sixty-two-year-old father. Medium three-shot, quiet room air, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamrul (suspicious sharp Bengali): “সকালবেলা ব্যাগ নিয়ে কোথায় বেরোচ্ছ তানিয়া, আমার অফিসে নাকি?”
+Tania (calm poised Bengali): “না ভাইয়া, কিছু জরুরি কাগজপত্র তুলতে যাচ্ছি ব্যাংকে।”
+Name this output: 064
+
+--------------------------------------------------------------------------------
+CLIP_065 | Act 2 | Sc 07
+REF_IMAGES: CHAR_03_KAMRUL.png; CHAR_01_SHAFIQUL.png; CHAR_02_RASHIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Modest living room seating area at nine-forty AM. Turning directly toward the sixty-two-year-old father in his deep maroon-wine collared shirt, the thirty-four-year-old man presses his demand smoothly while the sixty-two-year-old father in cream-beige shirt and eyeglasses replies with steady firmness beside the fifty-six-year-old mother. Medium three-shot, quiet indoor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamrul (persuasive urgent Bengali): “দেখুন বাবা, গ্রামের বাড়িটা বিক্রি করলে আমার ব্যবসা ঘুরে দাঁড়াবে।”
+Shafiqul (firm direct Bengali): “আর আমার ১৬ লাখ টাকা? সেটা কবে ফেরত দেবে তুমি?”
+Name this output: 065
+
+--------------------------------------------------------------------------------
+CLIP_066 | Act 2 | Sc 07
+REF_IMAGES: CHAR_03_KAMRUL.png; CHAR_02_RASHIDA.png; CHAR_01_SHAFIQUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Modest living room at nine-forty-two AM. Gesturing evasively with an unsettled expression in his deep maroon-wine collared shirt, the thirty-four-year-old man makes an excuse while the fifty-six-year-old mother in off-white navy-bordered sari speaks up sharply beside the sixty-two-year-old father. Medium three-shot, subtle chair shift, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamrul (evasive restless Bengali): “১৬ লাখ তো ব্যবসায় লস হয়ে গেছে বাবা, এখন কোথায় পাব!”
+Rashida (indignant clear Bengali): “লস হয়ে গেছে মানে! ওই টাকায় তো শহরের ফ্ল্যাট কিনেছিস তুই!”
+Name this output: 066
+
+--------------------------------------------------------------------------------
+CLIP_067 | Act 2 | Sc 07
+REF_IMAGES: CHAR_03_KAMRUL.png; CHAR_04_TANIA.png; CHAR_02_RASHIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Modest living room at nine-forty-four AM. Caught off guard, the thirty-four-year-old man in deep maroon-wine collared shirt stands up abruptly and raises his voice defensively before the twenty-seven-year-old woman in pastel-teal salwar kameez replies calmly beside the fifty-six-year-old mother. Medium three-shot, wooden chair scrape, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamrul (defensive loud Bengali): “আমার নিজের রোজগারে ফ্ল্যাট কিনেছি মা, বাবার টাকায় নয়!”
+Tania (calm pointed Bengali): “ভাইয়া, সত্যিটা আড়াল করবেন না, ব্যাংকের তারিখ কিন্তু মিথ্যা বলে না।”
+Name this output: 067
+
+--------------------------------------------------------------------------------
+CLIP_068 | Act 2 | Sc 07
+REF_IMAGES: CHAR_03_KAMRUL.png; CHAR_04_TANIA.png; CHAR_01_SHAFIQUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Modest living room at nine-forty-six AM. Turning sharply toward the twenty-seven-year-old woman with a tense glare in his deep maroon-wine collared shirt, the thirty-four-year-old man scoffs dismissively while the twenty-seven-year-old woman in pastel-teal salwar kameez responds with quiet confidence beside the sixty-two-year-old father. Medium three-shot, quiet room tension, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamrul (scoffing tense Bengali): “ব্যাংকের তারিখ দিয়ে কী করবে? আমার কাছে কোনো স্ট্যাম্পের ঋণ নেই!”
+Tania (steady confident Bengali): “স্ট্যাম্প আপনার কাছে আছে কি না, তা সময়ই বলে দেবে ভাইয়া।”
+Name this output: 068
+
+--------------------------------------------------------------------------------
+CLIP_069 | Act 2 | Sc 07
+REF_IMAGES: CHAR_01_SHAFIQUL.png; CHAR_03_KAMRUL.png; CHAR_02_RASHIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Modest living room near the doorway at nine-forty-eight AM. Speaking with quiet, unyielding authority in his cream-beige shirt and eyeglasses, the sixty-two-year-old father delivers his final word while the thirty-four-year-old man in deep maroon-wine collared shirt reacts bitterly beside the fifty-six-year-old mother. Medium three-shot, quiet indoor stillness, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Shafiqul (firm resolute Bengali): “পিতৃভিটা বিক্রি হবে না কামরুল, আগে ১৬ লাখের হিসাব মেটাও।”
+Kamrul (bitter stubborn Bengali): “ঠিক আছে, আপনারা যখন জেদ ধরেছেন, আমিও আর আসব না!”
+Name this output: 069
+
+--------------------------------------------------------------------------------
+CLIP_070 | Act 2 | Sc 07
+REF_IMAGES: CHAR_02_RASHIDA.png; CHAR_04_TANIA.png; CHAR_01_SHAFIQUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Modest living room as the front door shuts at nine-fifty AM. Watching the door close after the thirty-four-year-old man leaves, the fifty-six-year-old mother in off-white navy-bordered sari sighs heavily and sits down while the twenty-seven-year-old woman in pastel-teal salwar kameez reassures her beside the sixty-two-year-old father. Medium three-shot, brisk footsteps outside, door click, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rashida (hurt weary Bengali): “নিজের ছেলে হয়েও কত সহজে সব অস্বীকার করে চলে গেল!”
+Tania (reassuring resolute Bengali): “চিন্তা করবেন না মা, এবার আমি সরাসরি ব্যাংক থেকে কাগজ আনছি।”
+Name this output: 070
+
+--------------------------------------------------------------------------------
+CLIP_071 | Act 2 | Sc 08
+REF_IMAGES: CHAR_04_TANIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Clean tiled office corridor outside glass-partitioned bank and legal offices at eleven AM. Standing in her pastel-teal cotton salwar kameez, soft cream dupatta, and small maroon shoulder bag, the twenty-seven-year-old woman holds an unlabelled white envelope facing away from camera with quiet relief. Medium shot, faint distant office murmur, footsteps in corridor, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (relieved focused Bengali): “যাক, ব্যাংকের সত্যায়িত স্টেটমেন্ট কপিটা অবশেষে হাতে পেলাম।”
+Tania (determined brisk Bengali): “এবার সরাসরি উকিলের কাছ থেকে নোটিশের খসড়াটা নিয়ে নিই।”
+Name this output: 071
+
+--------------------------------------------------------------------------------
+CLIP_072 | Act 2 | Sc 08
+REF_IMAGES: CHAR_04_TANIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Quiet office corridor wooden bench at eleven-ten AM. Seated on the bench in her pastel-teal salwar kameez and cream dupatta, the twenty-seven-year-old woman compares blank-backed unlabelled sheets held facing away from camera with sharp concentration and quiet resolve. Medium close-up, soft paper rustle, quiet corridor air, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (analytical firm Bengali): “১২ মার্চ ১৬ লাখ ট্রান্সফার, আর ১৪ মার্চ ফ্ল্যাটের প্রথম পেমেন্ট!”
+Tania (confident clear Bengali): “এই দুই তারিখ পাশাপাশি রাখলেই সব সত্যি পরিষ্কার হয়ে যাবে।”
+Name this output: 072
+
+--------------------------------------------------------------------------------
+CLIP_073 | Act 2 | Sc 08
+REF_IMAGES: CHAR_04_TANIA.png; CHAR_02_RASHIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Split-scene feel or corridor phone call at eleven-twenty AM: clean office corridor where the twenty-seven-year-old woman in pastel-teal salwar kameez holds the back of her unlit phone to her ear facing away from camera, speaking calmly to the fifty-six-year-old mother in off-white navy-bordered sari seated at home. Medium two-shot, soft phone ear-piece tone, quiet room ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (calm reassuring Bengali): “মা, ব্যাংকের সব সত্যায়িত কাগজ হাতে পেয়ে গেছি আমি।”
+Rashida (grateful anxious Bengali): “আলহামদুলিল্লাহ মা, তবে কামরুল আবার কোনো ঝামেলা করবে না তো?”
+Name this output: 073
+
+--------------------------------------------------------------------------------
+CLIP_074 | Act 2 | Sc 08
+REF_IMAGES: CHAR_04_TANIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Clean office corridor near a tall sunlit window at eleven-twenty-five AM. Continuing the call with the back of her unlit phone held to her ear in her pastel-teal salwar kameez, the twenty-seven-year-old woman speaks with calm assurance before ending the call. Medium close-up, quiet indoor office hum, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (calm self-assured Bengali): “চিন্তা করবেন না মা, আইনি কাগজের সামনে কেউ গায়ের জোর খাটাতে পারে না।”
+Tania (steady gentle Bengali): “আমি বিকেলের মধ্যেই সব ফাইল গুছিয়ে বাসায় ফিরছি।”
+Name this output: 074
+
+--------------------------------------------------------------------------------
+CLIP_075 | Act 2 | Sc 08
+REF_IMAGES: CHAR_04_TANIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Office building entrance gate in bright midday sun at twelve-twenty PM. Zipping her small maroon shoulder bag shut in her pastel-teal salwar kameez and cream dupatta, the twenty-seven-year-old woman steps out through the gate with thoughtful determination. Medium shot, bag zipper sound, light street traffic outside, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (focused reflective Bengali): “এবার শুধু সেই আসল স্ট্যাম্প কাগজের হদিস বের করা বাকি।”
+Tania (observant firm Bengali): “কামরুল ভাইয়া ওটা নিজের ফ্ল্যাটেই কোথাও লুকিয়ে রেখেছে।”
+Name this output: 075
+
+--------------------------------------------------------------------------------
+CLIP_076 | Act 2 | Sc 08
+REF_IMAGES: CHAR_04_TANIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit tree-lined Dhaka sidewalk at twelve-thirty PM. Walking steadily along the footpath in her pastel-teal cotton salwar kameez, cream dupatta, and maroon shoulder bag, the twenty-seven-year-old woman thinks deeply with a composed, resolute expression. Medium tracking shot, light city breeze, distant traffic and footsteps, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (thoughtful cautious Bengali): “যদি আমি সরাসরি কামরুল ভাইয়ার ফ্ল্যাটে যাই, ও কি ভেতরে ঢুকতে দেবে?”
+Tania (resolute determined Bengali): “তবু যেতেই হবে, নইলে আসল স্ট্যাম্পের খোঁজ পাওয়া যাবে না।”
+Name this output: 076
+
+--------------------------------------------------------------------------------
+CLIP_077 | Act 2 | Sc 08
+REF_IMAGES: CHAR_03_KAMRUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Kamrul's modern city apartment living room with glossy floor tiles and sofa at twelve-forty PM. Standing near the glass coffee table in his deep maroon-wine smart collared shirt, black trousers, and silver wristwatch, the thirty-four-year-old man speaks into the back of his unlit phone facing away from camera. Medium shot, quiet apartment room tone, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamrul (anxious hurried Bengali): “হ্যালো, আমার ফ্ল্যাটের কাগজপত্র সব ঠিক আছে তো এখন?”
+Kamrul (calculating assured Bengali): “হ্যাঁ, আগামী সপ্তাহে আরেকটা কিস্তি দিয়ে পুরো মালিকানা বুঝে নেব।”
+Name this output: 077
+
+--------------------------------------------------------------------------------
+CLIP_078 | Act 2 | Sc 08
+REF_IMAGES: CHAR_03_KAMRUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Kamrul's modern apartment living room beside the wooden file cabinet next to the sofa at twelve-fifty PM. Sliding his black leather folder into the wooden file cabinet drawer in his deep maroon-wine collared shirt and black trousers, the thirty-four-year-old man locks it with a satisfied smirk. Medium shot, wooden drawer slide, metallic lock click, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamrul (smug guarded Bengali): “এই ক্যাবিনেটে তালা দেওয়া থাকলে কেউ হাত দিতে পারবে না।”
+Kamrul (stubborn cold Bengali): “বাবার ১৬ লাখ ফেরত দেওয়ার প্রশ্নই ওঠে না এখন।”
+Name this output: 078
+
+--------------------------------------------------------------------------------
+CLIP_079 | Act 2 | Sc 08
+REF_IMAGES: CHAR_04_TANIA.png; CHAR_01_SHAFIQUL.png; CHAR_02_RASHIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Tania's modest rented living room at one PM. Returning home in her pastel-teal salwar kameez holding a plain reddish folder and an unlabelled white envelope facing away from camera, the twenty-seven-year-old woman speaks encouragingly while the sixty-two-year-old father in cream-beige shirt and eyeglasses looks hesitant beside the fifty-six-year-old mother. Medium three-shot, soft folder placement on table, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (steady confident Bengali): “বাবা, সব কাগজপত্র আর নোটিশের খসড়া তৈরি হয়ে গেছে।”
+Shafiqul (hesitant troubled Bengali): “মা, আমার তবুও ভয় হয়, নিজের ছেলের বিরুদ্ধে নোটিশ পাঠাব!”
+Name this output: 079
+
+--------------------------------------------------------------------------------
+CLIP_080 | Act 2 | Sc 08
+REF_IMAGES: CHAR_04_TANIA.png; CHAR_02_RASHIDA.png; CHAR_01_SHAFIQUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Modest living room wooden chairs at one-ten PM. Sitting beside the sixty-two-year-old father in her pastel-teal salwar kameez, the twenty-seven-year-old woman explains gently while the fifty-six-year-old mother in off-white navy-bordered sari supports her firmly. Medium three-shot, quiet afternoon room tone, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (calm reassuring Bengali): “এটা মামলা নয় বাবা, শুধু নিজের পাওনা বুঝে নেওয়ার আইনি সতর্কতা।”
+Rashida (earnest firm Bengali): “তোর বাবাকে বোঝা মা, নইলে আমরা শেষ বয়সে কোথায় যাব!”
+Name this output: 080
+
+--------------------------------------------------------------------------------
+CLIP_081 | Act 2 | Sc 09
+REF_IMAGES: CHAR_02_RASHIDA.png; CHAR_01_SHAFIQUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Tania's small sunlit apartment balcony with potted green plants in warm late-afternoon light at four-thirty PM. Watering the plants gently with a small jug in her off-white navy-bordered sari and two thin gold bangles, the fifty-six-year-old mother smiles peacefully beside the sixty-two-year-old father seated in his cream-beige shirt and eyeglasses. Medium two-shot, gentle water pour, soft afternoon birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rashida (relieved peaceful Bengali): “তানিয়ার ঘরে এসে যেন নতুন করে নিশ্বাস নিতে পারছি।”
+Shafiqul (warm grateful Bengali): “সত্যিই, নিজের মেয়ের মতো আমাদের আগলে রেখেছে ও।”
+Name this output: 081
+
+--------------------------------------------------------------------------------
+CLIP_082 | Act 2 | Sc 09
+REF_IMAGES: CHAR_04_TANIA.png; CHAR_01_SHAFIQUL.png; CHAR_02_RASHIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Small sunlit apartment balcony at four-thirty-five PM. Stepping out onto the balcony carrying a tray with steaming ceramic teacups in her pastel-teal salwar kameez and cream dupatta, the twenty-seven-year-old woman smiles warmly as the sixty-two-year-old father in cream-beige shirt and the fifty-six-year-old mother accept the tea gratefully. Medium three-shot, soft ceramic cup clink, gentle afternoon breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (warm cheerful Bengali): “নিন, গরম আদা-চা খান দুজনে, মনটা ফুরফুরে হবে।”
+Shafiqul (grateful affectionate Bengali): “ধন্যবাদ মা, তুই না থাকলে আমাদের কী যে হতো!”
+Name this output: 082
+
+--------------------------------------------------------------------------------
+CLIP_083 | Act 2 | Sc 09
+REF_IMAGES: CHAR_04_TANIA.png; CHAR_02_RASHIDA.png; CHAR_01_SHAFIQUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Small balcony seating area in golden afternoon light at four-forty PM. Sitting on a wooden stool in her pastel-teal salwar kameez, the twenty-seven-year-old woman shares tomorrow's plan calmly while the fifty-six-year-old mother in off-white sari looks worried beside the sixty-two-year-old father. Medium three-shot, quiet neighborhood sounds below, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (steady resolute Bengali): “কাল সকালে আমি কামরুল ভাইয়ার ফ্ল্যাটে যাব একবার।”
+Rashida (worried protective Bengali): “একা যাবি মা? ও তো রেগে গিয়ে খারাপ ব্যবহার করতে পারে!”
+Name this output: 083
+
+--------------------------------------------------------------------------------
+CLIP_084 | Act 2 | Sc 09
+REF_IMAGES: CHAR_04_TANIA.png; CHAR_01_SHAFIQUL.png; CHAR_02_RASHIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Small apartment balcony at four-forty-five PM. Nodding with quiet assurance in her pastel-teal salwar kameez and cream dupatta, the twenty-seven-year-old woman reassures them calmly while the sixty-two-year-old father in cream-beige shirt and eyeglasses expresses gentle concern beside the fifty-six-year-old mother. Medium three-shot, soft evening breeze through plants, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (confident calm Bengali): “ভয় পাবেন না মা, আমি ভদ্রভাবে কথা বলেই প্রমাণ দেখিয়ে আসব।”
+Shafiqul (caring concerned Bengali): “সাবধানে থাকিস মা, তোর নিরাপত্তা আমাদের কাছে সবার আগে।”
+Name this output: 084
+
+--------------------------------------------------------------------------------
+CLIP_085 | Act 2 | Sc 09
+REF_IMAGES: CHAR_02_RASHIDA.png; CHAR_04_TANIA.png; CHAR_01_SHAFIQUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Small balcony in warm golden evening glow at four-fifty PM. Holding the twenty-seven-year-old woman's hand and dabbing her eyes gently with her off-white navy-bordered sari pallu, the fifty-six-year-old mother speaks softly while the twenty-seven-year-old woman in pastel-teal salwar kameez replies modestly beside the sixty-two-year-old father. Medium three-shot, quiet emotional ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rashida (tender emotional Bengali): “তোর স্বামী ফিরলে আমরা ওর কাছে তোর কথা বলব।”
+Tania (humble gentle Bengali): “ওসব বলবেন না মা, দোয়া করবেন যেন কাল সত্যি বের হয়।”
+Name this output: 085
+
+--------------------------------------------------------------------------------
+CLIP_086 | Act 2 | Sc 09
+REF_IMAGES: CHAR_01_SHAFIQUL.png; CHAR_04_TANIA.png; CHAR_02_RASHIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Small apartment balcony at four-fifty-five PM. Setting his teacup down thoughtfully in his cream-beige shirt and eyeglasses, the sixty-two-year-old father asks seriously while the twenty-seven-year-old woman in pastel-teal salwar kameez answers with quiet certainty beside the fifty-six-year-old mother. Medium three-shot, soft cup clink on saucer, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Shafiqul (thoughtful serious Bengali): “কামরুল কি সত্যিই স্ট্যাম্পটা ফ্ল্যাটে রেখেছে বলে মনে হয়?”
+Tania (certain calm Bengali): “হ্যাঁ বাবা, ও কখনো গুরুত্বপূর্ণ কাগজ বাইরে রাখে না।”
+Name this output: 086
+
+--------------------------------------------------------------------------------
+CLIP_087 | Act 2 | Sc 09
+REF_IMAGES: CHAR_02_RASHIDA.png; CHAR_04_TANIA.png; CHAR_01_SHAFIQUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Apartment balcony bathed in soft golden late-afternoon light at five PM. Sitting quietly together, the fifty-six-year-old mother in off-white sari looks out softly in prayer while the twenty-seven-year-old woman in pastel-teal salwar kameez responds firmly beside the sixty-two-year-old father. Medium three-shot, distant evening birds, gentle breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rashida (prayerful soft Bengali): “আল্লাহ যেন ওর শুভবুদ্ধি ফিরিয়ে দেন, এই দোয়াই করি।”
+Tania (firm principled Bengali): “শুভবুদ্ধি না ফিরলে আইনের পথেই ওকে বুঝতে হবে মা।”
+Name this output: 087
+
+--------------------------------------------------------------------------------
+CLIP_088 | Act 2 | Sc 09
+REF_IMAGES: CHAR_04_TANIA.png; CHAR_01_SHAFIQUL.png; CHAR_02_RASHIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Small balcony doorway at dusk at five-fifteen PM. Returning from inside with her plain closed notebook tilted away from camera in her pastel-teal salwar kameez, the twenty-seven-year-old woman speaks calmly while the sixty-two-year-old father in cream-beige shirt and eyeglasses nods appreciatively beside the fifty-six-year-old mother. Medium three-shot, quiet dusk ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (organized clear Bengali): “বাবার চিকিৎসার বাকি রসিদগুলোও এই ফাইলে তুলে রাখলাম।”
+Shafiqul (appreciative warm Bengali): “সব হিসাবই তুই খুব গুছিয়ে রাখিস মা।”
+Name this output: 088
+
+--------------------------------------------------------------------------------
+CLIP_089 | Act 2 | Sc 09
+REF_IMAGES: CHAR_02_RASHIDA.png; CHAR_04_TANIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Modest apartment hallway leading toward the kitchen under soft evening indoor light at six PM. Rising cheerfully in her off-white navy-bordered sari, the fifty-six-year-old mother heads toward the kitchen while the twenty-seven-year-old woman in pastel-teal salwar kameez walks warmly beside her. Medium two-shot, soft footsteps, quiet home evening tone, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rashida (warm affectionate Bengali): “চল মা, রাতের খাবারটা আমি আজ নিজের হাতে রান্না করি।”
+Tania (caring cheerful Bengali): “না মা, আপনি বিশ্রাম নিন, আমরা দুজন মিলে গল্প করতে করতে করব।”
+Name this output: 089
+
+--------------------------------------------------------------------------------
+CLIP_090 | Act 2 | Sc 09
+REF_IMAGES: CHAR_01_SHAFIQUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Modest living room under warm evening lamp light at six-thirty PM. Sitting alone in his cream-beige half-sleeve cotton shirt, dark gray trousers, and eyeglasses, the sixty-two-year-old father turns the unlabelled pages of his old brown leather diary tilted away from camera with quiet hope. Medium close-up, soft page turn, quiet clock tick, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Shafiqul (wise reflective Bengali): “সত্যের পথ কঠিন হলেও শেষে জয় সত্যেরই হয়।”
+Shafiqul (hopeful quiet Bengali): “কালকের সকালটা যেন আমাদের জন্য ভালো খবর নিয়ে আসে।”
+Name this output: 090
+
+--------------------------------------------------------------------------------
+CLIP_091 | Act 2 | Sc 10
+REF_IMAGES: CHAR_03_KAMRUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Kamrul's upscale city apartment living room glass coffee table at eight PM. Seated in his deep maroon-wine smart collared shirt, black trousers, and silver wristwatch, the thirty-four-year-old man looks uneasily over stacks of unlabelled blank-backed papers facing away from camera. Medium shot, quiet room air, paper rustle, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamrul (worried tense Bengali): “সামনের মাসেও কিস্তির টাকা জোগাড় করতে না পারলে বিপদ হবে।”
+Kamrul (frustrated impatient Bengali): “বাবা-মা কেন যে গ্রামের বাড়িটা দিতে রাজি হচ্ছেন না!”
+Name this output: 091
+
+--------------------------------------------------------------------------------
+CLIP_092 | Act 2 | Sc 10
+REF_IMAGES: CHAR_03_KAMRUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Kamrul's modern apartment living room beside the wooden file cabinet at eight-oh-five PM. Pulling open the cabinet drawer in his deep maroon-wine collared shirt, the thirty-four-year-old man lifts out his black leather folder and stares at it tensely before hesitating. Medium close-up, drawer slide, quiet indoor hum, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamrul (hesitant restless Bengali): “এই স্ট্যাম্পটা ছিঁড়ে ফেললে কেমন হয়, কোনো প্রমাণই থাকবে না!”
+Kamrul (cautious uneasy Bengali): “না, যদি ওরা আগে কোনো ছবি তুলে রাখে, তাহলে উল্টো ফাঁসব!”
+Name this output: 092
+
+--------------------------------------------------------------------------------
+CLIP_093 | Act 2 | Sc 10
+REF_IMAGES: CHAR_03_KAMRUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Kamrul's living room wooden file cabinet at eight-ten PM. Sliding the black leather folder back into the drawer in his deep maroon-wine collared shirt, the thirty-four-year-old man turns the key firmly to lock it. Medium shot, metallic lock turn, quiet room tone, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamrul (guarded calculating Bengali): “তার চেয়ে লকারে থাকাই নিরাপদ, কেউ এটার হদিস পাবে না।”
+Kamrul (calculating Bengali): “কাল সকালে বাবা-মাকে আরেকবার বুঝিয়ে দেখব ফোন করে।”
+Name this output: 093
+
+--------------------------------------------------------------------------------
+CLIP_094 | Act 2 | Sc 10
+REF_IMAGES: CHAR_03_KAMRUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Kamrul's upscale apartment sofa at eight-fifteen PM. Picking up his phone with the back of the unlit phone facing the camera in his deep maroon-wine collared shirt, the thirty-four-year-old man hesitates and sets it back down on the glass table. Medium close-up, soft glass tap, quiet apartment silence, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamrul (irritated guarded Bengali): “ওই ছোট বউয়ের সাথে কথা বলে লাভ নেই, ও খুব জেদি।”
+Kamrul (calculating focused Bengali): “আমাকে সরাসরি বাবার মন গলাতে হবে।”
+Name this output: 094
+
+--------------------------------------------------------------------------------
+CLIP_095 | Act 2 | Sc 10
+REF_IMAGES: CHAR_03_KAMRUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Kamrul's glossy modern living room at eight-twenty PM. Leaning back against the plush sofa in his deep maroon-wine collared shirt and black trousers, the thirty-four-year-old man gazes around the polished apartment walls with stubborn pride. Medium shot, quiet air-conditioned hum, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamrul (proud anxious Bengali): “এই ফ্ল্যাটটা ছাড়া আমার শহরের সম্মান সব শেষ হয়ে যাবে।”
+Kamrul (stubborn tense Bengali): “যেভাবেই হোক, ১৬ লাখের চাপটা সামলাতে হবে।”
+Name this output: 095
+
+--------------------------------------------------------------------------------
+CLIP_096 | Act 2 | Sc 10
+REF_IMAGES: CHAR_03_KAMRUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Kamrul's dining area and living room at eight-twenty-five PM. Drinking a glass of water from the dining table in his deep maroon-wine collared shirt, the thirty-four-year-old man dims the room lights with a dismissive expression. Medium shot, glass set down, light switch click, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamrul (restless cold Bengali): “কাল সকাল থেকেই নতুন করে ভাবতে হবে সব।”
+Kamrul (dismissive smug Bengali): “ওরা আর কতদিন ছোট ভাড়া ঘরে থাকতে পারবে!”
+Name this output: 096
+
+--------------------------------------------------------------------------------
+CLIP_097 | Act 2 | Sc 10
+REF_IMAGES: CHAR_04_TANIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Tania's modest room under warm desk lamp light at nine-thirty PM. Seated neatly in her pastel-teal cotton salwar kameez and thin wristwatch, the twenty-seven-year-old woman closes a plain reddish folder facing away from camera after writing quietly with her pen. Medium close-up, soft pen cap click, quiet night crickets outside, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (prepared calm Bengali): “১৬ লাখের স্টেটমেন্ট, স্ট্যাম্প রসিদ আর উকিল নোটিশ সব প্রস্তুত।”
+Tania (resolute steady Bengali): “কাল সকাল দশটায় কামরুল ভাইয়ার ফ্ল্যাটেই যাব।”
+Name this output: 097
+
+--------------------------------------------------------------------------------
+CLIP_098 | Act 2 | Sc 10
+REF_IMAGES: CHAR_02_RASHIDA.png; CHAR_04_TANIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Tania's room doorway under warm indoor light at nine-forty PM. Standing gently in the doorway in her off-white navy-bordered sari, the fifty-six-year-old mother urges the twenty-seven-year-old woman in pastel-teal salwar kameez to rest while she smiles warmly from her desk. Medium two-shot, quiet night home tone, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rashida (caring gentle Bengali): “অনেক রাত হয়েছে বউমা, এবার ঘুমিয়ে পড়ো তো।”
+Tania (warm polite Bengali): “যাচ্ছি মা, আর পাঁচ মিনিট লাগবে গুছিয়ে নিতে।”
+Name this output: 098
+
+--------------------------------------------------------------------------------
+CLIP_099 | Act 2 | Sc 10
+REF_IMAGES: CHAR_04_TANIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Tania's desk under warm lamp light at nine-forty-five PM. Placing the plain reddish folder neatly inside her small maroon shoulder bag and zipping it shut in her pastel-teal salwar kameez, the twenty-seven-year-old woman looks steady and determined. Medium close-up, bag zipper sound, quiet night air, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (confident calm Bengali): “কাল সকালেই সব পরিষ্কার হয়ে যাবে।”
+Tania (resolute quiet Bengali): “বাবা-মায়ের কষ্টের পাওনা ফিরিয়ে আনবই।”
+Name this output: 099
+
+--------------------------------------------------------------------------------
+CLIP_100 | Act 2 | Sc 10
+REF_IMAGES: CHAR_04_TANIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Tania's modest room by the bedside lamp at nine-fifty PM. Switching off the warm lamp in her pastel-teal salwar kameez, the twenty-seven-year-old woman gazes calmly toward the window with quiet strength. Medium close-up, lamp click, soft night breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (peaceful firm Bengali): “শুভরাত্রি বাবা-মা, কাল আমাদের নতুন শুরু হবে।”
+Tania (principled resolute Bengali): “অন্যায়ের সামনে আর কখনো মাথা নত করব না।”
+Name this output: 100
+
+--------------------------------------------------------------------------------
+CLIP_101 | Act 2 | Sc 11
+REF_IMAGES: CHAR_04_TANIA.png; CHAR_01_SHAFIQUL.png; CHAR_02_RASHIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Tania's modest rented apartment living room in bright morning sunlight at nine AM. Wearing her pastel-teal cotton salwar kameez, soft cream dupatta, and carrying her small maroon shoulder bag, the twenty-seven-year-old woman respectfully greets the sixty-two-year-old father in cream-beige shirt and eyeglasses beside the fifty-six-year-old mother in off-white sari. Medium three-shot, quiet morning room tone, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (respectful calm Bengali): “আমি বেরোচ্ছি বাবা, সব কাগজের ফটোকপি ব্যাগে নিয়েছি।”
+Shafiqul (caring cautious Bengali): “সাবধানে যেও মা, ও রেগে গেলে তর্ক কোরো না।”
+Name this output: 101
+
+--------------------------------------------------------------------------------
+CLIP_102 | Act 2 | Sc 11
+REF_IMAGES: CHAR_02_RASHIDA.png; CHAR_04_TANIA.png; CHAR_01_SHAFIQUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Modest apartment front doorway at nine-oh-five AM. Handing an unlabelled clear water bottle to the twenty-seven-year-old woman in pastel-teal salwar kameez, the fifty-six-year-old mother in off-white navy-bordered sari speaks tenderly while the sixty-two-year-old father watches from behind. Medium three-shot, soft plastic bottle sound, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rashida (motherly caring Bengali): “এই নে, সাথে জল রাখ, রোদে হাঁটতে হবে।”
+Tania (warm reassuring Bengali): “আচ্ছা মা, আপনি বাবার খেয়াল রাখবেন, আমি এক ঘণ্টার মধ্যেই ফিরব।”
+Name this output: 102
+
+--------------------------------------------------------------------------------
+CLIP_103 | Act 2 | Sc 11
+REF_IMAGES: CHAR_04_TANIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Concrete apartment stairwell lit by morning sunlight through side vents at nine-ten AM. Walking steadily down the stairs in her pastel-teal cotton salwar kameez, cream dupatta, and maroon shoulder bag, the twenty-seven-year-old woman rehearses her approach with calm focus. Medium tracking shot, echoing footsteps on concrete stairs, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (composed focused Bengali): “প্রথমে ভদ্রভাবে অনুরোধ করব, না মানলে নোটিশ দেখাব।”
+Tania (sharp observant Bengali): “আর স্ট্যাম্পের ফাইলটা যদি দেখতে পাই, তাহলে আর কিছুই লুকোতে পারবে না।”
+Name this output: 103
+
+--------------------------------------------------------------------------------
+CLIP_104 | Act 2 | Sc 11
+REF_IMAGES: CHAR_02_RASHIDA.png; CHAR_01_SHAFIQUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Tania's modest living room wooden chairs at nine-twenty AM. Seated anxiously in her off-white navy-bordered sari, the fifty-six-year-old mother voices her worry while the sixty-two-year-old father in cream-beige shirt and eyeglasses reassures her gently. Medium two-shot, soft clock tick, quiet morning room tone, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rashida (worried uneasy Bengali): “মেয়েটা একা গেল, কামরুল আবার কী বলে কে জানে!”
+Shafiqul (proud reassuring Bengali): “আমাদের তানিয়া খুব বুদ্ধিমতী, ও ঠিকই সামলে নেবে।”
+Name this output: 104
+
+--------------------------------------------------------------------------------
+CLIP_105 | Act 2 | Sc 11
+REF_IMAGES: CHAR_01_SHAFIQUL.png; CHAR_02_RASHIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Modest living room by the sunlit curtained window at nine-twenty-five AM. Looking out the window thoughtfully in his cream-beige shirt and eyeglasses, the sixty-two-year-old father speaks softly while the fifty-six-year-old mother in off-white sari comforts him gently. Medium two-shot, faint morning street sounds outside, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Shafiqul (wistful quiet Bengali): “নিজের ছেলের কাছেও আজ পরের মতো পাওনা চাইতে হচ্ছে।”
+Rashida (hopeful comforting Bengali): “মন খারাপ করবেন না, সত্যিটা সবার সামনে আসবেই।”
+Name this output: 105
+
+--------------------------------------------------------------------------------
+CLIP_106 | Act 2 | Sc 11
+REF_IMAGES: CHAR_04_TANIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Modern apartment building upper corridor outside the elevator at nine-fifty AM. Stepping out of the elevator toward the polished wooden door in her pastel-teal salwar kameez, cream dupatta, and maroon shoulder bag, the twenty-seven-year-old woman pauses to steady herself with quiet resolve. Medium shot, elevator chime, soft footsteps on corridor tiles, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (calm steady Bengali): “এবার দেখা যাক, কামরুল ভাইয়া কী অজুহাত দেয়।”
+Tania (resolute poised Bengali): “আমি শান্ত থাকব, কিন্তু এক পাও পিছু হটব না।”
+Name this output: 106
+
+--------------------------------------------------------------------------------
+CLIP_107 | Act 2 | Sc 11
+REF_IMAGES: CHAR_04_TANIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Corridor outside Kamrul's polished apartment door at nine-fifty-five AM. Pressing the doorbell button calmly in her pastel-teal salwar kameez and maroon shoulder bag, the twenty-seven-year-old woman listens to approaching footsteps inside with poised focus. Medium close-up, soft doorbell chime, muffled footsteps behind wood door, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (focused composed Bengali): “দরজা খোলার পরই সরাসরি কাজের কথা তুলব।”
+Tania (firm quiet Bengali): “আজ আর কোনো পুরোনো গল্প শোনার সময় নেই।”
+Name this output: 107
+
+--------------------------------------------------------------------------------
+CLIP_108 | Act 2 | Sc 11
+REF_IMAGES: CHAR_03_KAMRUL.png; CHAR_04_TANIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Kamrul's apartment main doorway at nine-fifty-seven AM. Opening the door wearing his deep maroon-wine smart collared shirt, black trousers, and silver wristwatch, the thirty-four-year-old man frowns in surprise at the twenty-seven-year-old woman in pastel-teal salwar kameez and maroon shoulder bag who speaks politely. Medium two-shot, door latch click, corridor quiet, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamrul (displeased sharp Bengali): “তানিয়া! তুমি সকালবেলা এখানে আবার কী মনে করে এলে?”
+Tania (polite firm Bengali): “জরুরি কিছু কাগজ দেখাতে এসেছি ভাইয়া, ভেতরে আসতে পারি?”
+Name this output: 108
+
+--------------------------------------------------------------------------------
+CLIP_109 | Act 2 | Sc 11
+REF_IMAGES: CHAR_03_KAMRUL.png; CHAR_04_TANIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Kamrul's apartment foyer just inside the main door at nine-fifty-eight AM. Stepping back reluctantly in his deep maroon-wine collared shirt to let her enter, the thirty-four-year-old man speaks curtly while the twenty-seven-year-old woman in pastel-teal salwar kameez steps inside calmly. Medium two-shot, soft footsteps on glossy floor tiles, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamrul (reluctant curt Bengali): “আসো, কিন্তু আমার হাতে সময় খুব কম।”
+Tania (composed calm Bengali): “মাত্র দশ মিনিট লাগবে ভাইয়া, তার বেশি নয়।”
+Name this output: 109
+
+--------------------------------------------------------------------------------
+CLIP_110 | Act 2 | Sc 11
+REF_IMAGES: CHAR_04_TANIA.png; CHAR_03_KAMRUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Kamrul's upscale living room with glossy tiles, plush sofa, glass coffee table, and wooden file cabinet at ten AM. Sitting across the glass table in her pastel-teal salwar kameez and glancing subtly around the room, the twenty-seven-year-old woman speaks evenly while the thirty-four-year-old man in deep maroon-wine collared shirt sits impatiently opposite her. Medium two-shot, quiet air-conditioned room tone, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (calm observant Bengali): “আপনার ফ্ল্যাটটা সত্যিই খুব সুন্দর সাজানো ভাইয়া।”
+Kamrul (impatient blunt Bengali): “কাজের কথায় আসো তানিয়া, কেন এসেছ বলো?”
+Name this output: 110
+
+--------------------------------------------------------------------------------
+CLIP_111 | Act 2 | Sc 12
+REF_IMAGES: CHAR_04_TANIA.png; CHAR_03_KAMRUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Kamrul's living room glass coffee table at ten-oh-two AM. Taking a blank-backed unlabelled document sheet facing away from camera out of her small maroon shoulder bag and setting it on the glass table, the twenty-seven-year-old woman in pastel-teal salwar kameez speaks clearly while the thirty-four-year-old man in deep maroon-wine collared shirt brushes it off. Medium two-shot, soft paper slide on glass, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (clear direct Bengali): “এই দেখুন ভাইয়া, বাবার অ্যাকাউন্ট থেকে ১৬ লাখ আসার প্রমাণ।”
+Kamrul (dismissive casual Bengali): “ওটা তো ব্যবসার টাকা ছিল, এখন ওসব দেখিয়ে লাভ কী!”
+Name this output: 111
+
+--------------------------------------------------------------------------------
+CLIP_112 | Act 2 | Sc 12
+REF_IMAGES: CHAR_04_TANIA.png; CHAR_03_KAMRUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Kamrul's living room glass coffee table at ten-oh-four AM. Placing a second blank-backed unlabelled slip facing away from camera beside the first in her pastel-teal salwar kameez, the twenty-seven-year-old woman looks steadily at the thirty-four-year-old man in deep maroon-wine collared shirt who denies it flatly. Medium two-shot, subtle paper rustle, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (calm pointed Bengali): “এই রসিদটা আপনার স্ট্যাম্প কেনার দিনের, দুটো তারিখই এক।”
+Kamrul (guarded flat Bengali): “স্ট্যাম্প কাগজ আমার কাছে নেই, পুরোনো রসিদ দিয়ে কী হবে!”
+Name this output: 112
+
+--------------------------------------------------------------------------------
+CLIP_113 | Act 2 | Sc 12
+REF_IMAGES: CHAR_03_KAMRUL.png; CHAR_04_TANIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Kamrul's living room sofa at ten-oh-six AM. Leaning back on the sofa with a mocking half-smile in his deep maroon-wine collared shirt and black trousers, the thirty-four-year-old man scoffs while the twenty-seven-year-old woman in pastel-teal salwar kameez replies with unshaken composure. Medium two-shot, quiet room tone, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamrul (mocking smug Bengali): “এসব কাগজ নিয়ে উকিলের কাছে গেলেও কোনো লাভ হবে না তানিয়া।”
+Tania (poised calm Bengali): “লাভ হবে কি না সেটা উকিল সাহেবই ভালো বুঝবেন ভাইয়া।”
+Name this output: 113
+
+--------------------------------------------------------------------------------
+CLIP_114 | Act 2 | Sc 12
+REF_IMAGES: CHAR_04_TANIA.png; CHAR_03_KAMRUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Kamrul's living room beside the wooden file cabinet next to the sofa at ten-oh-eight AM. Noticing the slightly ajar cabinet drawer revealing the corner of a plain red folder inside, the twenty-seven-year-old woman in pastel-teal salwar kameez points sharply as the thirty-four-year-old man in deep maroon-wine collared shirt tenses up at once. Medium two-shot, quiet room stillness, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (sharp alert Bengali): “আরে, ওই ড্রয়ারের ভেতরে লাল ফোল্ডারটা তো স্ট্যাম্পের ফোল্ডারের মতো লাগছে!”
+Kamrul (startled defensive Bengali): “ওইদিকে তাকাবে না! ওটা আমার অফিসের ব্যক্তিগত ফাইল!”
+Name this output: 114
+
+--------------------------------------------------------------------------------
+CLIP_115 | Act 2 | Sc 12
+REF_IMAGES: CHAR_03_KAMRUL.png; CHAR_04_TANIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Kamrul's living room beside the wooden file cabinet at ten-ten AM. Rising quickly in his deep maroon-wine collared shirt to push the drawer shut firmly and lock it with an unsettled expression, the thirty-four-year-old man tells her to leave while the twenty-seven-year-old woman in pastel-teal salwar kameez watches calmly. Medium two-shot, wooden drawer shut, lock click, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamrul (agitated curt Bengali): “তোমার কথা শেষ হয়ে থাকলে এবার তুমি আসতে পারো তানিয়া।”
+Tania (calm knowing Bengali): “কথা শেষ ভাইয়া, আপনি আসল স্ট্যাম্প লুকিয়েছেন, এটা বুঝে গেছি।”
+Name this output: 115
+
+--------------------------------------------------------------------------------
+CLIP_116 | Act 2 | Sc 12
+REF_IMAGES: CHAR_04_TANIA.png; CHAR_03_KAMRUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Kamrul's living room glass coffee table at ten-twelve AM. Pulling a plain unlabelled envelope facing away from camera from her small maroon shoulder bag and placing it on the glass table, the twenty-seven-year-old woman in pastel-teal salwar kameez speaks steadily while the thirty-four-year-old man in deep maroon-wine collared shirt glares stiffly. Medium two-shot, soft paper tap on glass, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (firm serious Bengali): “তিন দিনের মধ্যে ১৬ লাখ ফেরতের ব্যবস্থা না করলে আমরা আইনি নোটিশ পাঠাব।”
+Kamrul (defiant proud Bengali): “আমাকে ভয় দেখাচ্ছ তানিয়া? তোমাদের ক্ষমতা আমার জানা আছে!”
+Name this output: 116
+
+--------------------------------------------------------------------------------
+CLIP_117 | Act 2 | Sc 12
+REF_IMAGES: CHAR_04_TANIA.png; CHAR_03_KAMRUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Kamrul's living room at ten-fourteen AM. Standing up gracefully in her pastel-teal cotton salwar kameez and cream dupatta with her small maroon shoulder bag, the twenty-seven-year-old woman faces the thirty-four-year-old man in deep maroon-wine collared shirt without fear as he snaps back impatiently. Medium two-shot, soft sofa cushion shift, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (calm fearless Bengali): “ভয় দেখাচ্ছি না ভাইয়া, শুধু বাবার হক আদায়ের কথা মনে করিয়ে দিলাম।”
+Kamrul (irritated stern Bengali): “যাও এখান থেকে, আমার ফ্ল্যাটে দাঁড়িয়ে আমাকে জ্ঞান দেবে না!”
+Name this output: 117
+
+--------------------------------------------------------------------------------
+CLIP_118 | Act 2 | Sc 12
+REF_IMAGES: CHAR_04_TANIA.png; CHAR_03_KAMRUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Kamrul's apartment main doorway at ten-sixteen AM. Pausing at the open doorway in her pastel-teal salwar kameez and cream dupatta, the twenty-seven-year-old woman looks back calmly at the thirty-four-year-old man in deep maroon-wine collared shirt who answers coldly. Medium two-shot, quiet hallway air, door latch sound, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (steady resolute Bengali): “তিন দিন সময় রইল ভাইয়া, এরপর আর পারিবারিক অনুরোধ থাকবে না।”
+Kamrul (cold defiant Bengali): “দেখে নেব তোমরা কী করতে পারো, দরজাটা বন্ধ করে যাও!”
+Name this output: 118
+
+--------------------------------------------------------------------------------
+CLIP_119 | Act 2 | Sc 12
+REF_IMAGES: CHAR_04_TANIA.png; CHAR_02_RASHIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bright apartment corridor outside Kamrul's closed wooden door at ten-eighteen AM. Holding the back of her unlit phone to her ear facing away from camera in her pastel-teal salwar kameez and maroon shoulder bag, the twenty-seven-year-old woman speaks softly to the fifty-six-year-old mother in off-white navy-bordered sari who reacts in surprise on the other end. Medium two-shot, quiet corridor echo, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (alert clear Bengali): “মা, স্ট্যাম্প কাগজটা কামরুল ভাইয়ার ঘরের ড্রয়ারেই আছে, নিজের চোখে দেখলাম।”
+Rashida (shocked amazed Bengali): “কী বলছিস মা! ও এখনো ওটা লুকিয়ে রেখেছে?”
+Name this output: 119
+
+--------------------------------------------------------------------------------
+CLIP_120 | Act 2 | Sc 12
+REF_IMAGES: CHAR_04_TANIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bright modern apartment corridor in warm morning light at ten-twenty AM. Putting her phone back into her small maroon shoulder bag and turning toward the camera with calm confidence in her pastel-teal cotton salwar kameez, soft cream dupatta, tiny nose stud, and half-up long black hair, the twenty-seven-year-old woman addresses the viewer warmly and resolutely. Medium close-up, quiet corridor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (confident engaging Bengali): “বাবার ১৬ লাখ টাকা কীভাবে উদ্ধার হয় দেখতে চ্যানেলটি এখনই সাবস্ক্রাইব করুন।”
+Tania (resolute warm Bengali): “ন্যায়ের লড়াইয়ে আমরা এক পাও পিছু হটব না, সাথেই থাকুন।”
+Name this output: 120

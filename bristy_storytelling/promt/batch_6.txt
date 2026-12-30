@@ -1,0 +1,726 @@
+================================================================================
+STAGE 5: VIDEO GENERATION PROMPTS — BRISTY STORYTELLING (STORY 02) BATCH 6 (CLIPS 301–360)
+================================================================================
+Story: বাবার পেনশনের ১৮ লাখ টাকা নিয়ে বড় ছেলে মুখ ফিরিয়ে নিল—বৃদ্ধ বাবা-মা ভাড়া ঘরে আশ্রয় নেওয়ার পর ছোট বউয়ের শেষ চালটা কী হলো!
+Model: Google Flow (Omni 1.2 Flash) | 360p | 10s | 16:9
+Strict Locks: Max 4 Permanent Refs Storywide | Max 3 REF_IMAGES/Clip | Zero Text | 25+ Cast
+
+--------------------------------------------------------------------------------
+CLIP_301 | Act 6 | Sc 31
+REF_IMAGES: CHAR_04_TANIA.png; CHAR_02_RASHIDA.png; CHAR_01_SHAFIQUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bright sunny village courtyard two weeks later at nine-thirty AM. Seated on the veranda with serene smiles, the sixty-two-year-old father wears a bright off-white cotton panjabi and thin eyeglasses beside the fifty-six-year-old mother in a bright cream-yellow cotton sari with red border; stepping out of a car in the yard, the twenty-seven-year-old woman wears a bright light pink-peach cotton sari and matching blouse with half-up black hair alongside the thirty-four-year-old man in a clean light-blue cotton shirt and black trousers. Medium wide shot, gentle car door click, birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (bright joyful Bengali): “আসসালামু আলাইকুম বাবা-মা, দেখুন কে কে এসেছে আজ!”
+Rashida (warm welcoming Bengali): “ওয়ালাইকুম আসসালাম, আসো মা, আসো কামরুল, ভেতরে আসো।”
+Name this output: 301
+
+--------------------------------------------------------------------------------
+CLIP_302 | Act 6 | Sc 31
+REF_IMAGES: CHAR_04_TANIA.png; CHAR_02_RASHIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit brick veranda of the village home at nine-thirty-two AM. Stepping onto the veranda in her light pink-peach cotton sari and tiny nose stud holding colorful unlabelled packaging samples and a closed notebook facing away from camera, the twenty-seven-year-old woman beams at the fifty-six-year-old mother in her cream-yellow red-bordered sari who looks thrilled. Medium two-shot, soft paper rustle, morning birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (excited happy Bengali): “মা, আপনার ১০টা আচারের বয়ামই একদিনে বিক্রি হয়ে গেছে!”
+Rashida (amazed joyful Bengali): “সত্যি বলছিস মা! আমার বানানো আচার মানুষ এত পছন্দ করেছে!”
+Name this output: 302
+
+--------------------------------------------------------------------------------
+CLIP_303 | Act 6 | Sc 31
+REF_IMAGES: CHAR_03_KAMRUL.png; CHAR_01_SHAFIQUL.png; CHAR_02_RASHIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Village veranda seating area at nine-thirty-four AM. Standing beside Tania in his clean light-blue cotton shirt, black trousers, and silver wristwatch holding out a large plain unlabelled white envelope facing away from camera, the thirty-four-year-old son smiles warmly while the sixty-two-year-old father in off-white panjabi and fifty-six-year-old mother in cream-yellow red-bordered sari beam with pride. Medium three-shot, crisp envelope rustle, morning breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamrul (cheerful proud Bengali): “আর মা, এই নাও তোমার প্রথম বিক্রির পুরো ১২ হাজার টাকা!”
+Shafiqul (proud delighted Bengali): “বাহ! এই বয়সেও তোমার মা এখন স্বাবলম্বী হয়ে গেল।”
+Name this output: 303
+
+--------------------------------------------------------------------------------
+CLIP_304 | Act 6 | Sc 31
+REF_IMAGES: CHAR_02_RASHIDA.png; CHAR_04_TANIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Warm sunlit village veranda at nine-thirty-six AM. Holding the unlabelled envelope in one hand and resting her other hand lovingly on Tania's head in her cream-yellow red-bordered sari and thin gold bangles, the fifty-six-year-old mother smiles with emotional gratitude at the twenty-seven-year-old woman in light pink-peach cotton sari. Medium close two-shot, gentle breeze, birds chirping, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rashida (deeply grateful affectionate Bengali): “সবই তো তোর বুদ্ধি আর পরিশ্রমের ফল রে মা।”
+Tania (humble respectful Bengali): “পরিশ্রম তো আপনার মা, আমি শুধু শহরের ক্রেতাদের সাথে যোগ করিয়ে দিলাম।”
+Name this output: 304
+
+--------------------------------------------------------------------------------
+CLIP_305 | Act 6 | Sc 31
+REF_IMAGES: CHAR_03_KAMRUL.png; CHAR_02_RASHIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunny village courtyard flowerbed beside the veranda at nine-thirty-eight AM. Walking over to the young hibiscus plant now blooming with bright red flowers in his light-blue cotton shirt and black trousers, the thirty-four-year-old son points excitedly as the fifty-six-year-old mother in cream-yellow red-bordered sari smiles beside him. Medium two-shot, rustling garden leaves, morning birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamrul (joyful excited Bengali): “দেখো মা, আমার লাগানো গাছটায় লাল জবা ফুল ফুটেছে!”
+Rashida (warm wise Bengali): “হ্যাঁ বাবা, যত্ন নিলে সবকিছুই সুন্দর হয়ে ওঠে।”
+Name this output: 305
+
+--------------------------------------------------------------------------------
+CLIP_306 | Act 6 | Sc 31
+REF_IMAGES: CHAR_01_SHAFIQUL.png; CHAR_04_TANIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Shaded village veranda table at nine-forty AM. Glancing fondly at the open unlabelled notebook angled away from camera in his bright off-white cotton panjabi and thin eyeglasses, the sixty-two-year-old father speaks with proud amazement to the twenty-seven-year-old woman in her light pink-peach cotton sari. Medium two-shot, soft page flip, gentle breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Shafiqul (impressed proud Bengali): “এখন তো দেখছি আরও বিশটা বয়ামের অর্ডার জমা পড়েছে!”
+Tania (thoughtful caring Bengali): “হ্যাঁ বাবা, তবে মায়ের কষ্ট না হয় সেদিকে খেয়াল রেখেই কাজ করব।”
+Name this output: 306
+
+--------------------------------------------------------------------------------
+CLIP_307 | Act 6 | Sc 31
+REF_IMAGES: CHAR_03_KAMRUL.png; CHAR_02_RASHIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Village veranda seating area at nine-forty-two AM. Sitting humbly on a cane stool in his clean light-blue cotton shirt and black trousers, the thirty-four-year-old son shares city news politely while the fifty-six-year-old mother in her cream-yellow red-bordered sari responds with calm, content grace. Medium two-shot, morning birdsong, soft breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamrul (humble helpful Bengali): “মা, শহরের কয়েকটা সুপারশপেও আমি কথা বলেছি, ওরাও নিতে চায়।”
+Rashida (calm content Bengali): “ধীরে সুস্থে করি বাবা, যতটুকু পারি ততটুকুই আনন্দের সাথে করব।”
+Name this output: 307
+
+--------------------------------------------------------------------------------
+CLIP_308 | Act 6 | Sc 31
+REF_IMAGES: CHAR_04_TANIA.png; CHAR_01_SHAFIQUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Brick veranda near the house doorway at nine-forty-five AM. Stepping out from the kitchen carrying a tray of steaming ceramic teacups in her light pink-peach cotton sari and matching blouse, the twenty-seven-year-old woman invites everyone warmly while the sixty-two-year-old father in off-white panjabi smiles serenely. Medium two-shot, gentle teacup clink, morning ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (bright warm Bengali): “আগে সবাই মিলে সকালের গরম চা খেয়ে নিই চলুন।”
+Shafiqul (serene happy Bengali): “হ্যাঁ, আজকের সকালটা সত্যিই খুব সুন্দর লাগছে।”
+Name this output: 308
+
+--------------------------------------------------------------------------------
+CLIP_309 | Act 6 | Sc 31
+REF_IMAGES: CHAR_03_KAMRUL.png; CHAR_02_RASHIDA.png; CHAR_01_SHAFIQUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Village veranda morning tea gathering at nine-forty-eight AM. Sipping tea together on cane chairs—the thirty-four-year-old son in light-blue shirt, the fifty-six-year-old mother in cream-yellow red-bordered sari, the sixty-two-year-old father in off-white panjabi, and the twenty-seven-year-old woman in light pink-peach sari beside them—Kamrul shares happy family news. Medium wide shot, gentle cup clink, birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamrul (cheerful excited Bengali): “ছোট ভাইয়ের সাথে সকালে ফোনে কথা হয়েছে, ও সামনের মাসে দেশে আসছে।”
+Rashida (overjoyed grateful Bengali): “আলহামদুলিল্লাহ! তাহলে এবার পুরো পরিবার একসাথে ঈদের মতো আনন্দ করব।”
+Name this output: 309
+
+--------------------------------------------------------------------------------
+CLIP_310 | Act 6 | Sc 31
+REF_IMAGES: CHAR_04_TANIA.png; CHAR_01_SHAFIQUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit village veranda at nine-fifty AM. Smiling shyly with bright happy eyes in her light pink-peach cotton sari, tiny nose stud, and half-up black hair, the twenty-seven-year-old woman nods warmly as the sixty-two-year-old father in his off-white panjabi and thin eyeglasses looks on with deep contentment. Medium two-shot, gentle morning breeze, birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (shy happy Bengali): “উনি এলে বাবা-মায়ের জন্য আমাদের গ্রামেই একটা সুন্দর ভ্রমণ রাখব।”
+Shafiqul (serene loving Bengali): “তোমরা সবাই সুখী থাকলেই আমাদের আর কিছু চাওয়ার নেই।”
+Name this output: 310
+
+--------------------------------------------------------------------------------
+CLIP_311 | Act 6 | Sc 32
+REF_IMAGES: CHAR_02_RASHIDA.png; CHAR_04_TANIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sun-dappled village garden beside the veranda at ten-thirty AM. Seated on a woven mat with a bamboo basket sorting fresh green mangoes and red chilies for pickle, the fifty-six-year-old mother in her cream-yellow red-bordered sari chats happily with the twenty-seven-year-old woman in her light pink-peach cotton sari. Medium two-shot, soft basket rustle, morning birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rashida (content warm Bengali): “জানিস মা, আগে সারাদিন একাকী বসে থাকতাম, এখন সময় কীভাবে কাটে বুঝি না।”
+Tania (encouraging gentle Bengali): “ব্যস্ত থাকলে শরীর ও মন দুটোই সুস্থ থাকে মা।”
+Name this output: 311
+
+--------------------------------------------------------------------------------
+CLIP_312 | Act 6 | Sc 32
+REF_IMAGES: CHAR_02_RASHIDA.png; CHAR_04_TANIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunny village garden mat at ten-thirty-two AM. Gently holding the twenty-seven-year-old woman's hand with deep affection in her cream-yellow red-bordered sari and thin gold bangles, the fifty-six-year-old mother speaks emotionally while Tania in her light pink-peach sari smiles reassuringly. Medium close two-shot, soft leaf rustle, birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rashida (emotional grateful Bengali): “সেদিন যদি কামরুলের ফ্ল্যাটের দরজা থেকে তুই আমাদের না আনতি!”
+Tania (warm comforting Bengali): “ওসব পুরোনো কথা আর মনে করবেন না মা, সামনের দিনগুলো অনেক সুন্দর।”
+Name this output: 312
+
+--------------------------------------------------------------------------------
+CLIP_313 | Act 6 | Sc 32
+REF_IMAGES: CHAR_04_TANIA.png; CHAR_02_RASHIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Lush village courtyard lemon tree beside the sorting mat at ten-thirty-five AM. Picking up a fresh green lemon from the basket and smelling its bright citrus aroma in her light pink-peach cotton sari, the twenty-seven-year-old woman smiles as the fifty-six-year-old mother in cream-yellow red-bordered sari replies warmly. Medium two-shot, rustling foliage, cheerful morning breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (delighted fresh Bengali): “এই গাছের লেবুর ঘ্রাণ শহরের বাজারে কখনোই পাওয়া যায় না।”
+Rashida (generous loving Bengali): “যাওয়ার সময় বেশ কিছু তাজা লেবু আর সবজি নিয়ে যাস সাথে।”
+Name this output: 313
+
+--------------------------------------------------------------------------------
+CLIP_314 | Act 6 | Sc 32
+REF_IMAGES: CHAR_02_RASHIDA.png; CHAR_04_TANIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bright sunlit village garden at ten-thirty-eight AM. Laughing together as they sort green mangoes into a clean steel bowl, the fifty-six-year-old mother in her cream-yellow red-bordered sari and the twenty-seven-year-old woman in her light pink-peach cotton sari share effortless joy. Medium two-shot, soft fruit thud in bowl, birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rashida (fond amazed Bengali): “তোর মতো শিক্ষিত মেয়ে যে গ্রামের এই কাজেও এত আনন্দ পায়!”
+Tania (sincere joyful Bengali): “নিজের পরিবারের কাজের চেয়ে বড় আনন্দ আর কী হতে পারে মা।”
+Name this output: 314
+
+--------------------------------------------------------------------------------
+CLIP_315 | Act 6 | Sc 32
+REF_IMAGES: CHAR_04_TANIA.png; CHAR_02_RASHIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Garden work mat in warm morning light at ten-forty AM. Neatly twisting the lid onto a clean unlabelled glass jar in her light pink-peach cotton sari and slim wristwatch, the twenty-seven-year-old woman shares exciting plans while the fifty-six-year-old mother in cream-yellow red-bordered sari beams with surprise. Medium two-shot, soft jar lid click, gentle breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (enthusiastic encouraging Bengali): “পরের সপ্তাহে শহরের প্রদর্শনীতে আপনার আচার আর নকশিকাঁথা রাখব।”
+Rashida (thrilled surprised Bengali): “সত্যি বলছিস মা! আমার কাজের প্রদর্শনী হবে শহরে!”
+Name this output: 315
+
+--------------------------------------------------------------------------------
+CLIP_316 | Act 6 | Sc 32
+REF_IMAGES: CHAR_02_RASHIDA.png; CHAR_04_TANIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit village garden beside the veranda at ten-forty-three AM. Glowing with renewed energy and bright eyes in her cream-yellow red-bordered sari, the fifty-six-year-old mother speaks eagerly while the twenty-seven-year-old woman in light pink-peach cotton sari nods with warm encouragement. Medium two-shot, birdsong, soft breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rashida (eager inspired Bengali): “তাহলে আজই আরও দুইটা রঙিন কাঁথা সেলাই শুরু করে দিই।”
+Tania (supportive warm Bengali): “অবশ্যই মা, আপনার হাতের কাজ সবাই খুব পছন্দ করবে।”
+Name this output: 316
+
+--------------------------------------------------------------------------------
+CLIP_317 | Act 6 | Sc 32
+REF_IMAGES: CHAR_04_TANIA.png; CHAR_02_RASHIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Peaceful tree-shaded edge of the village garden at ten-forty-five AM. Closing her eyes briefly to enjoy the cool breeze while birds chirp in the mango trees, the twenty-seven-year-old woman in her light pink-peach cotton sari smiles serenely beside the fifty-six-year-old mother in cream-yellow red-bordered sari. Medium two-shot, crisp birdsong, rustling leaves, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (peaceful relaxed Bengali): “গ্রামের এই শান্ত বাতাস মনটাকে একদম জুড়িয়ে দেয়।”
+Rashida (affectionate inviting Bengali): “শহরের ব্যস্ততা ছেড়ে মাঝে মাঝেই এখানে এসে থাকবি মা।”
+Name this output: 317
+
+--------------------------------------------------------------------------------
+CLIP_318 | Act 6 | Sc 32
+REF_IMAGES: CHAR_04_TANIA.png; CHAR_02_RASHIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Garden path leading back to the brick veranda at ten-forty-eight AM. Standing up together carrying the bamboo basket of mangoes and lemons—the twenty-seven-year-old woman in her light pink-peach cotton sari and the fifty-six-year-old mother in cream-yellow red-bordered sari—they walk toward the veranda steps. Medium two-shot, soft footsteps on grass, birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (attentive caring Bengali): “চলুন মা, বাবার ওষুধের সময় হয়ে গেছে মনে হয়।”
+Rashida (agreeing gentle Bengali): “হ্যাঁ, চল, তোর বাবা একা বসে আছেন।”
+Name this output: 318
+
+--------------------------------------------------------------------------------
+CLIP_319 | Act 6 | Sc 32
+REF_IMAGES: CHAR_02_RASHIDA.png; CHAR_01_SHAFIQUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Shaded village veranda at ten-fifty AM. Stepping onto the veranda in her cream-yellow red-bordered sari and handing a glass of water and unlabelled medicine strip facing away from camera, the fifty-six-year-old mother smiles at the sixty-two-year-old father in his bright off-white cotton panjabi and thin eyeglasses. Medium two-shot, soft glass clink, quiet morning breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rashida (caring gentle Bengali): “নিন, সময়মতো ওষুধটা খেয়ে নিন তো।”
+Shafiqul (cheerful loving Bengali): “তোমাদের দুজনের এমন হাসিখুশি মুখ দেখলেই আমার অর্ধেক অসুখ সেরে যায়।”
+Name this output: 319
+
+--------------------------------------------------------------------------------
+CLIP_320 | Act 6 | Sc 32
+REF_IMAGES: CHAR_04_TANIA.png; CHAR_01_SHAFIQUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Peaceful village veranda in soft late-morning light at ten-fifty-five AM. Sitting beside the sixty-two-year-old father in his off-white panjabi and gently fanning him with a woven palm hand-fan in her light pink-peach cotton sari, the twenty-seven-year-old woman smiles warmly as he blesses her tenderly. Medium two-shot, soft palm-fan breeze, birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (caring affectionate Bengali): “এবার আপনি নিয়মিত সুস্থ থাকবেন বাবা, এটাই আমাদের চাওয়া।”
+Shafiqul (tender blessing Bengali): “দোয়া করি মা, তোর জীবনও যেন এমনই আলোয় ভরা থাকে।”
+Name this output: 320
+
+--------------------------------------------------------------------------------
+CLIP_321 | Act 6 | Sc 33
+REF_IMAGES: CHAR_03_KAMRUL.png; CHAR_01_SHAFIQUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Quiet corner of the village veranda at twelve PM noon. Seated side by side on cane chairs in heartfelt conversation, the thirty-four-year-old son in his clean light-blue cotton shirt, black trousers, and silver wristwatch speaks sincerely to the sixty-two-year-old father in his off-white cotton panjabi and thin eyeglasses. Medium two-shot, soft noon breeze, distant birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamrul (honest steady Bengali): “বাবা, শহরের ফ্ল্যাটের কিস্তিটা নিজের ব্যবসা থেকেই নিয়মিত দিচ্ছি এখন।”
+Shafiqul (proud approving Bengali): “খুব ভালো খবর বাবা, সৎ পথে পরিশ্রম করলে বরকত আসে।”
+Name this output: 321
+
+--------------------------------------------------------------------------------
+CLIP_322 | Act 6 | Sc 33
+REF_IMAGES: CHAR_03_KAMRUL.png; CHAR_01_SHAFIQUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Same shaded village veranda corner at twelve-oh-two PM. Lowering his head slightly with genuine humility in his light-blue cotton shirt and black trousers, the thirty-four-year-old son expresses gratitude while the sixty-two-year-old father in off-white panjabi and thin eyeglasses listens with gentle wisdom. Medium close two-shot, quiet noon ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamrul (humble grateful Bengali): “সেদিন যদি আপনি আর তানিয়া শক্ত না হতেন, আমি হয়তো ভুল পথেই থাকতাম।”
+Shafiqul (wise loving Bengali): “বাবা-মায়ের শাসন ও ভালোবাসা সবসময় সন্তানের ভালোর জন্যই হয়।”
+Name this output: 322
+
+--------------------------------------------------------------------------------
+CLIP_323 | Act 6 | Sc 33
+REF_IMAGES: CHAR_03_KAMRUL.png; CHAR_01_SHAFIQUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Village veranda chair beside a small wooden side table at twelve-oh-five PM. Jotting a few notes in his father's old brown leather diary angled away from camera in his light-blue cotton shirt, the thirty-four-year-old son looks up at the veranda roof as the sixty-two-year-old father in off-white panjabi nods warmly. Medium two-shot, soft pen scratch, noon breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamrul (dutiful caring Bengali): “বর্ষার আগে এই বারান্দার চালটা নতুন করে ঠিক করে দেব বাবা।”
+Shafiqul (warm trusting Bengali): “ঠিক আছে বাবা, তোর যা ভালো মনে হয় করিস।”
+Name this output: 323
+
+--------------------------------------------------------------------------------
+CLIP_324 | Act 6 | Sc 33
+REF_IMAGES: CHAR_01_SHAFIQUL.png; CHAR_03_KAMRUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit brick veranda at twelve-oh-eight PM. Resting an affectionate fatherly hand on his son's shoulder in his bright off-white cotton panjabi and thin eyeglasses, the sixty-two-year-old father speaks with pride while the thirty-four-year-old son in light-blue cotton shirt promises earnestly. Medium close two-shot, quiet afternoon breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Shafiqul (deeply proud Bengali): “আজ আমার দুটো ছেলেই আমার কাছে সমান গর্বের হয়ে উঠেছে।”
+Kamrul (sincere devoted Bengali): “আপনার এই বিশ্বাস আমি আর কোনোদিন ভাঙব না বাবা।”
+Name this output: 324
+
+--------------------------------------------------------------------------------
+CLIP_325 | Act 6 | Sc 33
+REF_IMAGES: CHAR_03_KAMRUL.png; CHAR_01_SHAFIQUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Edge of the village veranda overlooking the green garden at twelve-twelve PM. Standing up and gazing calmly across the sunlit yard in his light-blue cotton shirt and black trousers, the thirty-four-year-old son breathes deeply while the sixty-two-year-old father in off-white panjabi smiles invitingly. Medium two-shot, gentle wind in leaves, distant birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamrul (peaceful calm Bengali): “গ্রামের এই পরিবেশে এসে নিজের মনটা অনেক শান্ত হয়ে যায়।”
+Shafiqul (warm welcoming Bengali): “মাসে অন্তত একবার সপরিবারে বেড়াতে আসিস এখানে।”
+Name this output: 325
+
+--------------------------------------------------------------------------------
+CLIP_326 | Act 6 | Sc 33
+REF_IMAGES: CHAR_03_KAMRUL.png; CHAR_01_SHAFIQUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Shaded village courtyard path beneath mango trees at twelve-fifteen PM. Walking slowly side by side in easy harmony—the thirty-four-year-old son in his light-blue cotton shirt and black trousers, and the sixty-two-year-old father in his bright off-white panjabi and thin eyeglasses—they chat warmly. Medium walking two-shot, soft footsteps on soil, midday breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamrul (proud warm Bengali): “বাবার স্কুলের পুরোনো সহকর্মীরা কাল এসে আপনার খুব প্রশংসা করছিলেন।”
+Shafiqul (humble fulfilled Bengali): “সারাজীবন মানুষের ভালোবাসাই তো অর্জন করেছি বাবা।”
+Name this output: 326
+
+--------------------------------------------------------------------------------
+CLIP_327 | Act 6 | Sc 33
+REF_IMAGES: CHAR_03_KAMRUL.png; CHAR_01_SHAFIQUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Courtyard shade near the veranda steps at twelve-eighteen PM. Gently taking his father's thin metallic eyeglasses, wiping the lenses with a clean cloth, and handing them back in his light-blue cotton shirt, the thirty-four-year-old son asks attentively while the sixty-two-year-old father in off-white panjabi smiles brightly. Medium close two-shot, soft cloth wipe, birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamrul (caring attentive Bengali): “চোখের অপারেশনের পর এখন সবকিছু পরিষ্কার দেখতে পান তো বাবা?”
+Shafiqul (happy clear Bengali): “একদম স্পষ্ট দেখি বাবা, আর কোনো ঝাপসা নেই।”
+Name this output: 327
+
+--------------------------------------------------------------------------------
+CLIP_328 | Act 6 | Sc 33
+REF_IMAGES: CHAR_04_TANIA.png; CHAR_02_RASHIDA.png; CHAR_03_KAMRUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Brick veranda doorway at twelve-twenty-two PM. Stepping onto the veranda together—the twenty-seven-year-old woman in her light pink-peach cotton sari and the fifty-six-year-old mother in her cream-yellow red-bordered sari—they call out cheerfully to the thirty-four-year-old son in light-blue shirt and the sixty-two-year-old father in off-white panjabi in the yard. Medium wide shot, happy voices, gentle breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (bright cheerful Bengali): “বাবা, ভাইয়া, দুপুরের খাবার বেড়ে দিয়েছি, আসুন।”
+Kamrul (enthusiastic happy Bengali): “চলুন বাবা, মায়ের হাতের রান্নার ঘ্রাণ পাওয়া যাচ্ছে।”
+Name this output: 328
+
+--------------------------------------------------------------------------------
+CLIP_329 | Act 6 | Sc 33
+REF_IMAGES: CHAR_01_SHAFIQUL.png; CHAR_02_RASHIDA.png; CHAR_04_TANIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Village house doorway leading into the dining room at twelve-twenty-five PM. Walking inside together smiling—the sixty-two-year-old father in off-white panjabi, the fifty-six-year-old mother in cream-yellow red-bordered sari, the twenty-seven-year-old woman in light pink-peach sari, and the thirty-four-year-old son in light-blue shirt—the home glows with warmth. Medium shot, soft footsteps, cheerful murmur, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Shafiqul (joyful moved Bengali): “আজ আবার আমাদের পুরোনো বাড়িটা প্রাণ ফিরে পেয়েছে।”
+Rashida (warm blessing Bengali): “এমন দিন যেন প্রতিটি বাবা-মায়ের জীবনেই আসে।”
+Name this output: 329
+
+--------------------------------------------------------------------------------
+CLIP_330 | Act 6 | Sc 33
+REF_IMAGES: CHAR_03_KAMRUL.png; CHAR_04_TANIA.png; CHAR_01_SHAFIQUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bright village dining room around a wooden table filled with traditional lunch dishes at twelve-thirty PM. Seated together happily—the thirty-four-year-old man in light-blue shirt, the twenty-seven-year-old woman in light pink-peach sari, the sixty-two-year-old father in off-white panjabi, and the fifty-six-year-old mother in cream-yellow red-bordered sari—they share warm laughter. Medium wide shot, gentle dish clinks, warm indoor ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamrul (grateful warm Bengali): “তানিয়া, তোমার জন্যই আজ এই সুন্দর মিলনমেলা।”
+Tania (humble joyful Bengali): “আমাদের সবার ভালোবাসার কারণেই আজ এই দিন এসেছে ভাইয়া।”
+Name this output: 330
+
+--------------------------------------------------------------------------------
+CLIP_331 | Act 6 | Sc 34
+REF_IMAGES: CHAR_02_RASHIDA.png; CHAR_04_TANIA.png; CHAR_03_KAMRUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Shaded village courtyard under a large mango tree at four-thirty PM. Seated on a woven mat with steaming patishapta pitha and teacups before them, the fifty-six-year-old mother in her cream-yellow red-bordered sari serves snacks lovingly to the twenty-seven-year-old woman in light pink-peach sari and the thirty-four-year-old man in light-blue shirt. Medium three-shot, gentle plate clink, afternoon birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rashida (warm loving Bengali): “নাও, গরম গরম পাটিসাপটা পিঠা খাও সবাই।”
+Tania (delighted appreciative Bengali): “মা, আপনার হাতের পাটিসাপটার স্বাদ কোনো দোকানেই নেই।”
+Name this output: 331
+
+--------------------------------------------------------------------------------
+CLIP_332 | Act 6 | Sc 34
+REF_IMAGES: CHAR_03_KAMRUL.png; CHAR_02_RASHIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Courtyard woven mat in golden late-afternoon shade at four-thirty-two PM. Laughing heartily and picking up another sweet pitha in his clean light-blue cotton shirt, the thirty-four-year-old son enjoys the family snack beside the fifty-six-year-old mother in her cream-yellow red-bordered sari who smiles tenderly. Medium two-shot, soft laughter, gentle afternoon breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamrul (happy cheerful Bengali): “সত্যি মা, একসাথে বসে খাওয়ার এই আনন্দই আলাদা।”
+Rashida (content loving Bengali): “তোরা এভাবে মিলেমিশে থাকলেই আমার সব কষ্ট দূর হয়ে যায়।”
+Name this output: 332
+
+--------------------------------------------------------------------------------
+CLIP_333 | Act 6 | Sc 34
+REF_IMAGES: CHAR_04_TANIA.png; CHAR_02_RASHIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Courtyard mat at four-thirty-five PM. Glancing at her phone with the back of the unlit phone facing the camera and lighting up with joy in her light pink-peach cotton sari, the twenty-seven-year-old woman shares thrilling news as the fifty-six-year-old mother in cream-yellow red-bordered sari clasps her hands in delight. Medium two-shot, soft phone chime, birds chirping, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (thrilled joyful Bengali): “মা, উনি ফোনে জানালেন, আগামী মাসের পাঁচ তারিখেই দেশে আসছেন!”
+Rashida (overjoyed thankful Bengali): “আলহামদুলিল্লাহ! কী খুশির খবর শোনালি মা!”
+Name this output: 333
+
+--------------------------------------------------------------------------------
+CLIP_334 | Act 6 | Sc 34
+REF_IMAGES: CHAR_03_KAMRUL.png; CHAR_04_TANIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Courtyard mat under golden afternoon light at four-thirty-eight PM. Clapping his hands with pure excitement in his light-blue cotton shirt and black trousers, the thirty-four-year-old man beams while the twenty-seven-year-old woman in her light pink-peach cotton sari smiles brightly. Medium two-shot, crisp hand clap, cheerful afternoon ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamrul (excited enthusiastic Bengali): “দারুণ খবর! আমরা সবাই মিলে বিমানবন্দরে গিয়ে ওকে নিয়ে আসব!”
+Tania (happy glowing Bengali): “ও শুনলে খুব অবাক আর খুশি হবে ভাইয়া।”
+Name this output: 334
+
+--------------------------------------------------------------------------------
+CLIP_335 | Act 6 | Sc 34
+REF_IMAGES: CHAR_01_SHAFIQUL.png; CHAR_02_RASHIDA.png; CHAR_04_TANIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Village courtyard mat at four-forty PM. Walking out from the veranda in his bright off-white cotton panjabi and thin eyeglasses to join the group on the mat, the sixty-two-year-old father asks curiously while the fifty-six-year-old mother in cream-yellow red-bordered sari shares the happy news beside Tania in light pink-peach sari. Medium three-shot, soft footsteps, birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Shafiqul (curious cheerful Bengali): “কীসের এত আনন্দের কথা হচ্ছে এখানে শুনি?”
+Rashida (joyful excited Bengali): “আপনার ছোট ছেলে সামনের মাসের পাঁচ তারিখে দেশে ফিরছে!”
+Name this output: 335
+
+--------------------------------------------------------------------------------
+CLIP_336 | Act 6 | Sc 34
+REF_IMAGES: CHAR_01_SHAFIQUL.png; CHAR_04_TANIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit courtyard beneath the mango tree at four-forty-two PM. Wiping away a happy tear beneath his thin eyeglasses and looking gratefully toward the sky in his off-white cotton panjabi, the sixty-two-year-old father speaks with deep fulfillment beside the twenty-seven-year-old woman in her light pink-peach cotton sari. Medium close two-shot, gentle afternoon breeze, birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Shafiqul (deeply fulfilled Bengali): “আমার আর কিছুই চাওয়ার নেই, সংসারের সব অভাব আজ পূর্ণ হলো।”
+Tania (warm joyful Bengali): “এবার সত্যিই আমাদের বড় পরিবার একসাথে হবে বাবা।”
+Name this output: 336
+
+--------------------------------------------------------------------------------
+CLIP_337 | Act 6 | Sc 34
+REF_IMAGES: CHAR_03_KAMRUL.png; CHAR_02_RASHIDA.png; CHAR_01_SHAFIQUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Golden afternoon light shimmering through the courtyard trees at four-forty-five PM. Standing up cheerfully in his light-blue cotton shirt and black trousers, the thirty-four-year-old son suggests a family photo to the sixty-two-year-old father in off-white panjabi and fifty-six-year-old mother in cream-yellow red-bordered sari who smile warmly. Medium three-shot, rustling leaves, soft afternoon breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamrul (cheerful warm Bengali): “বাবা-মা, আজ আমি আর তানিয়া একসাথে সবার জন্য একটা ছবি তুলব।”
+Rashida (fond happy Bengali): “তোল বাবা, এই দিনটা স্মৃতি হিসেবে রেখে দিই।”
+Name this output: 337
+
+--------------------------------------------------------------------------------
+CLIP_338 | Act 6 | Sc 34
+REF_IMAGES: CHAR_04_TANIA.png; CHAR_01_SHAFIQUL.png; CHAR_02_RASHIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Village courtyard in warm golden-hour sunlight at four-forty-eight PM. Seen from behind the thirty-four-year-old man holding his unlit phone camera facing away from the viewer, the sixty-two-year-old father in off-white panjabi, the fifty-six-year-old mother in cream-yellow red-bordered sari, and the twenty-seven-year-old woman in light pink-peach sari stand together smiling brightly before Kamrul steps into the frame. Medium wide shot, soft camera shutter click, birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (bright cheerful Bengali): “সবাই সুন্দর করে হাসুন তো, দারুণ একটা ছবি হচ্ছে!”
+Shafiqul (joyful proud Bengali): “জীবনের সেরা ছবি এটাই আমাদের।”
+Name this output: 338
+
+--------------------------------------------------------------------------------
+CLIP_339 | Act 6 | Sc 34
+REF_IMAGES: CHAR_02_RASHIDA.png; CHAR_03_KAMRUL.png; CHAR_01_SHAFIQUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Courtyard path leading back to the brick veranda at four-fifty PM. Walking back toward the veranda together in warm laughter—the fifty-six-year-old mother in cream-yellow red-bordered sari, the thirty-four-year-old son in light-blue cotton shirt, and the sixty-two-year-old father in off-white panjabi—they share heartfelt warmth. Medium three-shot, soft footsteps, evening birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rashida (tender joyful Bengali): “সন্তানদের নিয়ে এমন হাসিমুখ দেখার চেয়ে বড় সুখ আর নেই।”
+Kamrul (sincere devoted Bengali): “আমরা আর কখনোই এই সুখ নষ্ট হতে দেব না মা।”
+Name this output: 339
+
+--------------------------------------------------------------------------------
+CLIP_340 | Act 6 | Sc 34
+REF_IMAGES: CHAR_04_TANIA.png; CHAR_01_SHAFIQUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Golden afternoon sunlight spilling across the green village courtyard at four-fifty-five PM. Standing beside the flowering garden in her light pink-peach cotton sari, half-up black hair, and tiny nose stud, the twenty-seven-year-old woman smiles serenely beside the sixty-two-year-old father in his off-white cotton panjabi and thin eyeglasses. Medium two-shot, gentle breeze, birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (serene wise Bengali): “সত্য আর ধৈর্য মানুষকে কখনো ঠকায় না।”
+Shafiqul (warm affirming Bengali): “একদম ঠিক বলেছ মা, সততাই জীবনের আসল আলো।”
+Name this output: 340
+
+--------------------------------------------------------------------------------
+CLIP_341 | Act 6 | Sc 35
+REF_IMAGES: CHAR_04_TANIA.png; CHAR_02_RASHIDA.png; CHAR_01_SHAFIQUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Village courtyard gate in warm late-afternoon light at five-thirty PM. Standing beside the waiting car in her light pink-peach cotton sari with her small maroon shoulder bag, the twenty-seven-year-old woman bids goodbye to the sixty-two-year-old father in off-white panjabi and fifty-six-year-old mother in cream-yellow red-bordered sari as Kamrul loads the trunk in his light-blue shirt. Medium wide three-shot, gentle car trunk close, evening birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (warm polite Bengali): “বাবা-মা, তাহলে আজ আসি, পরের সপ্তাহেই আবার দেখা হবে।”
+Rashida (caring affectionate Bengali): “সাবধানে যেও তোমরা, পৌঁছেই ফোন করবে কিন্তু।”
+Name this output: 341
+
+--------------------------------------------------------------------------------
+CLIP_342 | Act 6 | Sc 35
+REF_IMAGES: CHAR_03_KAMRUL.png; CHAR_01_SHAFIQUL.png; CHAR_02_RASHIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Village house outer gate at five-thirty-two PM. Bending respectfully to touch his parents' feet in his light-blue cotton shirt and black trousers before stepping toward the car, the thirty-four-year-old son smiles earnestly as the sixty-two-year-old father in off-white panjabi and fifty-six-year-old mother in cream-yellow red-bordered sari bless him warmly. Medium three-shot, soft gravel steps, evening breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Kamrul (humble devoted Bengali): “দোয়া করবেন বাবা, প্রতি সপ্তাহে এসে আপনাদের দেখে যাব।”
+Shafiqul (warm blessing Bengali): “আল্লাহ তোমাদের দুজনকেই ভালো রাখুক, নিরাপদে যাও।”
+Name this output: 342
+
+--------------------------------------------------------------------------------
+CLIP_343 | Act 6 | Sc 35
+REF_IMAGES: CHAR_04_TANIA.png; CHAR_02_RASHIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Beside the open car door at the village gate at five-thirty-five PM. Pausing with a bright warm smile and waving gently before stepping into the car in her light pink-peach cotton sari, the twenty-seven-year-old woman speaks cheerfully to the fifty-six-year-old mother in her cream-yellow red-bordered sari. Medium two-shot, soft car door hinge, evening birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (cheerful helpful Bengali): “মা, আপনার আচারের নতুন অর্ডারগুলো ফোনে জানিয়ে দেব।”
+Rashida (happy willing Bengali): “আচ্ছা মা, আমি তৈরি করে রাখব সব।”
+Name this output: 343
+
+--------------------------------------------------------------------------------
+CLIP_344 | Act 6 | Sc 35
+REF_IMAGES: CHAR_02_RASHIDA.png; CHAR_01_SHAFIQUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Village gate looking down the tree-lined green country road as the sedan drives smoothly away at five-thirty-eight PM. Standing side by side waving warmly—the fifty-six-year-old mother in her cream-yellow red-bordered sari and the sixty-two-year-old father in his off-white cotton panjabi and thin eyeglasses—both watch with serene joy. Medium wide two-shot, fading car hum, evening birds, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rashida (content happy Bengali): “দুজনকে একসাথে হাসিমুখে ফিরতে দেখে মনটা ভরে গেল।”
+Shafiqul (wise serene Bengali): “পরিবারের বন্ধন শক্ত থাকলে কোনো ঝড়ই টিকতে পারে না।”
+Name this output: 344
+
+--------------------------------------------------------------------------------
+CLIP_345 | Act 6 | Sc 35
+REF_IMAGES: CHAR_01_SHAFIQUL.png; CHAR_02_RASHIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Brick veranda of the village home in warm early-evening twilight at five-forty-two PM. Returning to sit side by side on cane chairs—the sixty-two-year-old father in his off-white panjabi and thin eyeglasses, and the fifty-six-year-old mother in her cream-yellow red-bordered sari—they exhale peacefully. Medium two-shot, gentle evening breeze, crickets beginning softly, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Shafiqul (peaceful relieved Bengali): “আজ অনেকদিন পর আমরা সত্যিকারের নিশ্চিন্ত ঘুম ঘুমাতে পারব।”
+Rashida (loving proud Bengali): “হ্যাঁ, আমাদের ছোট বউমা সত্যিই ঘরের লক্ষ্মী।”
+Name this output: 345
+
+--------------------------------------------------------------------------------
+CLIP_346 | Act 6 | Sc 35
+REF_IMAGES: CHAR_02_RASHIDA.png; CHAR_01_SHAFIQUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Village veranda overlooking the hibiscus flowerbed in soft amber sunset light at five-forty-five PM. Looking tenderly toward the bright red hibiscus flower blooming in the garden in her cream-yellow red-bordered sari, the fifty-six-year-old mother smiles beside the sixty-two-year-old father in his off-white cotton panjabi. Medium two-shot, soft evening wind, birds returning to trees, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rashida (fond admiring Bengali): “দেখুন, বিকেলের আলোয় বাগানটা কত সুন্দর দেখাচ্ছে।”
+Shafiqul (poetic serene Bengali): “ঠিক আমাদের জীবনের মতোই, অন্ধকার কেটে আবার সকাল হয়েছে।”
+Name this output: 346
+
+--------------------------------------------------------------------------------
+CLIP_347 | Act 6 | Sc 35
+REF_IMAGES: CHAR_01_SHAFIQUL.png; CHAR_02_RASHIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Veranda table under warm twilight glow at five-forty-eight PM. Opening his old brown leather diary angled away from camera and writing calmly in his off-white cotton panjabi and thin eyeglasses, the sixty-two-year-old father smiles peacefully beside the fifty-six-year-old mother in her cream-yellow red-bordered sari. Medium two-shot, soft pen scratch, quiet evening ambience, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Shafiqul (grateful calm Bengali): “সব হিসাব মিলে গেছে, আজ ডায়েরির পাতায় শুধু কৃতজ্ঞতা।”
+Rashida (humble thankful Bengali): “আল্লাহর কাছে শুকরিয়া, সবাই ভালো আছে।”
+Name this output: 347
+
+--------------------------------------------------------------------------------
+CLIP_348 | Act 6 | Sc 35
+REF_IMAGES: CHAR_02_RASHIDA.png; CHAR_01_SHAFIQUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Quiet village courtyard against a pastel dusk sky as birds fly home to their nests at five-fifty PM. Standing up gracefully in her cream-yellow red-bordered sari, the fifty-six-year-old mother invites her husband inside for tea as the sixty-two-year-old father in his off-white panjabi rises with a gentle smile. Medium two-shot, distant bird wings and chirps, soft evening breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rashida (warm homely Bengali): “চলুন, সন্ধ্যার আগে ঘরে ঢুকে চা বানাই।”
+Shafiqul (relaxed cheerful Bengali): “চলো, আজ সারাদিনের ক্লান্তি এক কাপ চায়ে দূর হবে।”
+Name this output: 348
+
+--------------------------------------------------------------------------------
+CLIP_349 | Act 6 | Sc 35
+REF_IMAGES: CHAR_01_SHAFIQUL.png; CHAR_02_RASHIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Warmly lit village veranda at dusk at five-fifty-five PM. Sipping steaming tea together in peaceful companionship—the sixty-two-year-old father in his off-white cotton panjabi and thin eyeglasses, and the fifty-six-year-old mother in her cream-yellow red-bordered sari—they speak softly with calm wisdom. Medium two-shot, gentle teacup clink, soft evening crickets, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Shafiqul (wise serene Bengali): “সন্তানদের সঠিক পথে ফিরিয়ে আনতে ধৈর্য খুব দরকার।”
+Rashida (warm appreciative Bengali): “আর দরকার তানিয়ার মতো একজন সৎ ও সাহসী মানুষের।”
+Name this output: 349
+
+--------------------------------------------------------------------------------
+CLIP_350 | Act 6 | Sc 35
+REF_IMAGES: CHAR_01_SHAFIQUL.png; CHAR_02_RASHIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Cozy village veranda illuminated by a warm golden porch bulb against the deep twilight sky at six PM. Seated side by side with serene, fulfilled smiles—the sixty-two-year-old father in his off-white cotton panjabi and thin eyeglasses, and the fifty-six-year-old mother in her cream-yellow red-bordered sari—the home radiates quiet harmony. Medium two-shot, gentle evening crickets, soft breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Shafiqul (fulfilled serene Bengali): “আমাদের গল্পটা আজ সুন্দর এক পূর্ণতা পেল।”
+Rashida (hopeful loving Bengali): “প্রতিটি পরিবারেই যেন এমন ভালোবাসা ও সম্মান বেঁচে থাকে।”
+Name this output: 350
+
+--------------------------------------------------------------------------------
+CLIP_351 | Act 6 | Sc 36
+REF_IMAGES: CHAR_04_TANIA.png; CHAR_02_RASHIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sun-drenched village courtyard beside blooming potted flowers in golden morning light. Standing together smiling warmly—the twenty-seven-year-old woman in her bright light pink-peach cotton sari, tiny nose stud, and half-up black hair, and the fifty-six-year-old mother in her cream-yellow red-bordered sari and thin gold bangles—they radiate joy. Medium two-shot, soft morning birdsong, gentle breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (warm joyful Bengali): “বাবা-মা, আমাদের জীবনের এই নতুন অধ্যায়টা সত্যিই খুব সুন্দর।”
+Rashida (affectionate proud Bengali): “তোর মতো মেয়ে থাকলে কোনো ঘরেই অন্ধকার থাকতে পারে না।”
+Name this output: 351
+
+--------------------------------------------------------------------------------
+CLIP_352 | Act 6 | Sc 36
+REF_IMAGES: CHAR_01_SHAFIQUL.png; CHAR_04_TANIA.png; CHAR_02_RASHIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Golden morning courtyard of the village home. Stepping up beside them in his bright off-white cotton panjabi and thin metallic eyeglasses, the sixty-two-year-old father speaks with quiet dignity alongside the twenty-seven-year-old woman in light pink-peach sari and fifty-six-year-old mother in cream-yellow red-bordered sari. Medium three-shot, gentle leaf rustle, birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Shafiqul (wise dignified Bengali): “জীবনে টাকা নয়, মানুষের প্রতি ভালোবাসা ও সততাই আসল সম্পদ।”
+Tania (firm serene Bengali): “ঠিক বলেছেন বাবা, অন্যায় কখনো দীর্ঘস্থায়ী হয় না।”
+Name this output: 352
+
+--------------------------------------------------------------------------------
+CLIP_353 | Act 6 | Sc 36
+REF_IMAGES: CHAR_02_RASHIDA.png; CHAR_01_SHAFIQUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Bright floral village courtyard in soft golden morning light. Looking gently toward the camera with a warm maternal smile in her cream-yellow red-bordered sari and neat low bun, the fifty-six-year-old mother shares a heartfelt thought beside the sixty-two-year-old father in his off-white cotton panjabi and thin eyeglasses. Medium close two-shot, morning birdsong, soft breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rashida (warm sincere Bengali): “প্রতিটি সন্তান যেন নিজের বাবা-মাকে সম্মানের চোখে দেখে।”
+Shafiqul (steady wise Bengali): “আর বিপদের দিনে পরিবারের মানুষই সবার আগে পাশে দাঁড়ায়।”
+Name this output: 353
+
+--------------------------------------------------------------------------------
+CLIP_354 | Act 6 | Sc 36
+REF_IMAGES: CHAR_04_TANIA.png; CHAR_02_RASHIDA.png; CHAR_01_SHAFIQUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit village garden backdrop with green trees and flowers. Standing gracefully between her in-laws in her light pink-peach cotton sari and matching blouse, the twenty-seven-year-old woman smiles modestly beside the fifty-six-year-old mother in cream-yellow red-bordered sari and sixty-two-year-old father in off-white panjabi. Medium three-shot, gentle breeze, birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (confident calm Bengali): “ন্যায় আর সত্যের পথে থাকলে ভয় পাওয়ার কিছু থাকে না।”
+Rashida (proud loving Bengali): “আমাদের বউমার সাহস যেন সব মেয়ের জন্য অনুপ্রেরণা হয়।”
+Name this output: 354
+
+--------------------------------------------------------------------------------
+CLIP_355 | Act 6 | Sc 36
+REF_IMAGES: CHAR_01_SHAFIQUL.png; CHAR_04_TANIA.png; CHAR_02_RASHIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Lush green courtyard of the village home in golden morning rays. Standing together among vibrant garden plants—the sixty-two-year-old father in off-white cotton panjabi and thin eyeglasses, the twenty-seven-year-old woman in light pink-peach sari, and the fifty-six-year-old mother in cream-yellow red-bordered sari—they speak with calm conviction. Medium three-shot, rustling leaves, birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Shafiqul (wise gentle Bengali): “অহংকার নয়, বিনয় ও ভালোবাসাতেই মানুষের প্রকৃত জয়।”
+Tania (poised firm Bengali): “আর নিজেদের অধিকার আদায়ে শান্তভাবে দৃঢ় থাকাও জরুরি।”
+Name this output: 355
+
+--------------------------------------------------------------------------------
+CLIP_356 | Act 6 | Sc 36
+REF_IMAGES: CHAR_02_RASHIDA.png; CHAR_01_SHAFIQUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit veranda steps overlooking the blooming courtyard. Holding her husband's hand warmly in her cream-yellow red-bordered sari and thin gold bangles, the fifty-six-year-old mother smiles at the sixty-two-year-old father in his bright off-white cotton panjabi and thin eyeglasses who looks back with deep gratitude. Medium close two-shot, morning birdsong, gentle breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rashida (joyful grateful Bengali): “আজ আমাদের ভাঙা স্বপ্ন আবার নতুন করে প্রাণ পেয়েছে।”
+Shafiqul (humble thankful Bengali): “সারাজীবনের সততার ফল আল্লাহ আমাদের ফিরিয়ে দিয়েছেন।”
+Name this output: 356
+
+--------------------------------------------------------------------------------
+CLIP_357 | Act 6 | Sc 36
+REF_IMAGES: CHAR_04_TANIA.png; CHAR_02_RASHIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Vibrant village flower garden in golden morning sunshine. Gesturing gracefully toward the blooming red hibiscus and jasmine flowers in her light pink-peach cotton sari, the twenty-seven-year-old woman smiles brightly beside the fifty-six-year-old mother in her cream-yellow red-bordered sari. Medium two-shot, soft breeze, cheerful birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Tania (hopeful poetic Bengali): “ঝড়-বৃষ্টির পরেই আকাশ এমন সুন্দর ও পরিষ্কার হয়ে ওঠে।”
+Rashida (bright joyful Bengali): “আমাদের জীবনও আজ এই বাগানের মতোই রঙিন।”
+Name this output: 357
+
+--------------------------------------------------------------------------------
+CLIP_358 | Act 6 | Sc 36
+REF_IMAGES: CHAR_01_SHAFIQUL.png; CHAR_04_TANIA.png; CHAR_02_RASHIDA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Golden morning courtyard of the village home. Looking directly toward the camera with a warm, dignified smile in his off-white cotton panjabi and thin eyeglasses, the sixty-two-year-old retired teacher speaks sincerely beside the twenty-seven-year-old woman in light pink-peach sari and fifty-six-year-old mother in cream-yellow red-bordered sari. Medium three-shot, gentle morning breeze, birdsong, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Shafiqul (sincere earnest Bengali): “গল্পটি থেকে যদি সামান্যতম শিক্ষাও পান, তবেই আমাদের সার্থকতা।”
+Tania (warm sincere Bengali): “বাবা-মায়ের প্রতি দায়িত্ববোধ যেন কখনো হারিয়ে না যায়।”
+Name this output: 358
+
+--------------------------------------------------------------------------------
+CLIP_359 | Act 6 | Sc 36
+REF_IMAGES: CHAR_02_RASHIDA.png; CHAR_04_TANIA.png; CHAR_01_SHAFIQUL.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Sunlit village garden veranda in warm golden light. Standing side by side and waving warmly toward the camera with genuine smiles—the fifty-six-year-old mother in cream-yellow red-bordered sari, the twenty-seven-year-old woman in light pink-peach sari, and the sixty-two-year-old father in off-white panjabi—they radiate warmth. Medium three-shot, morning birdsong, gentle breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Rashida (warm affectionate Bengali): “সবাই ভালো থাকবেন, সুস্থ থাকবেন আর পরিবারের সাথে থাকবেন।”
+Tania (friendly warm Bengali): “আপনার প্রিয়জনদের সাথে গল্পটি অবশ্যই শেয়ার করবেন।”
+Name this output: 359
+
+--------------------------------------------------------------------------------
+CLIP_360 | Act 6 | Sc 36
+REF_IMAGES: CHAR_01_SHAFIQUL.png; CHAR_02_RASHIDA.png; CHAR_04_TANIA.png
+--------------------------------------------------------------------------------
+PROMPT:
+VIDEO GENERATION SETTINGS: Quality/Resolution 360p, Duration exactly 10 seconds, Aspect ratio 16:9
+Realistic live-action cinematic drama, 16:9. Golden morning light across the lush village courtyard and brick veranda. Standing together smiling warmly at the camera—the sixty-two-year-old father in his bright off-white cotton panjabi and thin eyeglasses, the fifty-six-year-old mother in her cream-yellow red-bordered cotton sari, and the twenty-seven-year-old woman in her light pink-peach cotton sari—they wave goodbye cheerfully. Medium three-shot, gentle birdsong, soft morning breeze, no background music. No on-screen text, no subtitles, no timestamps, no watermarks, no character labels.
+Dialogue:
+Shafiqul (warm inviting Bengali): “এমন আরও হৃদয়ছোঁয়া পারিবারিক গল্প দেখতে চ্যানেলটি এখনই সাবস্ক্রাইব করুন।”
+Tania (bright cheerful Bengali): “গল্পটি কেমন লাগল কমেন্টে জানাবেন, দেখা হবে পরবর্তী গল্পে!”
+Name this output: 360
